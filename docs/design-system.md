@@ -1,14 +1,14 @@
 # VISION - Design System
 
 **Baseado em:** [FEP Course Website](https://inematds.github.io/FEP/)
-**Data de criação:** 25 de Outubro de 2025
+**Data de criaçêo:** 25 de Outubro de 2025
 **Arquivo CSS:** `css/vision-styles.css`
 
 ---
 
 ## 📋 Índice
 
-1. [Visão Geral](#visão-geral)
+1. [Visêo Geral](#visêo-geral)
 2. [Paleta de Cores](#paleta-de-cores)
 3. [Espaçamento](#espaçamento)
 4. [Tipografia](#tipografia)
@@ -19,9 +19,9 @@
 
 ---
 
-## 🎨 Visão Geral
+## 🎨 Visêo Geral
 
-O Design System VISION é baseado no estilo visual do site FEP, adaptado para ser reutilizável em projetos de conteúdo educacional e audiovisual. O sistema utiliza **CSS Variables** (Custom Properties) para facilitar a personalização e manutenção.
+O Design System VISION é baseado no estilo visual do site FEP, adaptado para ser reutilizável em projetos de conteúdo educacional e audiovisual. O sistema utiliza **CSS Variables** (Custom Properties) para facilitar a personalizaçêo e manutençêo.
 
 ### Características Principais:
 
@@ -30,7 +30,7 @@ O Design System VISION é baseado no estilo visual do site FEP, adaptado para se
 - ✅ Animações suaves e performáticas
 - ✅ Sistema de cores baseado em níveis/categorias
 - ✅ Componentes reutilizáveis
-- ✅ Suporte a tema claro/escuro (preparado para expansão)
+- ✅ Suporte a tema claro/escuro (preparado para expansêo)
 
 ---
 
@@ -147,7 +147,7 @@ h3 { font-size: 1.5rem; }    /* 24px */
 
 **Comportamento:**
 - Hover: Sombra XL + movimento sutil para cima
-- Transição suave com cubic-bezier
+- Transiçêo suave com cubic-bezier
 
 #### Module Card (Card de Módulo)
 
@@ -164,7 +164,7 @@ h3 { font-size: 1.5rem; }    /* 24px */
 
 ### 2. Botões
 
-#### Botão Primário
+#### Botêo Primário
 
 ```html
 <button class="content-button content-button-primary">
@@ -177,7 +177,7 @@ h3 { font-size: 1.5rem; }    /* 24px */
 - Texto branco
 - Hover: Azul mais escuro (#2563EB)
 
-#### Botão Secundário
+#### Botêo Secundário
 
 ```html
 <button class="content-button content-button-secondary">
@@ -215,7 +215,7 @@ h3 { font-size: 1.5rem; }    /* 24px */
 **Características:**
 - Altura de 0.5rem
 - Gradiente azul → roxo
-- Transição suave na mudança de largura
+- Transiçêo suave na mudança de largura
 
 ---
 
@@ -252,13 +252,13 @@ h3 { font-size: 1.5rem; }    /* 24px */
 
 ```html
 <div class="toast">
-  Operação realizada com sucesso!
+  Operaçêo realizada com sucesso!
 </div>
 ```
 
 **Características:**
-- Posição fixa no canto inferior direito
-- Animação de entrada pela direita
+- Posiçêo fixa no canto inferior direito
+- Animaçêo de entrada pela direita
 - Sombra LG
 
 ---
@@ -289,7 +289,7 @@ h3 { font-size: 1.5rem; }    /* 24px */
 ```
 
 **Comportamento:**
-- Duração: 0.8s
+- Duraçêo: 0.8s
 - Move de 20px baixo para cima
 - Opacidade 0 → 1
 
@@ -301,10 +301,10 @@ h3 { font-size: 1.5rem; }    /* 24px */
 </div>
 ```
 
-**Ativação:** Adicione a classe `fade-in` via JavaScript quando o elemento entrar no viewport.
+**Ativaçêo:** Adicione a classe `fade-in` via JavaScript quando o elemento entrar no viewport.
 
 ```javascript
-// Exemplo de ativação
+// Exemplo de ativaçêo
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
@@ -342,7 +342,7 @@ Todos os elementos interativos têm indicador visual ao receber foco:
 ```
 
 **Comportamento:**
-- Invisível por padrão
+- Invisível por padrêo
 - Aparece ao receber foco (Tab)
 
 ### 3. Reduced Motion
@@ -357,8 +357,8 @@ Respeita preferência de usuários que desabilitam animações:
 
 ### 4. Print Styles
 
-Layout otimizado para impressão:
-- Remove navegação e rodapé
+Layout otimizado para impressêo:
+- Remove navegaçêo e rodapé
 - Converte tudo para preto e branco
 
 ---
@@ -411,9 +411,9 @@ Layout otimizado para impressão:
       <!-- Título -->
       <h2 class="text-2xl font-bold mb-4">Fundamentos de Audiovisual</h2>
 
-      <!-- Descrição -->
+      <!-- Descriçêo -->
       <p class="text-gray-600 mb-6">
-        Aprenda os conceitos básicos de produção audiovisual
+        Aprenda os conceitos básicos de produçêo audiovisual
         com inteligência artificial.
       </p>
 
@@ -483,7 +483,7 @@ projeto-vision/
 ├── js/
 │   └── main.js                # JavaScript principal
 ├── doc/
-│   └── design-system.md       # Esta documentação
+│   └── design-system.md       # Esta documentaçêo
 └── index.html                 # Página principal
 ```
 
@@ -495,14 +495,14 @@ projeto-vision/
 2. **Mais Componentes:** Cards de vídeo, modal, accordion
 3. **Formulários:** Estilos para inputs, selects, checkboxes
 4. **Grid System:** Sistema de grid customizado
-5. **Ícones:** Integração com biblioteca de ícones
+5. **Ícones:** Integraçêo com biblioteca de ícones
 
 ---
 
 ## 📝 Changelog
 
 ### v1.0.0 - 2025-10-25
-- ✅ Primeira versão do Design System
+- ✅ Primeira versêo do Design System
 - ✅ Baseado no estilo FEP
 - ✅ Componentes principais implementados
 - ✅ Sistema de cores e espaçamento
@@ -519,7 +519,7 @@ Este design system foi criado para uso no projeto VISION, baseado em análise do
 
 ## 🤝 Contribuindo
 
-Sugestões de melhorias e novos componentes são bem-vindas!
+Sugestões de melhorias e novos componentes sêo bem-vindas!
 
 ---
 

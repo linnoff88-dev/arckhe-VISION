@@ -1,28 +1,28 @@
 # Aula 1.3: Ética e boas práticas no uso da IA
 
-**Módulo:** 1 - Introdução à Inteligência Artificial
-**Duração:** 1-2 horas
+**Módulo:** 1 - Introduçêo à Inteligência Artificial
+**Duraçêo:** 1-2 horas
 **Nível:** Iniciante
 
 ---
 
-## 📖 Introdução
+## 📖 Introduçêo
 
-À medida que integramos a Inteligência Artificial em nossos processos criativos, é fundamental abordar as implicações éticas e as boas práticas associadas ao seu uso. A tecnologia é uma ferramenta poderosa, e como toda ferramenta, pode ser usada para construir ou para causar problemas. Ter uma base ética sólida não apenas garante que seu trabalho seja responsável, mas também protege você e sua audiência, construindo confiança e credibilidade.
+À medida que integramos a Inteligência Artificial em nossos processos criativos, é fundamental abordar as implicações éticas e as boas práticas associadas ao seu uso. A tecnologia é uma ferramenta poderosa, e como toda ferramenta, pode ser usada para construir ou para causar problemas. Ter uma base ética sólida nêo apenas garante que seu trabalho seja responsável, mas também protege você e sua audiência, construindo confiança e credibilidade.
 
-Nesta aula, discutiremos os principais pontos de atenção, como direitos autorais, transparência e o impacto da IA na autenticidade do conteúdo.
+Nesta aula, discutiremos os principais pontos de atençêo, como direitos autorais, transparência e o impacto da IA na autenticidade do conteúdo.
 
 ---
 
 ## ⚖️ Direitos Autorais e Propriedade Intelectual
 
-Esta é uma das áreas mais complexas e debatidas no universo da IA generativa. As leis ainda estão se adaptando a essa nova realidade, mas alguns princípios já podem nos guiar.
+Esta é uma das áreas mais complexas e debatidas no universo da IA generativa. As leis ainda estêo se adaptando a essa nova realidade, mas alguns princípios já podem nos guiar.
 
 ### 📜 Pontos-Chave
 
 #### 1. Origem dos Dados de Treinamento
 
-Os modelos de IA são treinados com vastos conjuntos de dados, que podem incluir imagens, textos e músicas protegidos por direitos autorais. Isso levanta questões sobre:
+Os modelos de IA sêo treinados com vastos conjuntos de dados, que podem incluir imagens, textos e músicas protegidos por direitos autorais. Isso levanta questões sobre:
 - Legalidade do processo de treinamento
 - Originalidade do conteúdo gerado
 - Responsabilidade sobre o uso
@@ -40,11 +40,11 @@ A política de uso comercial do conteúdo gerado por IA varia drasticamente entr
 
 #### 3. Conteúdo Gerado é Protegido?
 
-⚠️ **Importante:** Em muitas jurisdições, incluindo os Estados Unidos, o conteúdo gerado **exclusivamente** por IA (sem intervenção humana significativa) não é elegível para proteção por direitos autorais.
+⚠️ **Importante:** Em muitas jurisdições, incluindo os Estados Unidos, o conteúdo gerado **exclusivamente** por IA (sem intervençêo humana significativa) nêo é elegível para proteçêo por direitos autorais.
 
 **Isso significa:**
-- Prompt simples + output bruto = ❌ Não protegido
-- Prompt + edição humana + composição = ✅ Potencialmente protegido
+- Prompt simples + output bruto = ❌ Nêo protegido
+- Prompt + ediçêo humana + composiçêo = ✅ Potencialmente protegido
 
 ---
 
@@ -54,7 +54,7 @@ Antes de usar conteúdo gerado por IA comercialmente:
 
 - [ ] Verificar os termos de serviço da ferramenta
 - [ ] Confirmar se meu plano permite uso comercial
-- [ ] Adicionar elementos criativos próprios (edição, composição)
+- [ ] Adicionar elementos criativos próprios (ediçêo, composiçêo)
 - [ ] Documentar meu processo criativo
 - [ ] Evitar reproduzir estilos específicos de artistas vivos
 
@@ -62,21 +62,21 @@ Antes de usar conteúdo gerado por IA comercialmente:
 
 ## 🤝 Transparência com a Audiência
 
-A honestidade sobre o uso de IA na criação de conteúdo é crucial para manter a confiança do seu público.
+A honestidade sobre o uso de IA na criaçêo de conteúdo é crucial para manter a confiança do seu público.
 
 ### Práticas Recomendadas
 
-| Prática | Descrição | Quando Aplicar |
+| Prática | Descriçêo | Quando Aplicar |
 | :--- | :--- | :--- |
 | **Seja Claro** | Informe quando parte significativa é gerada por IA | Avatares, vozes, imagens centrais |
-| **Evite Enganar** | Não passar IA por humano sem contexto | Sempre que usar voz ou avatar sintético |
+| **Evite Enganar** | Nêo passar IA por humano sem contexto | Sempre que usar voz ou avatar sintético |
 | **Foque no Valor** | O público aceita IA se o conteúdo é de qualidade | Todo conteúdo |
 
 ### Exemplos de Transparência
 
 #### ✅ Bom Exemplo
 
-*"Este vídeo foi criado com ferramentas de IA (ChatGPT para roteiro, Midjourney para imagens, ElevenLabs para narração). Todo o processo criativo e edição foram feitos por mim."*
+*"Este vídeo foi criado com ferramentas de IA (ChatGPT para roteiro, Midjourney para imagens, ElevenLabs para narraçêo). Todo o processo criativo e ediçêo foram feitos por mim."*
 
 #### ❌ Mau Exemplo
 
@@ -84,7 +84,7 @@ A honestidade sobre o uso de IA na criação de conteúdo é crucial para manter
 
 ### Onde Divulgar
 
-1. **Descrição do vídeo/post**
+1. **Descriçêo do vídeo/post**
 2. **Comentário fixado**
 3. **Sobre o canal/perfil**
 4. **No próprio conteúdo** (créditos finais)
@@ -98,9 +98,9 @@ Os modelos de IA aprendem com dados do mundo real, e isso significa que eles pod
 ### Viés Algorítmico
 
 **Problema:**
-Se um modelo foi treinado predominantemente com imagens de um determinado grupo étnico ou gênero em uma profissão específica, ele pode ter dificuldade em gerar representações diversas.
+Se um modelo foi treinado predominantemente com imagens de um determinado grupo étnico ou gênero em uma profissêo específica, ele pode ter dificuldade em gerar representações diversas.
 
-**Solução:**
+**Soluçêo:**
 - ✅ Seja intencional em seus prompts
 - ✅ Busque ativamente diversidade
 - ✅ Teste variações
@@ -112,14 +112,14 @@ Se um modelo foi treinado predominantemente com imagens de um determinado grupo 
 - Pode gerar sempre homens brancos
 
 ✅ Prompt inclusivo: *"Diverse team of doctors: male, female, different ethnicities, in hospital"*
-- Gera representação mais realista
+- Gera representaçêo mais realista
 
-### Deepfakes e Desinformação
+### Deepfakes e Desinformaçêo
 
 A IA pode gerar imagens e vídeos ultrarrealistas, o que abre portas para:
 - ❌ Deepfakes maliciosos
-- ❌ Desinformação
-- ❌ Manipulação de opinião pública
+- ❌ Desinformaçêo
+- ❌ Manipulaçêo de opiniêo pública
 
 **Seu Papel:**
 Como criador de conteúdo responsável, é seu dever usar essa tecnologia para:
@@ -143,25 +143,25 @@ Antes de publicar um conteúdo criado com o auxílio de IA, pergunte-se:
 ### Transparência
 
 - [ ] Estou sendo transparente com minha audiência sobre o uso de IA?
-- [ ] A divulgação está clara e visível?
-- [ ] Não estou enganando ninguém sobre a natureza do conteúdo?
+- [ ] A divulgaçêo está clara e visível?
+- [ ] Nêo estou enganando ninguém sobre a natureza do conteúdo?
 
 ### Ética e Responsabilidade
 
-- [ ] O conteúdo é ético e não promove desinformação?
-- [ ] Não reproduz preconceitos ou ódio?
-- [ ] Respeita a diversidade e inclusão?
-- [ ] A IA está servindo como ferramenta, não como muleta?
+- [ ] O conteúdo é ético e nêo promove desinformaçêo?
+- [ ] Nêo reproduz preconceitos ou ódio?
+- [ ] Respeita a diversidade e inclusêo?
+- [ ] A IA está servindo como ferramenta, nêo como muleta?
 
 ### Qualidade e Valor
 
 - [ ] O conteúdo final tem qualidade?
 - [ ] Agrega valor real para a audiência?
-- [ ] Não é apenas "spam" gerado em massa?
+- [ ] Nêo é apenas "spam" gerado em massa?
 
 ---
 
-## 🚫 O Que NÃO Fazer com IA
+## 🚫 O Que NêO Fazer com IA
 
 ### Práticas Proibidas ou Antiéticas
 
@@ -170,7 +170,7 @@ Antes de publicar um conteúdo criado com o auxílio de IA, pergunte-se:
    - Manipular declarações de figuras públicas
    - Criar pornografia falsa
 
-2. **❌ Desinformação**
+2. **❌ Desinformaçêo**
    - Gerar notícias falsas
    - Criar "evidências" falsas
    - Manipular dados e estatísticas
@@ -191,25 +191,25 @@ Antes de publicar um conteúdo criado com o auxílio de IA, pergunte-se:
 
 ### ✅ Exemplos Positivos
 
-1. **Educação**
+1. **Educaçêo**
    - Criar materiais didáticos acessíveis
    - Traduzir conteúdo para múltiplos idiomas
    - Adaptar conteúdo para diferentes níveis
 
 2. **Acessibilidade**
-   - Narração para deficientes visuais
+   - Narraçêo para deficientes visuais
    - Legendas automáticas
-   - Tradução em tempo real
+   - Traduçêo em tempo real
 
-3. **Arte e Expressão**
+3. **Arte e Expressêo**
    - Explorar novos estilos artísticos
-   - Colaboração humano-IA
-   - Democratização da criação
+   - Colaboraçêo humano-IA
+   - Democratizaçêo da criaçêo
 
 4. **Negócios Legítimos**
    - Mockups de produtos
    - Conteúdo de marketing
-   - Automação de tarefas repetitivas
+   - Automaçêo de tarefas repetitivas
 
 ---
 
@@ -217,43 +217,43 @@ Antes de publicar um conteúdo criado com o auxílio de IA, pergunte-se:
 
 ### Cenário 1: Avatar para Canal do YouTube
 
-**Situação:** Você quer criar um avatar 3D para apresentar seu canal.
+**Situaçêo:** Você quer criar um avatar 3D para apresentar seu canal.
 
 **Abordagem Ética:**
-- ✅ Deixar claro que é um avatar (nome, descrição)
-- ✅ Mencionar na primeira aparição
-- ✅ Usar para agregar valor, não enganar
+- ✅ Deixar claro que é um avatar (nome, descriçêo)
+- ✅ Mencionar na primeira apariçêo
+- ✅ Usar para agregar valor, nêo enganar
 
 ### Cenário 2: Voz para Audiobook
 
-**Situação:** Você escreveu um e-book e quer criar versão em áudio.
+**Situaçêo:** Você escreveu um e-book e quer criar versêo em áudio.
 
 **Abordagem Ética:**
-- ✅ Informar na descrição que é voz sintética
+- ✅ Informar na descriçêo que é voz sintética
 - ✅ Se clonar sua própria voz, tudo bem
-- ✅ Não clonar voz de celebridades sem permissão
+- ✅ Nêo clonar voz de celebridades sem permissêo
 
 ### Cenário 3: Imagens para E-commerce
 
-**Situação:** Você vende produtos e quer criar mockups.
+**Situaçêo:** Você vende produtos e quer criar mockups.
 
 **Abordagem Ética:**
 - ✅ Verificar termos comerciais da ferramenta
 - ✅ Garantir que mockup representa fielmente o produto
-- ✅ Não usar para enganar sobre qualidade real
+- ✅ Nêo usar para enganar sobre qualidade real
 
 ---
 
-## 💡 Conclusão
+## 💡 Conclusêo
 
-Navegar pelas águas da ética em IA é um processo contínuo de aprendizado e adaptação. Ao adotar uma postura de responsabilidade e transparência, você não apenas se protege de problemas legais e de reputação, mas também contribui para um ecossistema de conteúdo digital mais saudável e confiável.
+Navegar pelas águas da ética em IA é um processo contínuo de aprendizado e adaptaçêo. Ao adotar uma postura de responsabilidade e transparência, você nêo apenas se protege de problemas legais e de reputaçêo, mas também contribui para um ecossistema de conteúdo digital mais saudável e confiável.
 
 ### Princípios-Chave para Lembrar
 
 1. **Transparência é sua aliada**
 2. **Adicione valor humano**
 3. **Respeite direitos e diversidade**
-4. **Use IA para construir, não destruir**
+4. **Use IA para construir, nêo destruir**
 
 ---
 
@@ -270,7 +270,7 @@ Navegar pelas águas da ética em IA é um processo contínuo de aprendizado e a
 
 3. **Reflita:**
    - Como você aplicaria esses princípios em seus projetos?
-   - Que tipo de divulgação você usará?
+   - Que tipo de divulgaçêo você usará?
 
 ---
 
@@ -278,7 +278,7 @@ Navegar pelas águas da ética em IA é um processo contínuo de aprendizado e a
 
 - 📄 [Termos de Serviço das principais ferramentas](#)
 - 🎥 [Vídeo: Ética em IA na prática](#)
-- 💬 [Discussão: Casos éticos complexos](#)
+- 💬 [Discussêo: Casos éticos complexos](#)
 - 📖 [Guia: Direitos autorais e IA](#)
 
 ---

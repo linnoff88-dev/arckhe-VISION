@@ -1,33 +1,33 @@
 # Aula 1.4: Configurando seu ambiente de trabalho
 
-**Módulo:** 1 - Introdução à Inteligência Artificial
-**Duração:** 1-2 horas
+**Módulo:** 1 - Introduçêo à Inteligência Artificial
+**Duraçêo:** 1-2 horas
 **Nível:** Iniciante
 
 ---
 
-## 📖 Introdução
+## 📖 Introduçêo
 
-Agora que você já entende o potencial da IA, conhece as principais ferramentas e está ciente das boas práticas éticas, é hora de organizar seu espaço de trabalho digital. Um ambiente bem estruturado é essencial para um fluxo de trabalho criativo, eficiente e sem estresse. Ele permite que você encontre seus arquivos facilmente, gerencie seus projetos e mantenha o foco na criação.
+Agora que você já entende o potencial da IA, conhece as principais ferramentas e está ciente das boas práticas éticas, é hora de organizar seu espaço de trabalho digital. Um ambiente bem estruturado é essencial para um fluxo de trabalho criativo, eficiente e sem estresse. Ele permite que você encontre seus arquivos facilmente, gerencie seus projetos e mantenha o foco na criaçêo.
 
-Nesta aula, vamos passar por um processo simples de configuração, desde a criação de contas nas plataformas essenciais até a organização de uma estrutura de pastas para seus projetos.
+Nesta aula, vamos passar por um processo simples de configuraçêo, desde a criaçêo de contas nas plataformas essenciais até a organizaçêo de uma estrutura de pastas para seus projetos.
 
 ---
 
 ## 🔐 1. Crie suas Contas nas Plataformas Essenciais
 
-Para começar, recomendamos que você crie contas (gratuitas, quando disponível) nas seguintes plataformas. Elas serão a base para os exercícios práticos dos próximos módulos. Ter suas contas prontas agilizará o processo de aprendizado.
+Para começar, recomendamos que você crie contas (gratuitas, quando disponível) nas seguintes plataformas. Elas serêo a base para os exercícios práticos dos próximos módulos. Ter suas contas prontas agilizará o processo de aprendizado.
 
 ### Ferramentas Essenciais (CRIE AGORA)
 
-| Ferramenta | Categoria | Link | Ação Sugerida |
+| Ferramenta | Categoria | Link | Açêo Sugerida |
 | :--- | :--- | :--- | :--- |
 | **Google/Gmail** | Essencial | [google.com](https://google.com) | Crie uma conta do Google. Será útil para muitas ferramentas. |
 | **ChatGPT** | Texto | [chat.openai.com](https://chat.openai.com) | Crie uma conta no site da OpenAI. |
-| **Canva** | Imagem/Design | [canva.com](https://canva.com) | Versão gratuita já é poderosa. |
+| **Canva** | Imagem/Design | [canva.com](https://canva.com) | Versêo gratuita já é poderosa. |
 | **RunwayML** | Vídeo | [runwayml.com](https://runwayml.com) | Oferece créditos gratuitos iniciais. |
 | **ElevenLabs** | Áudio | [elevenlabs.io](https://elevenlabs.io) | 10k caracteres gratuitos por mês. |
-| **CapCut** | Edição | [capcut.com](https://capcut.com) | Baixe app mobile ou desktop. |
+| **CapCut** | Ediçêo | [capcut.com](https://capcut.com) | Baixe app mobile ou desktop. |
 
 ###  Ferramentas Complementares (Opcional, mas recomendado)
 
@@ -49,7 +49,7 @@ Considere usar um gerenciador de senhas para guardar suas credenciais de forma s
 - **Google Password Manager** (integrado)
 - **LastPass** (freemium)
 
-Você criará contas em vários serviços, e isso ajudará a não perdê-las.
+Você criará contas em vários serviços, e isso ajudará a nêo perdê-las.
 
 ---
 
@@ -81,7 +81,7 @@ Crie uma pasta principal no seu computador chamada **`Projetos_IA`**. Dentro del
 
 ```
 📁 video_institucional_empresa_x/
-├── 📄 README.md                    # Descrição do projeto
+├── 📄 README.md                    # Descriçêo do projeto
 ├── 📁 01_Roteiros_e_Textos/
 │   ├── roteiro_v1.md
 │   ├── roteiro_final.md
@@ -107,14 +107,14 @@ Crie uma pasta principal no seu computador chamada **`Projetos_IA`**. Dentro del
     └── thumbnail.png
 ```
 
-### 📝 Descrição das Pastas
+### 📝 Descriçêo das Pastas
 
 - **`01_Roteiros_e_Textos`**: Todos os documentos de texto, roteiros do ChatGPT, ideias, brainstorms
 - **`02_Imagens_Geradas`**: Imagens do Midjourney, Leonardo, Canva, etc.
 - **`03_Vozes_e_Audios`**: Arquivos do ElevenLabs, trilhas sonoras, efeitos
-- **`04_Videos_Brutos`**: Clipes gerados pelo Runway, Pika, etc., antes da edição
+- **`04_Videos_Brutos`**: Clipes gerados pelo Runway, Pika, etc., antes da ediçêo
 - **`05_Videos_Editados`**: Arquivos de projeto do editor (CapCut, Premiere, etc.)
-- **`06_Arquivos_Finais`**: Versão final pronta para publicação
+- **`06_Arquivos_Finais`**: Versêo final pronta para publicaçêo
 
 ---
 
@@ -126,32 +126,32 @@ Com as contas criadas e as pastas organizadas, seu fluxo de trabalho básico par
 
 ```
 ┌─────────────────────────────────────┐
-│  1. IDEAÇÃO E ROTEIRO               │
+│  1. IDEAÇêO E ROTEIRO               │
 │  Ferramenta: ChatGPT                │
 │  Pasta: 01_Roteiros_e_Textos/       │
 └─────────────────────────────────────┘
             ↓
 ┌─────────────────────────────────────┐
-│  2. GERAÇÃO DE VOZ                  │
+│  2. GERAÇêO DE VOZ                  │
 │  Ferramenta: ElevenLabs             │
 │  Pasta: 03_Vozes_e_Audios/          │
 └─────────────────────────────────────┘
             ↓
 ┌─────────────────────────────────────┐
-│  3. CRIAÇÃO DE CENAS/IMAGENS        │
+│  3. CRIAÇêO DE CENAS/IMAGENS        │
 │  Ferramenta: Runway ou Leonardo.Ai  │
 │  Pasta: 04_Videos_Brutos/ ou        │
 │          02_Imagens_Geradas/        │
 └─────────────────────────────────────┘
             ↓
 ┌─────────────────────────────────────┐
-│  4. EDIÇÃO FINAL                    │
+│  4. EDIÇêO FINAL                    │
 │  Ferramenta: CapCut                 │
 │  Pasta: 05_Videos_Editados/         │
 └─────────────────────────────────────┘
             ↓
 ┌─────────────────────────────────────┐
-│  5. EXPORTAÇÃO                      │
+│  5. EXPORTAÇêO                      │
 │  Pasta: 06_Arquivos_Finais/         │
 └─────────────────────────────────────┘
 ```
@@ -176,7 +176,7 @@ Além das ferramentas de IA, considere instalar:
 
 💡 **Dica:** Faça backup dos seus `Arquivos_Finais` na nuvem!
 
-### Organização de Tarefas
+### Organizaçêo de Tarefas
 
 - **Trello** - Kanban visual
 - **Notion** - All-in-one
@@ -184,7 +184,7 @@ Além das ferramentas de IA, considere instalar:
 
 ---
 
-## 📋 5. Checklist de Configuração
+## 📋 5. Checklist de Configuraçêo
 
 Use esta checklist para garantir que você configurou tudo:
 
@@ -197,7 +197,7 @@ Use esta checklist para garantir que você configurou tudo:
 - [ ] ElevenLabs
 - [ ] CapCut instalado
 
-### Organização
+### Organizaçêo
 
 - [ ] Pasta `Projetos_IA` criada
 - [ ] Subpastas organizadas
@@ -209,7 +209,7 @@ Use esta checklist para garantir que você configurou tudo:
 
 - [ ] Editor de texto escolhido
 - [ ] Armazenamento em nuvem configurado
-- [ ] Sistema de organização de tarefas
+- [ ] Sistema de organizaçêo de tarefas
 
 ---
 
@@ -221,7 +221,7 @@ Use esta checklist para garantir que você configurou tudo:
 2. Dentro dela, crie `01_Projetos_Curso/`
 3. Crie seu primeiro projeto: `mod1_teste_ferramentas/`
 4. Dentro dele, crie todas as 6 subpastas
-5. Adicione um `README.md` com descrição do projeto
+5. Adicione um `README.md` com descriçêo do projeto
 
 ### Parte 2: Testar Fluxo (45min)
 
@@ -229,10 +229,10 @@ Vamos criar um mini-projeto para testar o fluxo completo:
 
 **Projeto:** Vídeo de 15 segundos apresentando você
 
-1. **ChatGPT** → Criar roteiro curto de apresentação
+1. **ChatGPT** → Criar roteiro curto de apresentaçêo
    - Salvar em `01_Roteiros_e_Textos/roteiro.md`
 
-2. **ElevenLabs** → Gerar narração do roteiro
+2. **ElevenLabs** → Gerar narraçêo do roteiro
    - Salvar em `03_Vozes_e_Audios/narracao.mp3`
 
 3. **Canva ou Leonardo.Ai** → Criar imagem de fundo
@@ -249,9 +249,9 @@ Vamos criar um mini-projeto para testar o fluxo completo:
 
 ---
 
-## 💡 Dicas de Organização
+## 💡 Dicas de Organizaçêo
 
-### 1. Nomeação de Arquivos
+### 1. Nomeaçêo de Arquivos
 
 Use nomes descritivos e padronizados:
 
@@ -293,7 +293,7 @@ Crie uma pasta `03_Biblioteca_Assets/` em `Projetos_IA` para guardar:
 
 ---
 
-## 🎓 Conclusão do Módulo 1
+## 🎓 Conclusêo do Módulo 1
 
 ### 🎉 Parabéns!
 
@@ -301,14 +301,14 @@ Você concluiu o **Módulo 1: Fundamentos da Inteligência Artificial**!
 
 Agora você tem:
 
-- ✅ Compreensão sólida sobre o que é IA e seu potencial
+- ✅ Compreensêo sólida sobre o que é IA e seu potencial
 - ✅ Conhecimento das principais ferramentas disponíveis
 - ✅ Base ética para usar IA de forma responsável
-- ✅ Ambiente de trabalho organizado e pronto para ação
+- ✅ Ambiente de trabalho organizado e pronto para açêo
 
 ### 📊 Próximos Passos
 
-Nos próximos módulos, vamos **mergulhar de cabeça na prática**, começando pela criação dos nossos primeiros vídeos com IA.
+Nos próximos módulos, vamos **mergulhar de cabeça na prática**, começando pela criaçêo dos nossos primeiros vídeos com IA.
 
 **Você está pronto para:**
 - Criar vídeos animados
@@ -318,7 +318,7 @@ Nos próximos módulos, vamos **mergulhar de cabeça na prática**, começando p
 
 ---
 
-## ✅ Auto-Avaliação
+## ✅ Auto-Avaliaçêo
 
 Antes de prosseguir, certifique-se de que você:
 
@@ -335,7 +335,7 @@ Antes de prosseguir, certifique-se de que você:
 
 - 📄 [Template de README.md para projetos](#)
 - 🎥 [Vídeo: Tour pelo ambiente organizado](#)
-- 💬 [Discussão: Compartilhe sua configuração](#)
+- 💬 [Discussêo: Compartilhe sua configuraçêo](#)
 - 📋 [Download: Pack de templates e checklists](#)
 
 ---
@@ -364,4 +364,4 @@ Antes de prosseguir:
 
 **Parabéns por completar o Módulo 1! 🎉**
 
-Você deu o primeiro passo rumo ao domínio da criação de conteúdo com IA!
+Você deu o primeiro passo rumo ao domínio da criaçêo de conteúdo com IA!

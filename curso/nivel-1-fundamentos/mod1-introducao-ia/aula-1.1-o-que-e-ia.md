@@ -1,16 +1,16 @@
-# Aula 1.1: O que é IA e por que usá-la na criação de conteúdo
+# Aula 1.1: O que é IA e por que usá-la na criaçêo de conteúdo
 
-**Módulo:** 1 - Introdução à Inteligência Artificial
-**Duração:** 1-2 horas
+**Módulo:** 1 - Introduçêo à Inteligência Artificial
+**Duraçêo:** 1-2 horas
 **Nível:** Iniciante
 
 ---
 
-## 📖 Introdução
+## 📖 Introduçêo
 
-A Inteligência Artificial (IA) está transformando radicalmente o cenário da criação de conteúdo digital. Ferramentas que antes eram exclusivas para grandes estúdios e profissionais com anos de experiência, agora estão acessíveis a qualquer pessoa com um computador e uma conexão à internet. Esta democratização da tecnologia permite a produção de vídeos, imagens, áudios e textos com qualidade profissional, de forma automatizada e intuitiva.
+A Inteligência Artificial (IA) está transformando radicalmente o cenário da criaçêo de conteúdo digital. Ferramentas que antes eram exclusivas para grandes estúdios e profissionais com anos de experiência, agora estêo acessíveis a qualquer pessoa com um computador e uma conexêo à internet. Esta democratizaçêo da tecnologia permite a produçêo de vídeos, imagens, áudios e textos com qualidade profissional, de forma automatizada e intuitiva.
 
-Neste curso, nosso objetivo é desmistificar a IA e mostrar como você pode utilizá-la como uma poderosa aliada para dar vida às suas ideias, mesmo que você não tenha nenhum conhecimento técnico. Vamos focar nos resultados práticos e no potencial criativo que essas ferramentas oferecem.
+Neste curso, nosso objetivo é desmistificar a IA e mostrar como você pode utilizá-la como uma poderosa aliada para dar vida às suas ideias, mesmo que você nêo tenha nenhum conhecimento técnico. Vamos focar nos resultados práticos e no potencial criativo que essas ferramentas oferecem.
 
 ---
 
@@ -18,26 +18,26 @@ Neste curso, nosso objetivo é desmistificar a IA e mostrar como você pode util
 
 No nosso contexto, a IA pode ser entendida como um conjunto de tecnologias capazes de realizar tarefas que normalmente exigiriam inteligência humana. Isso inclui:
 
-- **Geração de Texto:** Criar roteiros, artigos e posts para redes sociais.
-- **Geração de Imagens:** Desenvolver ilustrações, fotos realistas e mockups a partir de descrições textuais.
-- **Geração de Vídeo:** Animar personagens, criar cenas e editar vídeos automaticamente.
-- **Geração de Áudio:** Sintetizar vozes, criar músicas e efeitos sonoros.
+- **Geraçêo de Texto:** Criar roteiros, artigos e posts para redes sociais.
+- **Geraçêo de Imagens:** Desenvolver ilustrações, fotos realistas e mockups a partir de descrições textuais.
+- **Geraçêo de Vídeo:** Animar personagens, criar cenas e editar vídeos automaticamente.
+- **Geraçêo de Áudio:** Sintetizar vozes, criar músicas e efeitos sonoros.
 
-> "A IA não veio para substituir a criatividade humana, mas para potencializá-la. Ela é uma ferramenta que nos permite explorar novas fronteiras e contar histórias de maneiras que antes eram inimagináveis." - *INEMA, especialista em IA para conteúdo.*
+> "A IA nêo veio para substituir a criatividade humana, mas para potencializá-la. Ela é uma ferramenta que nos permite explorar novas fronteiras e contar histórias de maneiras que antes eram inimagináveis." - *INEMA, especialista em IA para conteúdo.*
 
 ---
 
-## 💡 Por que usar IA na Criação de Conteúdo?
+## 💡 Por que usar IA na Criaçêo de Conteúdo?
 
-A adoção da IA no processo criativo traz uma série de vantagens competitivas, tanto para criadores independentes quanto para empresas. A tabela abaixo resume os principais benefícios:
+A adoçêo da IA no processo criativo traz uma série de vantagens competitivas, tanto para criadores independentes quanto para empresas. A tabela abaixo resume os principais benefícios:
 
-| Benefício | Descrição |
+| Benefício | Descriçêo |
 | :--- | :--- |
-| **Agilidade e Produtividade** | Reduz drasticamente o tempo necessário para produzir conteúdo, permitindo a criação em escala. |
-| **Redução de Custos** | Diminui a necessidade de equipamentos caros e equipes grandes para produção de alta qualidade. |
-| **Acessibilidade** | Permite que pessoas sem formação técnica em design, edição ou programação possam criar conteúdo profissional. |
-| **Inovação e Criatividade** | Abre um leque de possibilidades para experimentação com estilos visuais e narrativas complexas. |
-| **Personalização** | Facilita a criação de conteúdo adaptado para diferentes públicos e plataformas. |
+| **Agilidade e Produtividade** | Reduz drasticamente o tempo necessário para produzir conteúdo, permitindo a criaçêo em escala. |
+| **Reduçêo de Custos** | Diminui a necessidade de equipamentos caros e equipes grandes para produçêo de alta qualidade. |
+| **Acessibilidade** | Permite que pessoas sem formaçêo técnica em design, ediçêo ou programaçêo possam criar conteúdo profissional. |
+| **Inovaçêo e Criatividade** | Abre um leque de possibilidades para experimentaçêo com estilos visuais e narrativas complexas. |
+| **Personalizaçêo** | Facilita a criaçêo de conteúdo adaptado para diferentes públicos e plataformas. |
 
 ---
 
@@ -45,7 +45,7 @@ A adoção da IA no processo criativo traz uma série de vantagens competitivas,
 
 ### Casos de Uso Reais
 
-- **Influenciadores Digitais** estão usando IA para criar avatares que apresentam conteúdo, expandindo sua presença online.
+- **Influenciadores Digitais** estêo usando IA para criar avatares que apresentam conteúdo, expandindo sua presença online.
 - **Pequenos Empreendedores** desenvolvem mockups de produtos para suas lojas virtuais em minutos, sem precisar contratar um fotógrafo.
 - **Educadores** criam vídeos animados para explicar conceitos complexos de forma mais didática e engajadora.
 - **Artistas e Músicos** exploram a IA para gerar novas melodias e criar videoclipes com efeitos visuais impressionantes.
@@ -65,7 +65,7 @@ A adoção da IA no processo criativo traz uma série de vantagens competitivas,
 - Posts para Instagram/Pinterest
 
 **Áudio:**
-- Podcasts com narração sintética
+- Podcasts com narraçêo sintética
 - Trilhas sonoras originais
 - Audiobooks
 - Efeitos sonoros personalizados
@@ -78,37 +78,37 @@ Ao longo dos próximos módulos, você aprenderá o passo a passo para utilizar 
 
 ### Habilidades que você desenvolverá:
 
-1. **Criação de Vídeos**
+1. **Criaçêo de Vídeos**
    - Vídeos animados com personagens
    - Avatares realistas falando
-   - Edição profissional com IA
+   - Ediçêo profissional com IA
    - Efeitos especiais (VFX)
 
-2. **Geração de Imagens**
+2. **Geraçêo de Imagens**
    - Ilustrações e arte digital
    - Fotos realistas a partir de texto
-   - Restauração e edição de imagens
+   - Restauraçêo e ediçêo de imagens
    - Mockups profissionais
 
-3. **Produção de Áudio**
-   - Narração com voz sintética natural
+3. **Produçêo de Áudio**
+   - Narraçêo com voz sintética natural
    - Clonagem ética de voz
-   - Criação de músicas originais
-   - Edição e masterização de áudio
+   - Criaçêo de músicas originais
+   - Ediçêo e masterizaçêo de áudio
 
-4. **Automação**
+4. **Automaçêo**
    - Fluxos de trabalho automatizados
-   - Integração de ferramentas
-   - Produção em escala
+   - Integraçêo de ferramentas
+   - Produçêo em escala
    - Chatbots e assistentes
 
 ---
 
-## 📊 Transformação Digital na Prática
+## 📊 Transformaçêo Digital na Prática
 
 ### Antes da IA
 
-- 💰 Alto custo de produção
+- 💰 Alto custo de produçêo
 - ⏰ Semanas para criar um vídeo
 - 👥 Necessidade de equipe grande
 - 📚 Anos de aprendizado técnico
@@ -134,7 +134,7 @@ Você está aqui! Aprenda os conceitos básicos e crie seus primeiros conteúdos
 ### 🔵 Nível 2: Desenvolvimento
 Aprimore técnicas e domine ferramentas avançadas.
 
-### 🟣 Nível 3: Especialização
+### 🟣 Nível 3: Especializaçêo
 Monetize suas habilidades e crie negócios com IA.
 
 ---
@@ -144,8 +144,8 @@ Monetize suas habilidades e crie negócios com IA.
 Marque conforme você avança:
 
 - [ ] Compreendi o que é IA generativa
-- [ ] Entendi os benefícios da IA para criação de conteúdo
-- [ ] Conheço exemplos práticos de aplicação
+- [ ] Entendi os benefícios da IA para criaçêo de conteúdo
+- [ ] Conheço exemplos práticos de aplicaçêo
 - [ ] Tenho clareza sobre o que vou aprender
 - [ ] Estou motivado para continuar o curso
 
@@ -153,17 +153,17 @@ Marque conforme você avança:
 
 ## 🎯 Exercício Prático
 
-### Reflexão Pessoal (15 minutos)
+### Reflexêo Pessoal (15 minutos)
 
 Responda as seguintes perguntas em um documento ou caderno:
 
 1. **Qual tipo de conteúdo você mais deseja criar?** (vídeo, imagem, áudio, texto)
 2. **Por que você quer aprender IA?** (hobbie, negócio, carreira)
 3. **Que problema a IA pode resolver para você?** (tempo, custo, habilidade)
-4. **Qual seu maior receio em relação à IA?** (ética, complexidade, custo)
+4. **Qual seu maior receio em relaçêo à IA?** (ética, complexidade, custo)
 5. **Como você imagina usando IA daqui a 6 meses?**
 
-**Objetivo:** Esta reflexão ajudará você a personalizar seu aprendizado e manter o foco.
+**Objetivo:** Esta reflexêo ajudará você a personalizar seu aprendizado e manter o foco.
 
 ---
 
@@ -171,16 +171,16 @@ Responda as seguintes perguntas em um documento ou caderno:
 
 - 📹 [Vídeo complementar: "IA na Prática"](#) (em breve)
 - 📄 [Artigo: "História da IA Generativa"](#) (em breve)
-- 💬 [Discussão: Compartilhe suas expectativas](https://github.com/SEU-USUARIO/VISION/discussions)
+- 💬 [Discussêo: Compartilhe suas expectativas](https://github.com/SEU-USUARIO/VISION/discussions)
 
 ---
 
 ## 🔑 Conceitos-Chave
 
 - **IA Generativa:** IA que cria novo conteúdo (texto, imagem, áudio, vídeo)
-- **Prompt:** Instrução em texto dada à IA
+- **Prompt:** Instruçêo em texto dada à IA
 - **Modelo:** Sistema de IA treinado para uma tarefa específica
-- **Text-to-X:** Geração de conteúdo a partir de descrições textuais
+- **Text-to-X:** Geraçêo de conteúdo a partir de descrições textuais
 
 ---
 
@@ -195,16 +195,16 @@ Prepare-se para conhecer as ferramentas que usaremos!
 ## 💬 Dúvidas Frequentes
 
 **P: Preciso saber programar para usar IA?**
-R: Não! Este curso é para pessoas sem conhecimento técnico.
+R: Nêo! Este curso é para pessoas sem conhecimento técnico.
 
-**P: As ferramentas são caras?**
+**P: As ferramentas sêo caras?**
 R: Muitas têm planos gratuitos. Mostraremos opções para todos os bolsos.
 
 **P: Quanto tempo leva para aprender?**
 R: Você criará seu primeiro conteúdo ainda neste módulo!
 
 **P: A IA vai substituir minha criatividade?**
-R: Não, ela potencializa! Você ainda é o diretor criativo.
+R: Nêo, ela potencializa! Você ainda é o diretor criativo.
 
 ---
 

@@ -1,28 +1,28 @@
-# 🟣 Nível 3: Especialização
+# 🟣 Nível 3: Especializaçêo
 
-**Duração estimada:** 25-30 horas
+**Duraçêo estimada:** 25-30 horas
 **Nível:** Avançado
 **Pré-requisitos:** Níveis 1 e 2 concluídos
 
 ---
 
-## 📖 Visão Geral
+## 📖 Visêo Geral
 
-Neste nível final, você aprenderá a transformar suas habilidades em negócio. Exploraremos estratégias de monetização, marketing digital, ferramentas de ponta e projetos práticos para consolidar todo o aprendizado.
+Neste nível final, você aprenderá a transformar suas habilidades em negócio. Exploraremos estratégias de monetizaçêo, marketing digital, ferramentas de ponta e projetos práticos para consolidar todo o aprendizado.
 
 ---
 
 ## 📚 Módulos
 
-### [Módulo 8: Monetização e Marketing Digital](mod8-monetizacao/)
-**Duração:** 10-12 horas
+### [Módulo 8: Monetizaçêo e Marketing Digital](mod8-monetizacao/)
+**Duraçêo:** 10-12 horas
 
-- Aula 8.1: Estratégias de monetização
+- Aula 8.1: Estratégias de monetizaçêo
 - Aula 8.2: Criando produtos digitais para venda
 - Aula 8.3: Marketing de conteúdo e crescimento de audiência
 
 **O que você vai aprender:**
-- Modelos de monetização (cursos, serviços, produtos)
+- Modelos de monetizaçêo (cursos, serviços, produtos)
 - Criar infoprodutos com IA
 - Estratégias de growth hacking
 - Marketing de conteúdo efetivo
@@ -31,7 +31,7 @@ Neste nível final, você aprenderá a transformar suas habilidades em negócio.
 ---
 
 ### [Módulo 9: Ferramentas Avançadas e Futuro da IA](mod9-ferramentas-avancadas/)
-**Duração:** 5-7 horas
+**Duraçêo:** 5-7 horas
 
 - Aula 9.1: Deepfakes éticos e responsáveis
 - Aula 9.2: O futuro da IA e as próximas tendências
@@ -46,7 +46,7 @@ Neste nível final, você aprenderá a transformar suas habilidades em negócio.
 ---
 
 ### [Módulo 10: Projetos Práticos e Desafios](mod10-projetos-praticos/)
-**Duração:** 8-10 horas
+**Duraçêo:** 8-10 horas
 
 - Aula 10.1: Projeto - Canal automatizado no YouTube
 - Aula 10.2: Desafio Final - Lançamento de produto digital
@@ -56,21 +56,21 @@ Neste nível final, você aprenderá a transformar suas habilidades em negócio.
 - Estruturar infoproduto completo
 - Lançar e promover produto
 - Análise de métricas
-- Escalar operação
+- Escalar operaçêo
 
 ---
 
-### [Módulo 11: Conclusão e Próximos Passos](mod11-conclusao/)
-**Duração:** 2-3 horas
+### [Módulo 11: Conclusêo e Próximos Passos](mod11-conclusao/)
+**Duraçêo:** 2-3 horas
 
-- Aula 11.1: Conclusão do curso
+- Aula 11.1: Conclusêo do curso
 - Próximos passos na jornada
 - Recursos adicionais
 - Comunidade e networking
 
 **O que você vai receber:**
-- Certificado de conclusão
-- Roadmap de especialização
+- Certificado de conclusêo
+- Roadmap de especializaçêo
 - Lista de recursos
 - Acesso à comunidade exclusiva
 
@@ -93,29 +93,29 @@ Ao completar este nível, você será capaz de:
 
 **Desafio MASTER:** Escolha uma das opções abaixo e execute completamente.
 
-### Opção A: Canal Automatizado
+### Opçêo A: Canal Automatizado
 - Criar canal no YouTube com 5 vídeos prontos
-- Sistema de produção automatizado
+- Sistema de produçêo automatizado
 - Estratégia de crescimento definida
-- Plano de monetização
+- Plano de monetizaçêo
 
-### Opção B: Produto Digital
+### Opçêo B: Produto Digital
 - Criar infoproduto completo (curso mini, ebook, template pack)
 - Página de vendas profissional
 - Estratégia de lançamento
-- Primeiras vendas/validação
+- Primeiras vendas/validaçêo
 
-### Opção C: Agência/Serviço
+### Opçêo C: Agência/Serviço
 - Portfólio profissional completo
 - 3 casos de estudo documentados
-- Estratégia de aquisição de clientes
-- Precificação e proposta comercial
+- Estratégia de aquisiçêo de clientes
+- Precificaçêo e proposta comercial
 
-**Critérios de avaliação:**
-- Execução completa do projeto
+**Critérios de avaliaçêo:**
+- Execuçêo completa do projeto
 - Qualidade técnica e criativa
 - Potencial de mercado/viabilidade
-- Documentação e apresentação
+- Documentaçêo e apresentaçêo
 
 ---
 
@@ -141,8 +141,8 @@ Para atuar profissionalmente, considere investir em:
 Após este curso, você estará preparado para:
 
 1. **Freelancer/Prestador de Serviços**
-   - Criação de conteúdo para empresas
-   - Produção de vídeos publicitários
+   - Criaçêo de conteúdo para empresas
+   - Produçêo de vídeos publicitários
    - Design de identidade visual
 
 2. **Criador de Conteúdo**
@@ -157,7 +157,7 @@ Após este curso, você estará preparado para:
 
 4. **Agência/Empresa**
    - Agência de conteúdo com IA
-   - SaaS de automação
+   - SaaS de automaçêo
    - Consultoria em IA
 
 ---
@@ -167,14 +167,14 @@ Após este curso, você estará preparado para:
 Ao concluir este nível, você deve ter:
 
 - ✅ Portfólio com pelo menos 10 projetos
-- ✅ Primeira monetização ou cliente
+- ✅ Primeira monetizaçêo ou cliente
 - ✅ Audiência inicial (100+ seguidores)
-- ✅ Sistema de produção documentado
+- ✅ Sistema de produçêo documentado
 - ✅ Roadmap de 6 meses definido
 
 ---
 
-## 🎓 Certificação
+## 🎓 Certificaçêo
 
 Ao completar todos os requisitos:
 
@@ -184,7 +184,7 @@ Ao completar todos os requisitos:
 4. ✅ Compartilhar resultados
 
 Você receberá:
-- 🏆 Certificado de Conclusão digital
+- 🏆 Certificado de Conclusêo digital
 - 🌟 Badge para LinkedIn
 - 🤝 Acesso à comunidade Alumni
 - 📚 Biblioteca de recursos exclusivos
@@ -197,7 +197,7 @@ Você receberá:
 2. **Valide suas ideias** antes de executar completamente
 3. **Teste diferentes nichos** - encontre seu diferencial
 4. **Network** - conecte-se com outros alunos e profissionais
-5. **Documente tudo** - seu processo é tão valioso quanto o resultado
+5. **Documente tudo** - seu processo é têo valioso quanto o resultado
 
 ---
 

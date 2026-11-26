@@ -1,4 +1,4 @@
-﻿# ðŸŽ¬ VISION - Audiovisual com InteligÃªncia Artificial
+ï»¿# ê°Å¸Å½Â¬ VISION - Audiovisual com InteligêÂªncia Artificial
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,142 +6,142 @@
 </div>
 
 
-> **Domine a criaÃ§Ã£o de conteÃºdo audiovisual com IA - Do zero ao profissional**
+> **Domine a criaêÂ§êÂ£o de conteêÂºdo audiovisual com IA - Do zero ao profissional**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![PortuguÃªs](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-green.svg)](README.md)
+[![PortuguêÂªs](https://img.shields.io/badge/Idioma-Portugu%C3%AAs-green.svg)](README.md)
 [![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-red.svg)](https://github.com)
 
 ---
 
-## ðŸ“– Sobre o Projeto
+## ê°Å¸ââ Sobre o Projeto
 
-**VISION** Ã© um curso completo e gratuito sobre criaÃ§Ã£o de conteÃºdo audiovisual utilizando InteligÃªncia Artificial. Estruturado em **3 nÃ­veis progressivos**, o curso abrange desde os fundamentos atÃ© tÃ©cnicas avanÃ§adas de monetizaÃ§Ã£o e automaÃ§Ã£o.
+**VISION** êÂ© um curso completo e gratuito sobre criaêÂ§êÂ£o de conteêÂºdo audiovisual utilizando InteligêÂªncia Artificial. Estruturado em **3 nêÂ­veis progressivos**, o curso abrange desde os fundamentos atêÂ© têÂ©cnicas avanêÂ§adas de monetizaêÂ§êÂ£o e automaêÂ§êÂ£o.
 
-### âœ¨ Destaques
+### ê¢ÅÂ¨ Destaques
 
-- ðŸŽ“ **75-90 horas** de conteÃºdo prÃ¡tico
-- ðŸ“š **11 mÃ³dulos** organizados por nÃ­vel de dificuldade
-- ðŸ› ï¸ **Ferramentas modernas**: RunwayML, Midjourney, ElevenLabs, Suno AI e mais
-- ðŸ’° **Foco em monetizaÃ§Ã£o** e aplicaÃ§Ã£o profissional
-- ðŸŒ **100% gratuito** e open source
-- ðŸ‡§ðŸ‡· **ConteÃºdo em portuguÃªs brasileiro**
-
----
-
-## ðŸŽ¯ Para Quem Ã© Este Curso?
-
-- ðŸŽ¨ **Criadores de conteÃºdo** que querem aumentar produtividade
-- ðŸ’¼ **Empreendedores digitais** buscando novas oportunidades
-- ðŸŽ“ **Estudantes** de comunicaÃ§Ã£o, design e Ã¡reas correlatas
-- ðŸ”„ **Profissionais em transiÃ§Ã£o** de carreira
-- ðŸ‘¨â€ðŸ« **Educadores** querendo explorar novas ferramentas
-- ðŸŽµ **Artistas e mÃºsicos** interessados em IA criativa
+- ê°Å¸Å½â **75-90 horas** de conteêÂºdo prêÂ¡tico
+- ê°Å¸âÅ¡ **11 mêÂ³dulos** organizados por nêÂ­vel de dificuldade
+- ê°Å¸âºÂ ê¯Â¸Â **Ferramentas modernas**: RunwayML, Midjourney, ElevenLabs, Suno AI e mais
+- ê°Å¸âÂ° **Foco em monetizaêÂ§êÂ£o** e aplicaêÂ§êÂ£o profissional
+- ê°Å¸ÅÂ **100% gratuito** e open source
+- ê°Å¸â¡Â§ê°Å¸â¡Â· **ConteêÂºdo em portuguêÂªs brasileiro**
 
 ---
 
-## ðŸ“š Estrutura do Curso
+## ê°Å¸Å½Â¯ Para Quem êÂ© Este Curso?
 
-### ðŸŸ¢ NÃ­vel 1: Fundamentos (20-25h)
+- ê°Å¸Å½Â¨ **Criadores de conteêÂºdo** que querem aumentar produtividade
+- ê°Å¸âÂ¼ **Empreendedores digitais** buscando novas oportunidades
+- ê°Å¸Å½â **Estudantes** de comunicaêÂ§êÂ£o, design e êÂ¡reas correlatas
+- ê°Å¸ââ **Profissionais em transiêÂ§êÂ£o** de carreira
+- ê°Å¸âÂ¨ê¢â¬Âê°Å¸ÂÂ« **Educadores** querendo explorar novas ferramentas
+- ê°Å¸Å½Âµ **Artistas e mêÂºsicos** interessados em IA criativa
 
-**Aprenda os conceitos bÃ¡sicos e crie seus primeiros conteÃºdos com IA**
+---
 
-- **MÃ³dulo 1**: IntroduÃ§Ã£o Ã  InteligÃªncia Artificial
-  - O que Ã© IA e por que usÃ¡-la
+## ê°Å¸âÅ¡ Estrutura do Curso
+
+### ê°Å¸Å¸Â¢ NêÂ­vel 1: Fundamentos (20-25h)
+
+**Aprenda os conceitos bêÂ¡sicos e crie seus primeiros conteêÂºdos com IA**
+
+- **MêÂ³dulo 1**: IntroduêÂ§êÂ£o êÂ  InteligêÂªncia Artificial
+  - O que êÂ© IA e por que usêÂ¡-la
   - Principais ferramentas
-  - Ã‰tica e boas prÃ¡ticas
-  - ConfiguraÃ§Ã£o do ambiente
+  - êâ°tica e boas prêÂ¡ticas
+  - ConfiguraêÂ§êÂ£o do ambiente
 
-- **MÃ³dulo 2**: Primeiros Passos com VÃ­deos
-  - VÃ­deos simples com IA
-  - Adicionando voz sintÃ©tica
+- **MêÂ³dulo 2**: Primeiros Passos com VêÂ­deos
+  - VêÂ­deos simples com IA
+  - Adicionando voz sintêÂ©tica
   - Text-to-video
 
-- **MÃ³dulo 3**: CriaÃ§Ã£o BÃ¡sica de Imagens
-  - RestauraÃ§Ã£o de fotos
-  - ConversÃ£o para desenhos
-  - Prompts bÃ¡sicos
+- **MêÂ³dulo 3**: CriaêÂ§êÂ£o BêÂ¡sica de Imagens
+  - RestauraêÂ§êÂ£o de fotos
+  - ConversêÂ£o para desenhos
+  - Prompts bêÂ¡sicos
   - Mockups de produtos
 
-[âž¡ï¸ Ver conteÃºdo completo do NÃ­vel 1](curso/nivel-1-fundamentos/)
+[ê¢Å¾Â¡ê¯Â¸Â Ver conteêÂºdo completo do NêÂ­vel 1](curso/nivel-1-fundamentos/)
 
 ---
 
-### ðŸ”µ NÃ­vel 2: Desenvolvimento (30-35h)
+### ê°Å¸âÂµ NêÂ­vel 2: Desenvolvimento (30-35h)
 
-**Aprimore suas habilidades e domine tÃ©cnicas avanÃ§adas**
+**Aprimore suas habilidades e domine têÂ©cnicas avanêÂ§adas**
 
-- **MÃ³dulo 4**: ProduÃ§Ã£o AvanÃ§ada de VÃ­deos
+- **MêÂ³dulo 4**: ProduêÂ§êÂ£o AvanêÂ§ada de VêÂ­deos
   - Mascotes animados
   - RunwayML em profundidade
-  - TransformaÃ§Ã£o de vÃ­deos em avatares
-  - EdiÃ§Ã£o viral com CapCut
+  - TransformaêÂ§êÂ£o de vêÂ­deos em avatares
+  - EdiêÂ§êÂ£o viral com CapCut
   - VFX com IA
 
-- **MÃ³dulo 5**: TÃ©cnicas AvanÃ§adas de Imagens
-  - VetorizaÃ§Ã£o
+- **MêÂ³dulo 5**: TêÂ©cnicas AvanêÂ§adas de Imagens
+  - VetorizaêÂ§êÂ£o
   - Personagens consistentes
   - Imagens realistas
   - Mockups profissionais
 
-- **MÃ³dulo 6**: Ãudio e MÃºsica com IA
-  - CriaÃ§Ã£o de mÃºsicas
+- **MêÂ³dulo 6**: êÂudio e MêÂºsica com IA
+  - CriaêÂ§êÂ£o de mêÂºsicas
   - Clonagem de voz
-  - EdiÃ§Ã£o de Ã¡udio
+  - EdiêÂ§êÂ£o de êÂ¡udio
 
-- **MÃ³dulo 7**: AutomaÃ§Ã£o e Produtividade
+- **MêÂ³dulo 7**: AutomaêÂ§êÂ£o e Produtividade
   - Zapier e Make
   - Chatbots e assistentes
 
-[âž¡ï¸ Ver conteÃºdo completo do NÃ­vel 2](curso/nivel-2-desenvolvimento/)
+[ê¢Å¾Â¡ê¯Â¸Â Ver conteêÂºdo completo do NêÂ­vel 2](curso/nivel-2-desenvolvimento/)
 
 ---
 
-### ðŸŸ£ NÃ­vel 3: EspecializaÃ§Ã£o (25-30h)
+### ê°Å¸Å¸Â£ NêÂ­vel 3: EspecializaêÂ§êÂ£o (25-30h)
 
-**Transforme suas habilidades em negÃ³cio e domine o futuro da IA**
+**Transforme suas habilidades em negêÂ³cio e domine o futuro da IA**
 
-- **MÃ³dulo 8**: MonetizaÃ§Ã£o e Marketing Digital
-  - EstratÃ©gias de monetizaÃ§Ã£o
+- **MêÂ³dulo 8**: MonetizaêÂ§êÂ£o e Marketing Digital
+  - EstratêÂ©gias de monetizaêÂ§êÂ£o
   - Produtos digitais
-  - Marketing de conteÃºdo
+  - Marketing de conteêÂºdo
 
-- **MÃ³dulo 9**: Ferramentas AvanÃ§adas e Futuro da IA
-  - Deepfakes Ã©ticos
-  - TendÃªncias e futuro
+- **MêÂ³dulo 9**: Ferramentas AvanêÂ§adas e Futuro da IA
+  - Deepfakes êÂ©ticos
+  - TendêÂªncias e futuro
 
-- **MÃ³dulo 10**: Projetos PrÃ¡ticos e Desafios
+- **MêÂ³dulo 10**: Projetos PrêÂ¡ticos e Desafios
   - Canal automatizado no YouTube
-  - LanÃ§amento de produto digital
+  - LanêÂ§amento de produto digital
 
-- **MÃ³dulo 11**: ConclusÃ£o
-  - Encerramento e prÃ³ximos passos
+- **MêÂ³dulo 11**: ConclusêÂ£o
+  - Encerramento e prêÂ³ximos passos
 
-[âž¡ï¸ Ver conteÃºdo completo do NÃ­vel 3](curso/nivel-3-especializacao/)
+[ê¢Å¾Â¡ê¯Â¸Â Ver conteêÂºdo completo do NêÂ­vel 3](curso/nivel-3-especializacao/)
 
 ---
 
-## ðŸš€ Como ComeÃ§ar
+## ê°Å¸Å¡â¬ Como ComeêÂ§ar
 
-### PrÃ©-requisitos
+### PrêÂ©-requisitos
 
-- âœ… Computador com acesso Ã  internet
-- âœ… Vontade de aprender e experimentar
-- âŒ **NÃ£o Ã© necessÃ¡rio** conhecimento em programaÃ§Ã£o ou design
+- ê¢Åâ¦ Computador com acesso êÂ  internet
+- ê¢Åâ¦ Vontade de aprender e experimentar
+- ê¢ÂÅ **NêÂ£o êÂ© necessêÂ¡rio** conhecimento em programaêÂ§êÂ£o ou design
 
 ### Passos
 
-1. **Clone ou baixe** este repositÃ³rio
-2. **Comece pelo** [MÃ³dulo 1 - IntroduÃ§Ã£o Ã  IA](curso/nivel-1-fundamentos/mod1-introducao-ia/)
-3. **Siga a ordem** dos mÃ³dulos para melhor aproveitamento
-4. **Pratique** - cada aula tem exercÃ­cios
-5. **Compartilhe** seus projetos e peÃ§a feedback
+1. **Clone ou baixe** este repositêÂ³rio
+2. **Comece pelo** [MêÂ³dulo 1 - IntroduêÂ§êÂ£o êÂ  IA](curso/nivel-1-fundamentos/mod1-introducao-ia/)
+3. **Siga a ordem** dos mêÂ³dulos para melhor aproveitamento
+4. **Pratique** - cada aula tem exercêÂ­cios
+5. **Compartilhe** seus projetos e peêÂ§a feedback
 
 ---
 
-## ðŸ› ï¸ Ferramentas Utilizadas
+## ê°Å¸âºÂ ê¯Â¸Â Ferramentas Utilizadas
 
-### VÃ­deo
+### VêÂ­deo
 - RunwayML
 - Pika Labs
 - HeyGen
@@ -156,7 +156,7 @@
 - Placeit
 - Canva
 
-### Ãudio
+### êÂudio
 - ElevenLabs
 - Murf.ai
 - Suno AI
@@ -165,104 +165,104 @@
 - ChatGPT
 - Google Gemini
 
-[âž¡ï¸ Ver lista completa de ferramentas](docs/ferramentas.md)
+[ê¢Å¾Â¡ê¯Â¸Â Ver lista completa de ferramentas](docs/ferramentas.md)
 
 ---
 
-## ðŸŽ¨ Design System
+## ê°Å¸Å½Â¨ Design System
 
 Este projeto utiliza um design system profissional baseado no site [FEP](https://inematds.github.io/FEP/).
 
-**CaracterÃ­sticas:**
-- âœ… Responsivo e acessÃ­vel (WCAG 2.1)
-- âœ… CSS Variables para fÃ¡cil customizaÃ§Ã£o
-- âœ… Componentes reutilizÃ¡veis
-- âœ… AnimaÃ§Ãµes suaves
+**CaracterêÂ­sticas:**
+- ê¢Åâ¦ Responsivo e acessêÂ­vel (WCAG 2.1)
+- ê¢Åâ¦ CSS Variables para fêÂ¡cil customizaêÂ§êÂ£o
+- ê¢Åâ¦ Componentes reutilizêÂ¡veis
+- ê¢Åâ¦ AnimaêÂ§êÂµes suaves
 
-[âž¡ï¸ Ver documentaÃ§Ã£o completa do Design System](docs/design-system.md)
+[ê¢Å¾Â¡ê¯Â¸Â Ver documentaêÂ§êÂ£o completa do Design System](docs/design-system.md)
 
 ---
 
-## ðŸ“‚ Estrutura do RepositÃ³rio
+## ê°Å¸ââ Estrutura do RepositêÂ³rio
 
 ```
 VISION/
-â”œâ”€â”€ README.md                          # VocÃª estÃ¡ aqui
-â”œâ”€â”€ docs/                              # DocumentaÃ§Ã£o geral
-â”‚   â”œâ”€â”€ design-system.md
-â”‚   â”œâ”€â”€ AVALIACAO_CONTEUDO.md
-â”‚   â””â”€â”€ CONTRIBUTING.md
-â”œâ”€â”€ curso/                             # ConteÃºdo do curso
-â”‚   â”œâ”€â”€ nivel-1-fundamentos/
-â”‚   â”‚   â”œâ”€â”€ mod1-introducao-ia/
-â”‚   â”‚   â”œâ”€â”€ mod2-primeiros-videos/
-â”‚   â”‚   â””â”€â”€ mod3-criacao-imagens/
-â”‚   â”œâ”€â”€ nivel-2-desenvolvimento/
-â”‚   â”‚   â”œâ”€â”€ mod4-producao-videos/
-â”‚   â”‚   â”œâ”€â”€ mod5-tecnicas-imagens/
-â”‚   â”‚   â”œâ”€â”€ mod6-audio-musica/
-â”‚   â”‚   â””â”€â”€ mod7-automacao/
-â”‚   â””â”€â”€ nivel-3-especializacao/
-â”‚       â”œâ”€â”€ mod8-monetizacao/
-â”‚       â”œâ”€â”€ mod9-ferramentas-avancadas/
-â”‚       â”œâ”€â”€ mod10-projetos-praticos/
-â”‚       â””â”€â”€ mod11-conclusao/
-â”œâ”€â”€ css/                               # Estilos
-â”‚   â””â”€â”€ vision-styles.css
-â”œâ”€â”€ js/                                # JavaScript
-â”‚   â””â”€â”€ main.js
-â”œâ”€â”€ assets/                            # Recursos
-â”‚   â”œâ”€â”€ images/
-â”‚   â””â”€â”€ icons/
-â””â”€â”€ index.html                         # PÃ¡gina inicial
+ê¢âÅê¢ââ¬ê¢ââ¬ README.md                          # VocêÂª estêÂ¡ aqui
+ê¢âÅê¢ââ¬ê¢ââ¬ docs/                              # DocumentaêÂ§êÂ£o geral
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ design-system.md
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ AVALIACAO_CONTEUDO.md
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ CONTRIBUTING.md
+ê¢âÅê¢ââ¬ê¢ââ¬ curso/                             # ConteêÂºdo do curso
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ nivel-1-fundamentos/
+ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ mod1-introducao-ia/
+ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ mod2-primeiros-videos/
+ê¢ââ   ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ mod3-criacao-imagens/
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ nivel-2-desenvolvimento/
+ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ mod4-producao-videos/
+ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ mod5-tecnicas-imagens/
+ê¢ââ   ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ mod6-audio-musica/
+ê¢ââ   ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ mod7-automacao/
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ nivel-3-especializacao/
+ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ mod8-monetizacao/
+ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ mod9-ferramentas-avancadas/
+ê¢ââ       ê¢âÅê¢ââ¬ê¢ââ¬ mod10-projetos-praticos/
+ê¢ââ       ê¢ââê¢ââ¬ê¢ââ¬ mod11-conclusao/
+ê¢âÅê¢ââ¬ê¢ââ¬ css/                               # Estilos
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ vision-styles.css
+ê¢âÅê¢ââ¬ê¢ââ¬ js/                                # JavaScript
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ main.js
+ê¢âÅê¢ââ¬ê¢ââ¬ assets/                            # Recursos
+ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ images/
+ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ icons/
+ê¢ââê¢ââ¬ê¢ââ¬ index.html                         # PêÂ¡gina inicial
 ```
 
 ---
 
-## ðŸ¤ Como Contribuir
+## ê°Å¸Â¤Â Como Contribuir
 
-ContribuiÃ§Ãµes sÃ£o muito bem-vindas! ðŸŽ‰
+ContribuiêÂ§êÂµes sêÂ£o muito bem-vindas! ê°Å¸Å½â°
 
-1. FaÃ§a um **fork** do projeto
+1. FaêÂ§a um **fork** do projeto
 2. Crie uma **branch** para sua feature (`git checkout -b feature/MinhaFeature`)
-3. **Commit** suas mudanÃ§as (`git commit -m 'Adiciona MinhaFeature'`)
+3. **Commit** suas mudanêÂ§as (`git commit -m 'Adiciona MinhaFeature'`)
 4. **Push** para a branch (`git push origin feature/MinhaFeature`)
 5. Abra um **Pull Request**
 
-[âž¡ï¸ Ver guia completo de contribuiÃ§Ã£o](docs/CONTRIBUTING.md)
+[ê¢Å¾Â¡ê¯Â¸Â Ver guia completo de contribuiêÂ§êÂ£o](docs/CONTRIBUTING.md)
 
 ---
 
-## ðŸ“œ LicenÃ§a
+## ê°Å¸âÅ LicenêÂ§a
 
-Este projeto estÃ¡ sob a licenÃ§a **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto estêÂ¡ sob a licenêÂ§a **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 
-## ðŸŒŸ Apoie o Projeto
+## ê°Å¸ÅÅ¸ Apoie o Projeto
 
 Se este curso te ajudou, considere:
 
-- â­ Dar uma **estrela** no repositÃ³rio
-- ðŸ“¢ **Compartilhar** com amigos e colegas
-- ðŸ’¬ Abrir **issues** com sugestÃµes
-- ðŸ¤ **Contribuir** com conteÃºdo
+- ê¢Â­Â Dar uma **estrela** no repositêÂ³rio
+- ê°Å¸âÂ¢ **Compartilhar** com amigos e colegas
+- ê°Å¸âÂ¬ Abrir **issues** com sugestêÂµes
+- ê°Å¸Â¤Â **Contribuir** com conteêÂºdo
 
 ---
 
-## ðŸ“§ Contato
+## ê°Å¸âÂ§ Contato
 
-DÃºvidas ou sugestÃµes? Abra uma [issue](https://github.com/SEU-USUARIO/VISION/issues) ou entre em contato:
+DêÂºvidas ou sugestêÂµes? Abra uma [issue](https://github.com/SEU-USUARIO/VISION/issues) ou entre em contato:
 
-- ðŸ’¼ LinkedIn: [Seu LinkedIn]
-- ðŸ¦ Twitter: [@SeuTwitter]
-- ðŸ“§ Email: seu@email.com
+- ê°Å¸âÂ¼ LinkedIn: [Seu LinkedIn]
+- ê°Å¸ÂÂ¦ Twitter: [@SeuTwitter]
+- ê°Å¸âÂ§ Email: seu@email.com
 
 ---
 
-## ðŸ™ Agradecimentos
+## ê°Å¸â¢Â Agradecimentos
 
-Este projeto foi inspirado e desenvolvido com base em conteÃºdo de especialistas em IA e criaÃ§Ã£o de conteÃºdo digital.
+Este projeto foi inspirado e desenvolvido com base em conteêÂºdo de especialistas em IA e criaêÂ§êÂ£o de conteêÂºdo digital.
 
 Agradecimento especial ao projeto [FEP](https://inematds.github.io/FEP/) pelo design system inspirador.
 
@@ -270,9 +270,9 @@ Agradecimento especial ao projeto [FEP](https://inematds.github.io/FEP/) pelo de
 
 <div align="center">
 
-**Desenvolvido com â¤ï¸ para democratizar o acesso Ã  criaÃ§Ã£o de conteÃºdo com IA**
+**Desenvolvido com ê¢ÂÂ¤ê¯Â¸Â para democratizar o acesso êÂ  criaêÂ§êÂ£o de conteêÂºdo com IA**
 
-[â¬† Voltar ao topo](#-vision---audiovisual-com-inteligÃªncia-artificial)
+[ê¢Â¬â  Voltar ao topo](#-vision---audiovisual-com-inteligêÂªncia-artificial)
 
 </div>
 
@@ -280,7 +280,7 @@ Agradecimento especial ao projeto [FEP](https://inematds.github.io/FEP/) pelo de
 ## Mais no INEMA.CLUB
 
 - [Ficha completa deste curso](https://www.inema.club/cursos/34-vision/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
 - [Todos os cursos](https://www.inema.club/cursos/)
 <!-- /inema-backlink:v1 -->
 

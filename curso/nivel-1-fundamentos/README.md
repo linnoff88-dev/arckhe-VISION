@@ -1,21 +1,21 @@
 # 🟢 Nível 1: Fundamentos
 
-**Duração estimada:** 20-25 horas
+**Duraçêo estimada:** 20-25 horas
 **Nível:** Iniciante
 **Pré-requisitos:** Nenhum
 
 ---
 
-## 📖 Visão Geral
+## 📖 Visêo Geral
 
-Neste nível, você aprenderá os conceitos básicos da Inteligência Artificial aplicada à criação de conteúdo audiovisual. Ao final, você será capaz de criar vídeos simples, gerar imagens com prompts e adicionar narração com voz sintética.
+Neste nível, você aprenderá os conceitos básicos da Inteligência Artificial aplicada à criaçêo de conteúdo audiovisual. Ao final, você será capaz de criar vídeos simples, gerar imagens com prompts e adicionar narraçêo com voz sintética.
 
 ---
 
 ## 📚 Módulos
 
-### [Módulo 1: Introdução à Inteligência Artificial](mod1-introducao-ia/)
-**Duração:** 6-8 horas
+### [Módulo 1: Introduçêo à Inteligência Artificial](mod1-introducao-ia/)
+**Duraçêo:** 6-8 horas
 
 - Aula 1.1: O que é IA e por que usá-la
 - Aula 1.2: Principais ferramentas de IA
@@ -26,14 +26,14 @@ Neste nível, você aprenderá os conceitos básicos da Inteligência Artificial
 - Conceitos fundamentais de IA
 - Panorama das ferramentas disponíveis
 - Princípios éticos no uso de IA
-- Organização do ambiente de trabalho
+- Organizaçêo do ambiente de trabalho
 
 ---
 
-### [Módulo 2: Criação Básica de Imagens](mod2-criacao-imagens/)
-**Duração:** 7-8 horas
+### [Módulo 2: Criaçêo Básica de Imagens](mod2-criacao-imagens/)
+**Duraçêo:** 7-8 horas
 
-- Aula 2.1: Restauração de fotos antigas
+- Aula 2.1: Restauraçêo de fotos antigas
 - Aula 2.2: Convertendo imagens para desenhos
 - Aula 2.3: Criando imagens simples com prompts
 - Aula 2.4: Mockups básicos para produtos
@@ -47,16 +47,16 @@ Neste nível, você aprenderá os conceitos básicos da Inteligência Artificial
 ---
 
 ### [Módulo 3: Primeiros Passos com Vídeos](mod3-primeiros-videos/)
-**Duração:** 7-9 horas
+**Duraçêo:** 7-9 horas
 
-- Aula 3.1: Introdução à criação de vídeos com IA
+- Aula 3.1: Introduçêo à criaçêo de vídeos com IA
 - Aula 3.2: Criando vídeos simples de desenhos
 - Aula 3.3: Adicionando voz nos vídeos
 - Aula 3.4: Gerando vídeos a partir de texto
 
 **O que você vai aprender:**
 - Criar vídeos animados simples
-- Adicionar narração com ElevenLabs
+- Adicionar narraçêo com ElevenLabs
 - Usar ferramentas text-to-video
 - Editar vídeos básicos
 
@@ -81,14 +81,14 @@ Ao completar este nível, você será capaz de:
 **Requisitos:**
 - Use ChatGPT para criar o roteiro
 - Gere as imagens/cenas com Midjourney ou Leonardo.Ai
-- Adicione narração com ElevenLabs
+- Adicione narraçêo com ElevenLabs
 - Edite tudo no CapCut
 
-**Critérios de avaliação:**
+**Critérios de avaliaçêo:**
 - Clareza da mensagem
 - Qualidade das imagens
 - Naturalidade da voz
-- Edição e ritmo
+- Ediçêo e ritmo
 
 ---
 
@@ -98,15 +98,15 @@ Ao completar este nível, você será capaz de:
 |-----------|-----|----------------|
 | ChatGPT | Roteiros e textos | ✅ Sim |
 | Canva | Design gráfico | ✅ Sim (limitado) |
-| RunwayML | Geração de vídeo | ✅ Créditos iniciais |
+| RunwayML | Geraçêo de vídeo | ✅ Créditos iniciais |
 | ElevenLabs | Voz sintética | ✅ 10k caracteres/mês |
-| CapCut | Edição de vídeo | ✅ Sim |
+| CapCut | Ediçêo de vídeo | ✅ Sim |
 
 ---
 
 ## 💡 Dicas para Este Nível
 
-1. **Não pule os exercícios** - a prática é essencial
+1. **Nêo pule os exercícios** - a prática é essencial
 2. **Crie contas** em todas as ferramentas no Módulo 1
 3. **Organize seus arquivos** desde o início
 4. **Documente** suas descobertas e dificuldades

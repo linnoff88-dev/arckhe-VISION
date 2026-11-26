@@ -1,35 +1,35 @@
-# Módulo 1: Introdução à Inteligência Artificial
+# Módulo 1: Introduçêo à Inteligência Artificial
 
-**Duração:** 6-8 horas
+**Duraçêo:** 6-8 horas
 **Nível:** Iniciante
 
 ---
 
-## 📖 Visão Geral
+## 📖 Visêo Geral
 
-Este módulo introduz os conceitos fundamentais da Inteligência Artificial aplicada à criação de conteúdo. Você aprenderá o que é IA, conhecerá as principais ferramentas disponíveis, entenderá os princípios éticos e configurará seu ambiente de trabalho.
+Este módulo introduz os conceitos fundamentais da Inteligência Artificial aplicada à criaçêo de conteúdo. Você aprenderá o que é IA, conhecerá as principais ferramentas disponíveis, entenderá os princípios éticos e configurará seu ambiente de trabalho.
 
 ---
 
 ## 📚 Aulas
 
 ### [Aula 1.1: O que é IA e por que usá-la](aula-1.1-o-que-e-ia.md)
-**Duração:** 1-2 horas
+**Duraçêo:** 1-2 horas
 
-Compreenda os fundamentos da IA e seu potencial para criação de conteúdo audiovisual.
+Compreenda os fundamentos da IA e seu potencial para criaçêo de conteúdo audiovisual.
 
 **Tópicos:**
-- Definição de IA no contexto criativo
-- Benefícios da IA na criação de conteúdo
-- Exemplos práticos de aplicação
+- Definiçêo de IA no contexto criativo
+- Benefícios da IA na criaçêo de conteúdo
+- Exemplos práticos de aplicaçêo
 - O que esperar deste curso
 
 ---
 
 ### [Aula 1.2: Principais ferramentas de IA](aula-1.2-ferramentas-ia.md)
-**Duração:** 2-3 horas
+**Duraçêo:** 2-3 horas
 
-Conheça o arsenal de ferramentas que transformarão suas ideias em realidade.
+Conheça o arsenal de ferramentas que transformarêo suas ideias em realidade.
 
 **Tópicos:**
 - Ferramentas para vídeo (RunwayML, Pika, HeyGen, CapCut)
@@ -40,7 +40,7 @@ Conheça o arsenal de ferramentas que transformarão suas ideias em realidade.
 ---
 
 ### [Aula 1.3: Ética e boas práticas](aula-1.3-etica-boas-praticas.md)
-**Duração:** 1-2 horas
+**Duraçêo:** 1-2 horas
 
 Aprenda a usar IA de forma responsável e ética.
 
@@ -53,12 +53,12 @@ Aprenda a usar IA de forma responsável e ética.
 ---
 
 ### [Aula 1.4: Configurando seu ambiente](aula-1.4-ambiente-trabalho.md)
-**Duração:** 1-2 horas
+**Duraçêo:** 1-2 horas
 
 Organize seu espaço de trabalho digital para máxima produtividade.
 
 **Tópicos:**
-- Criação de contas nas plataformas essenciais
+- Criaçêo de contas nas plataformas essenciais
 - Estrutura de pastas para projetos
 - Fluxo de trabalho básico
 - Ferramentas complementares
@@ -79,17 +79,17 @@ Ao completar este módulo, você será capaz de:
 
 ## 📝 Exercícios Práticos
 
-### Exercício 1: Exploração de Ferramentas
+### Exercício 1: Exploraçêo de Ferramentas
 1. Crie conta gratuita em pelo menos 3 ferramentas apresentadas
 2. Teste cada uma com um prompt simples
 3. Documente suas primeiras impressões
 
-### Exercício 2: Organização
+### Exercício 2: Organizaçêo
 1. Crie a estrutura de pastas sugerida
 2. Organize um projeto teste
 3. Documente seu processo
 
-### Exercício 3: Ética em Ação
+### Exercício 3: Ética em Açêo
 1. Analise 3 peças de conteúdo geradas por IA
 2. Identifique questões éticas envolvidas
 3. Proponha melhorias

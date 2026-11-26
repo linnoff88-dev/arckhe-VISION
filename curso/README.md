@@ -4,7 +4,7 @@ Bem-vindo ao curso completo de Audiovisual com IA! Este curso está estruturado 
 
 ---
 
-## 🎯 Navegação Rápida
+## 🎯 Navegaçêo Rápida
 
 ### [🟢 Nível 1: Fundamentos](nivel-1-fundamentos/)
 **20-25 horas | Iniciante**
@@ -16,7 +16,7 @@ Aprenda os conceitos básicos e crie seus primeiros conteúdos com IA.
 
 Aprimore suas habilidades e domine técnicas avançadas.
 
-### [🟣 Nível 3: Especialização](nivel-3-especializacao/)
+### [🟣 Nível 3: Especializaçêo](nivel-3-especializacao/)
 **25-30 horas | Avançado**
 
 Transforme suas habilidades em negócio e domine o futuro da IA.
@@ -29,10 +29,10 @@ Transforme suas habilidades em negócio e domine o futuro da IA.
 O curso foi estruturado de forma progressiva. Comece pelo Nível 1 e avance gradualmente.
 
 ### 2. Pratique
-Cada aula inclui exercícios práticos. **Não pule esta etapa!**
+Cada aula inclui exercícios práticos. **Nêo pule esta etapa!**
 
 ### 3. Adapte
-As ferramentas de IA evoluem rapidamente. Use os **conceitos e processos** ensinados, não apenas as ferramentas específicas.
+As ferramentas de IA evoluem rapidamente. Use os **conceitos e processos** ensinados, nêo apenas as ferramentas específicas.
 
 ### 4. Compartilhe
 Mostre seus projetos, peça feedback e ajude outros alunos.
@@ -43,7 +43,7 @@ Mostre seus projetos, peça feedback e ajude outros alunos.
 
 - ✅ Computador com acesso à internet
 - ✅ Vontade de aprender e experimentar
-- ❌ **Não é necessário** conhecimento prévio em programação ou design
+- ❌ **Nêo é necessário** conhecimento prévio em programaçêo ou design
 
 ---
 
@@ -62,7 +62,7 @@ Semana 13:   Nível 3 - Módulo 11 + Projeto Final
 
 ---
 
-## 🎓 Certificação
+## 🎓 Certificaçêo
 
 Ao completar todos os módulos e o projeto final, você terá:
 
@@ -91,6 +91,6 @@ Ao completar todos os módulos e o projeto final, você terá:
 
 ---
 
-**Bons estudos e boa criação!** 🚀
+**Bons estudos e boa criaçêo!** 🚀
 
 [⬅️ Voltar para página inicial](../README.md)

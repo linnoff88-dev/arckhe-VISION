@@ -1,20 +1,20 @@
 # Módulo 3: Primeiros Passos com Vídeos
 
-**Duração:** 7-9 horas
+**Duraçêo:** 7-9 horas
 **Nível:** Iniciante
 **Pré-requisito:** Módulos 1 e 2 concluídos
 
 ---
 
-## 📖 Visão Geral
+## 📖 Visêo Geral
 
-Bem-vindo à fase prática do curso! Depois de construir uma base sólida sobre os fundamentos da IA, chegou a hora de mergulhar no universo da criação de vídeos.
+Bem-vindo à fase prática do curso! Depois de construir uma base sólida sobre os fundamentos da IA, chegou a hora de mergulhar no universo da criaçêo de vídeos.
 
 Este módulo tem como objetivo **ensinar, passo a passo, como criar vídeos de alta qualidade com Inteligência Artificial**, desde animações simples até vídeos com narrações realistas.
 
 ### 🎯 Foco deste Módulo
 
-Aqui, não focamos apenas em ferramentas, mas sim **em processos e técnicas** que você pode replicar **independentemente da ferramenta utilizada**. Você aprenderá a:
+Aqui, nêo focamos apenas em ferramentas, mas sim **em processos e técnicas** que você pode replicar **independentemente da ferramenta utilizada**. Você aprenderá a:
 - Desenvolver histórias envolventes
 - Criar animações simples
 - Adicionar voz sintética natural
@@ -24,47 +24,47 @@ Aqui, não focamos apenas em ferramentas, mas sim **em processos e técnicas** q
 
 ## 📚 Aulas
 
-### [Aula 3.1: Introdução à criação de vídeos com IA](aula-3.1-introducao-videos-ia.md)
-**Duração:** 1-2 horas
+### [Aula 3.1: Introduçêo à criaçêo de vídeos com IA](aula-3.1-introducao-videos-ia.md)
+**Duraçêo:** 1-2 horas
 
-Compreenda o ecossistema de criação de vídeos com IA e prepare-se para sua primeira produção.
+Compreenda o ecossistema de criaçêo de vídeos com IA e prepare-se para sua primeira produçêo.
 
 **Tópicos:**
 - Tipos de vídeos que você pode criar
 - Fluxo de trabalho básico
 - Ferramentas essenciais para vídeo
-- Primeiros conceitos de animação
+- Primeiros conceitos de animaçêo
 
 ---
 
 ### [Aula 3.2: Criando vídeos simples de desenhos](aula-3.2-videos-desenhos.md)
-**Duração:** 2-3 horas
+**Duraçêo:** 2-3 horas
 
 Crie seu primeiro vídeo animado do zero usando IA.
 
 **Tópicos:**
-- Criação de roteiro base
-- Geração de personagens e cenários
-- Técnicas de animação com IA
-- Exportação e publicação
+- Criaçêo de roteiro base
+- Geraçêo de personagens e cenários
+- Técnicas de animaçêo com IA
+- Exportaçêo e publicaçêo
 
 ---
 
 ### [Aula 3.3: Adicionando voz nos vídeos](aula-3.3-adicionando-voz.md)
-**Duração:** 2-3 horas
+**Duraçêo:** 2-3 horas
 
 Aprenda a gerar narrações realistas e sincronizar com animações.
 
 **Tópicos:**
-- Geração de voz com ElevenLabs
-- Sincronização de áudio e vídeo
+- Geraçêo de voz com ElevenLabs
+- Sincronizaçêo de áudio e vídeo
 - Técnicas de lip sync
-- Ajustes e edição de áudio
+- Ajustes e ediçêo de áudio
 
 ---
 
 ### [Aula 3.4: Gerando vídeos a partir de texto](aula-3.4-text-to-video.md)
-**Duração:** 1-2 horas
+**Duraçêo:** 1-2 horas
 
 Descubra o poder do text-to-video: criar vídeos completos apenas com descrições textuais.
 
@@ -72,7 +72,7 @@ Descubra o poder do text-to-video: criar vídeos completos apenas com descriçõ
 - Ferramentas de text-to-video (Runway, Pika)
 - Escrevendo prompts eficazes para vídeo
 - Combinando múltiplos clipes
-- Edição final no CapCut
+- Ediçêo final no CapCut
 
 ---
 
@@ -83,7 +83,7 @@ Ao completar este módulo, você será capaz de:
 - ✅ Criar vídeos animados simples com IA
 - ✅ Desenvolver roteiros estruturados para vídeos
 - ✅ Gerar personagens e cenários consistentes
-- ✅ Adicionar narração com voz sintética natural
+- ✅ Adicionar narraçêo com voz sintética natural
 - ✅ Sincronizar áudio e vídeo perfeitamente
 - ✅ Criar vídeos a partir de descrições textuais
 - ✅ Editar e finalizar vídeos no CapCut
@@ -107,22 +107,22 @@ Ao completar este módulo, você será capaz de:
    - Pelo menos 2 cenas diferentes
 
 3. **Áudio** (ElevenLabs)
-   - Narração com voz sintética
-   - Sincronização correta com visual
+   - Narraçêo com voz sintética
+   - Sincronizaçêo correta com visual
    - (Opcional) Música de fundo
 
-4. **Edição** (CapCut)
+4. **Ediçêo** (CapCut)
    - Transições entre cenas
    - Timing adequado
-   - Exportação em alta qualidade
+   - Exportaçêo em alta qualidade
 
-### Critérios de Avaliação:
+### Critérios de Avaliaçêo:
 
 - ✅ História clara e envolvente
 - ✅ Qualidade visual das imagens/animações
-- ✅ Naturalidade da narração
-- ✅ Sincronização áudio-visual
-- ✅ Edição profissional
+- ✅ Naturalidade da narraçêo
+- ✅ Sincronizaçêo áudio-visual
+- ✅ Ediçêo profissional
 
 ---
 
@@ -132,9 +132,9 @@ Ao completar este módulo, você será capaz de:
 |-----------|---------------|-------|--------------|
 | **ChatGPT** | Roteiros e ideias | Grátis | ✅ Sim |
 | **Leonardo.Ai** | Personagens e cenários | Grátis (limitado) | ✅ Sim |
-| **RunwayML** | Animação de imagens | Créditos grátis | ✅ Sim |
-| **ElevenLabs** | Narração/voz | 10k chars grátis | ✅ Sim |
-| **CapCut** | Edição final | Grátis | ✅ Sim |
+| **RunwayML** | Animaçêo de imagens | Créditos grátis | ✅ Sim |
+| **ElevenLabs** | Narraçêo/voz | 10k chars grátis | ✅ Sim |
+| **CapCut** | Ediçêo final | Grátis | ✅ Sim |
 | **Midjourney** | Imagens alternativas | $10/mês | 🔶 Opcional |
 | **Pika Labs** | Text-to-video | Beta grátis | 🔶 Opcional |
 
@@ -150,7 +150,7 @@ Ao completar este módulo, você será capaz de:
 
 ### Durante as Aulas:
 
-1. 🎬 **Comece pequeno** - Não tente criar um épico de 10 minutos logo de cara
+1. 🎬 **Comece pequeno** - Nêo tente criar um épico de 10 minutos logo de cara
 2. 📝 **Documente tudo** - Salve seus prompts e configurações que funcionam
 3. 🔄 **Itere rapidamente** - Teste, ajuste, teste novamente
 4. 💾 **Salve versões** - Mantenha backups de cada etapa
@@ -167,22 +167,22 @@ Ao completar este módulo, você será capaz de:
 ## 🎨 Exemplos de Projetos
 
 ### Exemplo 1: História Infantil
-- **Duração:** 30s
+- **Duraçêo:** 30s
 - **Personagem:** Cachorro falante
 - **Cenário:** Parque
 - **Mensagem:** Importância da amizade
 
 ### Exemplo 2: Dica Educativa
-- **Duração:** 45s
+- **Duraçêo:** 45s
 - **Personagem:** Professor robô
 - **Cenário:** Sala futurista
 - **Mensagem:** Como a IA funciona
 
-### Exemplo 3: Apresentação de Produto
-- **Duração:** 30s
+### Exemplo 3: Apresentaçêo de Produto
+- **Duraçêo:** 30s
 - **Visual:** Produto + benefícios
-- **Narração:** Voz profissional
-- **Objetivo:** Conversão de vendas
+- **Narraçêo:** Voz profissional
+- **Objetivo:** Conversêo de vendas
 
 ---
 
@@ -198,14 +198,14 @@ Ao completar este módulo, você será capaz de:
 
 ---
 
-## ✅ Auto-Avaliação
+## ✅ Auto-Avaliaçêo
 
 Antes de prosseguir para o Módulo 3, certifique-se de que você:
 
 - [ ] Completou todas as 4 aulas
 - [ ] Criou pelo menos 1 vídeo animado completo
 - [ ] Consegue gerar personagens com IA
-- [ ] Sabe adicionar narração aos vídeos
+- [ ] Sabe adicionar narraçêo aos vídeos
 - [ ] Domina o básico do CapCut
 - [ ] Completou o projeto final do módulo
 
@@ -215,7 +215,7 @@ Antes de prosseguir para o Módulo 3, certifique-se de que você:
 
 - 📄 [Biblioteca de prompts para vídeos](#) (em breve)
 - 🎥 [Exemplos de projetos de alunos](#) (em breve)
-- 💬 [Discussão: Compartilhe seu primeiro vídeo](#)
+- 💬 [Discussêo: Compartilhe seu primeiro vídeo](#)
 - 🎬 [Tutoriais em vídeo das ferramentas](#) (em breve)
 
 ---
@@ -230,8 +230,8 @@ Continue para:
 
 Ou revise os módulos anteriores:
 
-**[← Módulo 2: Criação Básica de Imagens](../mod2-criacao-imagens/)**
-**[← Módulo 1: Introdução à IA](../mod1-introducao-ia/)**
+**[← Módulo 2: Criaçêo Básica de Imagens](../mod2-criacao-imagens/)**
+**[← Módulo 1: Introduçêo à IA](../mod1-introducao-ia/)**
 
 ---
 

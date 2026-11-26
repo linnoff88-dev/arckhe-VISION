@@ -1,14 +1,14 @@
-# Aula 2.1: Introdução à criação de vídeos com IA
+# Aula 2.1: Introduçêo à criaçêo de vídeos com IA
 
 **Módulo:** 2 - Primeiros Passos com Vídeos
-**Duração:** 1-2 horas
+**Duraçêo:** 1-2 horas
 **Nível:** Iniciante
 
 ---
 
 ## 📖 Boas-vindas ao Módulo 2!
 
-Seja bem-vindo à fase prática do nosso curso! Depois de construir uma base sólida sobre os fundamentos da IA, chegou a hora de mergulhar no universo da criação de vídeos.
+Seja bem-vindo à fase prática do nosso curso! Depois de construir uma base sólida sobre os fundamentos da IA, chegou a hora de mergulhar no universo da criaçêo de vídeos.
 
 Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde animações simples até vídeos com narrações profissionais.
 
@@ -18,7 +18,7 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 
 ### Tipos de Vídeos
 
-| Tipo | Descrição | Dificuldade | Tempo |
+| Tipo | Descriçêo | Dificuldade | Tempo |
 |------|-----------|-------------|-------|
 | **Vídeos Explicativos** | Animações educativas | 🟢 Fácil | 1-2h |
 | **Histórias Animadas** | Curtas com personagens | 🟡 Médio | 2-4h |
@@ -41,7 +41,7 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 
 **3. Vídeo de Lançamento de Produto**
 - 30-45s mostrando benefícios
-- Narração profissional + mockups animados
+- Narraçêo profissional + mockups animados
 - Ferramentas: Leonardo.Ai + ElevenLabs + CapCut
 
 ---
@@ -51,7 +51,7 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 ### Pipeline Completo: Ideia → Vídeo Final
 
 ```
-1. IDEAÇÃO (15min)
+1. IDEAÇêO (15min)
    └─→ ChatGPT: Gerar ideias e roteiro
 
 2. VISUAL (30-60min)
@@ -59,13 +59,13 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
    └─→ Runway: Animar imagens
 
 3. ÁUDIO (20-30min)
-   ├─→ ElevenLabs: Gerar narração
+   ├─→ ElevenLabs: Gerar narraçêo
    └─→ Suno AI: Música de fundo (opcional)
 
-4. EDIÇÃO (30-45min)
+4. EDIÇêO (30-45min)
    └─→ CapCut: Montar, editar, finalizar
 
-5. PUBLICAÇÃO (10-15min)
+5. PUBLICAÇêO (10-15min)
    └─→ Exportar e upload
 ```
 
@@ -75,7 +75,7 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 
 ## 🛠️ Ferramentas Essenciais para Vídeo
 
-### Geração de Imagens → Vídeo
+### Geraçêo de Imagens → Vídeo
 
 #### RunwayML 🌟
 - **O que faz:** Transforma imagens em vídeos animados
@@ -107,9 +107,9 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 - **O que faz:** Avatares ultrarrealistas
 - **Melhor para:** Treinamentos corporativos
 - **Preço:** A partir de $29/mês
-- **Dica:** Versão mais cara, mas melhor qualidade
+- **Dica:** Versêo mais cara, mas melhor qualidade
 
-### Edição de Vídeo
+### Ediçêo de Vídeo
 
 #### CapCut 🌟
 - **O que faz:** Editor completo com IA integrada
@@ -119,17 +119,17 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 
 ---
 
-## 🎨 Conceitos Básicos de Animação
+## 🎨 Conceitos Básicos de Animaçêo
 
 ### 1. Frames por Segundo (FPS)
 
-- **24 FPS:** Padrão cinema (mais "cinematográfico")
-- **30 FPS:** Padrão web/YouTube (mais suave)
+- **24 FPS:** Padrêo cinema (mais "cinematográfico")
+- **30 FPS:** Padrêo web/YouTube (mais suave)
 - **60 FPS:** Gameplays, esportes (muito suave)
 
-**Recomendação:** Use 30 FPS para vídeos com IA
+**Recomendaçêo:** Use 30 FPS para vídeos com IA
 
-### 2. Resolução
+### 2. Resoluçêo
 
 - **1080p (Full HD):** Mínimo recomendado
 - **1920x1080 pixels**
@@ -137,7 +137,7 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 
 **Evite:** Resoluções abaixo de 720p
 
-### 3. Aspect Ratio (Proporção)
+### 3. Aspect Ratio (Proporçêo)
 
 | Formato | Aspect Ratio | Uso |
 |---------|--------------|-----|
@@ -145,18 +145,18 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 | **Quadrado** | 1:1 | Instagram Feed |
 | **Vertical** | 9:16 | TikTok, Reels, Shorts |
 
-### 4. Técnicas de Animação
+### 4. Técnicas de Animaçêo
 
 **Squash and Stretch**
-- Deforma objeto para dar sensação de movimento
-- Deixa animação menos "rígida"
+- Deforma objeto para dar sensaçêo de movimento
+- Deixa animaçêo menos "rígida"
 
 **Easing In/Out**
 - Movimentos começam/terminam suavemente
 - Mais natural que velocidade constante
 
 **Anticipation**
-- Movimento preparatório antes da ação principal
+- Movimento preparatório antes da açêo principal
 - Ex: Agachar antes de pular
 
 ---
@@ -169,11 +169,11 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 00:00-00:03  Hook (Gancho inicial)
              "Você sabia que...?"
 
-00:03-00:10  Apresentação do Problema
+00:03-00:10  Apresentaçêo do Problema
              "Muitas pessoas sofrem com X..."
 
-00:10-00:23  Solução/Conteúdo Principal
-             "A solução é usar Y porque..."
+00:10-00:23  Soluçêo/Conteúdo Principal
+             "A soluçêo é usar Y porque..."
 
 00:23-00:28  Call-to-Action (CTA)
              "Salve este vídeo para..."
@@ -201,7 +201,7 @@ Escolha 1 tema e responda:
 **Tema do vídeo:** _____________________
 **Objetivo:** _____________________
 **Público:** _____________________
-**Duração:** _____ segundos
+**Duraçêo:** _____ segundos
 **Plataforma:** (YouTube/Instagram/TikTok)
 
 ### Parte 2: Estrutura (20min)
@@ -213,13 +213,13 @@ Prompt sugerido:
 
 "Crie um roteiro para um vídeo de [X] segundos sobre [TEMA].
 O vídeo deve ser para [PLATAFORMA] e o objetivo é [OBJETIVO].
-O público-alvo são [PÚBLICO].
+O público-alvo sêo [PÚBLICO].
 
 Estruture com:
 - Hook inicial (primeiros 3s)
 - Desenvolvimento
 - Call-to-action
-- Indicação de cenas visuais"
+- Indicaçêo de cenas visuais"
 ```
 
 ### Parte 3: Checklist Visual (10min)
@@ -229,7 +229,7 @@ Para cada cena do roteiro, defina:
 - [ ] Que imagem/personagem aparece?
 - [ ] Cenário/fundo
 - [ ] Texto na tela (se houver)
-- [ ] Transição para próxima cena
+- [ ] Transiçêo para próxima cena
 
 ---
 
@@ -242,13 +242,13 @@ Para cada cena do roteiro, defina:
 
 ### 2. Use Templates
 
-Não reinvente a roda! Veja vídeos virais e adapte:
+Nêo reinvente a roda! Veja vídeos virais e adapte:
 - Estrutura
 - Ritmo
 - Transições
 - Estilo visual
 
-### 3. A Edição é 50% do Vídeo
+### 3. A Ediçêo é 50% do Vídeo
 
 Um vídeo médio bem editado > vídeo incrível mal editado
 
@@ -276,9 +276,9 @@ Invista tempo em:
 - ✅ Conseguir exportar em HD (1080p)
 - ✅ Sincronizar áudio e vídeo corretamente
 
-### Não se preocupe (ainda) com:
+### Nêo se preocupe (ainda) com:
 
-- ❌ Perfeição visual
+- ❌ Perfeiçêo visual
 - ❌ Viralizar
 - ❌ Animações complexas
 - ❌ Efeitos avançados
@@ -290,7 +290,7 @@ Invista tempo em:
 - [ ] Compreendo os tipos de vídeos que posso criar
 - [ ] Conheço o fluxo de trabalho básico
 - [ ] Sei qual ferramenta usar para cada etapa
-- [ ] Entendo conceitos básicos (FPS, resolução, aspect ratio)
+- [ ] Entendo conceitos básicos (FPS, resoluçêo, aspect ratio)
 - [ ] Planejei meu primeiro vídeo no exercício
 - [ ] Estou pronto para começar a criar!
 
@@ -301,13 +301,13 @@ Invista tempo em:
 - 🎬 [50 ideias de vídeos para iniciantes](#) (em breve)
 - 📝 [Template de roteiro](#) (em breve)
 - 🎨 [Guia de aspect ratios para cada plataforma](#)
-- 💬 [Discussão: Qual seu primeiro vídeo?](#)
+- 💬 [Discussêo: Qual seu primeiro vídeo?](#)
 
 ---
 
 ## ⏭️ Próxima Aula
 
-Hora de colocar a mão na massa! Vamos criar nosso primeiro vídeo animado.
+Hora de colocar a mêo na massa! Vamos criar nosso primeiro vídeo animado.
 
 **[Aula 2.2: Criando vídeos simples de desenhos →](aula-2.2-videos-desenhos.md)**
 

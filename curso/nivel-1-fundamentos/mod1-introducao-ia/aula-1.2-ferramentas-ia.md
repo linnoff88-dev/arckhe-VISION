@@ -1,31 +1,31 @@
 # Aula 1.2: Principais ferramentas de IA para vídeos, imagens, áudio e texto
 
-**Módulo:** 1 - Introdução à Inteligência Artificial
-**Duração:** 2-3 horas
+**Módulo:** 1 - Introduçêo à Inteligência Artificial
+**Duraçêo:** 2-3 horas
 **Nível:** Iniciante
 
 ---
 
-## 📖 Introdução
+## 📖 Introduçêo
 
-Com os conceitos fundamentais da IA estabelecidos, é hora de conhecer o arsenal de ferramentas que transformarão suas ideias em realidade. O ecossistema de IA para criação de conteúdo é vasto e está em constante evolução. Nesta aula, apresentaremos as plataformas mais populares e eficientes, organizadas por categoria, para que você possa começar a explorar e identificar quais delas melhor se adaptam às suas necessidades.
+Com os conceitos fundamentais da IA estabelecidos, é hora de conhecer o arsenal de ferramentas que transformarêo suas ideias em realidade. O ecossistema de IA para criaçêo de conteúdo é vasto e está em constante evoluçêo. Nesta aula, apresentaremos as plataformas mais populares e eficientes, organizadas por categoria, para que você possa começar a explorar e identificar quais delas melhor se adaptam às suas necessidades.
 
-Não se preocupe em dominar todas elas de uma vez. O objetivo aqui é ter uma visão geral do que é possível. Nos módulos seguintes, aprofundaremos o uso de várias dessas ferramentas em projetos práticos.
+Nêo se preocupe em dominar todas elas de uma vez. O objetivo aqui é ter uma visêo geral do que é possível. Nos módulos seguintes, aprofundaremos o uso de várias dessas ferramentas em projetos práticos.
 
 ---
 
-## 🎬 Ferramentas para Criação e Edição de Vídeos
+## 🎬 Ferramentas para Criaçêo e Ediçêo de Vídeos
 
 O vídeo é um dos formatos de conteúdo mais impactantes, e a IA oferece um atalho poderoso para produções de alta qualidade. As ferramentas a seguir permitem criar animações, gerar cenas a partir de texto, editar clipes e muito mais.
 
-| Ferramenta | Principal Função | Descrição |
+| Ferramenta | Principal Funçêo | Descriçêo |
 | :--- | :--- | :--- |
-| **RunwayML** | Geração e edição de vídeo | Uma suíte completa para edição de vídeo com IA, incluindo geração de vídeo a partir de texto (Gen-2), remoção de objetos, câmera lenta e muito mais. |
-| **Pika Labs** | Geração de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cinematográfico. |
+| **RunwayML** | Geraçêo e ediçêo de vídeo | Uma suíte completa para ediçêo de vídeo com IA, incluindo geraçêo de vídeo a partir de texto (Gen-2), remoçêo de objetos, câmera lenta e muito mais. |
+| **Pika Labs** | Geraçêo de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cinematográfico. |
 | **HeyGen** | Avatares e vídeos com sincronia labial | Permite criar vídeos com avatares realistas que falam a partir de um texto, ideal para vídeos institucionais e educacionais. |
-| **CapCut** | Edição de vídeo para redes sociais | Um editor de vídeo popular para dispositivos móveis que integra diversas funcionalidades de IA, como legendas automáticas, cortes inteligentes e efeitos virais. |
-| **Synthesia** | Avatares humanos realistas | Plataforma líder na criação de vídeos com avatares ultrarrealistas, amplamente utilizada para treinamentos corporativos e comunicação. |
-| **Kaiber** | Geração de vídeo a partir de imagem/áudio | Cria vídeos artísticos e videoclipes a partir de uma imagem de referência e uma trilha sonora, gerando visuais psicodélicos e fluidos. |
+| **CapCut** | Ediçêo de vídeo para redes sociais | Um editor de vídeo popular para dispositivos móveis que integra diversas funcionalidades de IA, como legendas automáticas, cortes inteligentes e efeitos virais. |
+| **Synthesia** | Avatares humanos realistas | Plataforma líder na criaçêo de vídeos com avatares ultrarrealistas, amplamente utilizada para treinamentos corporativos e comunicaçêo. |
+| **Kaiber** | Geraçêo de vídeo a partir de imagem/áudio | Cria vídeos artísticos e videoclipes a partir de uma imagem de referência e uma trilha sonora, gerando visuais psicodélicos e fluidos. |
 
 ### 🔍 Detalhamento
 
@@ -46,17 +46,17 @@ O vídeo é um dos formatos de conteúdo mais impactantes, e a IA oferece um ata
 
 ---
 
-## 🎨 Ferramentas para Criação de Imagens
+## 🎨 Ferramentas para Criaçêo de Imagens
 
-Da restauração de fotos antigas à criação de universos fantásticos, as ferramentas de geração de imagem são talvez as mais conhecidas no mundo da IA. Elas funcionam a partir de comandos de texto (prompts) para materializar qualquer imagem que você possa descrever.
+Da restauraçêo de fotos antigas à criaçêo de universos fantásticos, as ferramentas de geraçêo de imagem sêo talvez as mais conhecidas no mundo da IA. Elas funcionam a partir de comandos de texto (prompts) para materializar qualquer imagem que você possa descrever.
 
-| Ferramenta | Principal Função | Descrição |
+| Ferramenta | Principal Funçêo | Descriçêo |
 | :--- | :--- | :--- |
-| **Midjourney** | Geração de imagens de alta qualidade | Conhecida por gerar imagens com um estilo artístico e detalhado, é uma das mais poderosas e populares para artistas e designers. |
-| **Leonardo.Ai** | Geração de imagens e assets para games | Oferece um ecossistema completo para criação de imagens, com modelos pré-treinados, treinamento de modelos próprios e geração de texturas para games. |
-| **Adobe Firefly** | Geração e edição de imagens integrada | Integrada ao ecossistema Adobe (Photoshop, Illustrator), permite gerar imagens, preencher fundos e editar de forma contextual e segura para uso comercial. |
-| **Placeit** | Criação de mockups | Plataforma especializada na criação de mockups para produtos como camisetas, canecas e livros, aplicando seu design a fotos realistas. |
-| **Canva** | Design gráfico com assistente de IA | Ferramenta de design popular que integrou IA ("Magic Studio") para gerar imagens, textos e layouts, facilitando a criação de posts e apresentações. |
+| **Midjourney** | Geraçêo de imagens de alta qualidade | Conhecida por gerar imagens com um estilo artístico e detalhado, é uma das mais poderosas e populares para artistas e designers. |
+| **Leonardo.Ai** | Geraçêo de imagens e assets para games | Oferece um ecossistema completo para criaçêo de imagens, com modelos pré-treinados, treinamento de modelos próprios e geraçêo de texturas para games. |
+| **Adobe Firefly** | Geraçêo e ediçêo de imagens integrada | Integrada ao ecossistema Adobe (Photoshop, Illustrator), permite gerar imagens, preencher fundos e editar de forma contextual e segura para uso comercial. |
+| **Placeit** | Criaçêo de mockups | Plataforma especializada na criaçêo de mockups para produtos como camisetas, canecas e livros, aplicando seu design a fotos realistas. |
+| **Canva** | Design gráfico com assistente de IA | Ferramenta de design popular que integrou IA ("Magic Studio") para gerar imagens, textos e layouts, facilitando a criaçêo de posts e apresentações. |
 
 ### 🔍 Detalhamento
 
@@ -77,15 +77,15 @@ Da restauração de fotos antigas à criação de universos fantásticos, as fer
 
 ---
 
-## 🎵 Ferramentas para Geração de Áudio e Música
+## 🎵 Ferramentas para Geraçêo de Áudio e Música
 
-A IA também está revolucionando o mundo do áudio, permitindo a criação de narrações com vozes ultrarrealistas, trilhas sonoras originais e a clonagem de voz para projetos específicos.
+A IA também está revolucionando o mundo do áudio, permitindo a criaçêo de narrações com vozes ultrarrealistas, trilhas sonoras originais e a clonagem de voz para projetos específicos.
 
-| Ferramenta | Principal Função | Descrição |
+| Ferramenta | Principal Funçêo | Descriçêo |
 | :--- | :--- | :--- |
-| **ElevenLabs** | Geração e clonagem de voz | Considerada a ferramenta com as vozes mais naturais e realistas do mercado. Permite criar narrações em múltiplos idiomas e clonar sua própria voz. |
-| **Murf.ai** | Estúdio de narração com IA | Oferece um estúdio completo para produção de narrações, com um vasto banco de vozes, estilos e ferramentas de edição de áudio. |
-| **Suno AI** | Criação de músicas com IA | Permite gerar músicas completas (letra, melodia e vocais) a partir de um simples comando de texto, em diversos estilos musicais. |
+| **ElevenLabs** | Geraçêo e clonagem de voz | Considerada a ferramenta com as vozes mais naturais e realistas do mercado. Permite criar narrações em múltiplos idiomas e clonar sua própria voz. |
+| **Murf.ai** | Estúdio de narraçêo com IA | Oferece um estúdio completo para produçêo de narrações, com um vasto banco de vozes, estilos e ferramentas de ediçêo de áudio. |
+| **Suno AI** | Criaçêo de músicas com IA | Permite gerar músicas completas (letra, melodia e vocais) a partir de um simples comando de texto, em diversos estilos musicais. |
 
 ### 🔍 Detalhamento
 
@@ -96,18 +96,18 @@ A IA também está revolucionando o mundo do áudio, permitindo a criação de n
 
 #### Suno AI
 - **Preço:** Plano gratuito (limitado) + upgrades
-- **Melhor para:** Criação rápida de músicas
+- **Melhor para:** Criaçêo rápida de músicas
 - **Destaque:** Gera letra + melodia + vocais
 
 ---
 
-## ✍️ Ferramentas para Geração de Texto
+## ✍️ Ferramentas para Geraçêo de Texto
 
-Na base de quase todo conteúdo audiovisual está um bom roteiro. As ferramentas de IA generativa de texto são excelentes para brainstorming, estruturação de ideias, criação de diálogos e redação de descrições.
+Na base de quase todo conteúdo audiovisual está um bom roteiro. As ferramentas de IA generativa de texto sêo excelentes para brainstorming, estruturaçêo de ideias, criaçêo de diálogos e redaçêo de descrições.
 
-| Ferramenta | Principal Função | Descrição |
+| Ferramenta | Principal Funçêo | Descriçêo |
 | :--- | :--- | :--- |
-| **ChatGPT (OpenAI)** | Assistente de conversação e texto | O mais famoso modelo de linguagem, ideal para gerar roteiros, ideias para vídeos, descrições para YouTube, posts para redes sociais e muito mais. |
+| **ChatGPT (OpenAI)** | Assistente de conversaçêo e texto | O mais famoso modelo de linguagem, ideal para gerar roteiros, ideias para vídeos, descrições para YouTube, posts para redes sociais e muito mais. |
 | **Google Gemini** | Modelo de linguagem multimodal | Concorrente direto do ChatGPT, com forte capacidade de entender e gerar conteúdo a partir de texto, imagens e áudio. |
 
 ### 🔍 Detalhamento
@@ -120,11 +120,11 @@ Na base de quase todo conteúdo audiovisual está um bom roteiro. As ferramentas
 #### Google Gemini
 - **Preço:** Gratuito (com conta Google)
 - **Melhor para:** Pesquisa e multimodalidade
-- **Destaque:** Integração com ecossistema Google
+- **Destaque:** Integraçêo com ecossistema Google
 
 ---
 
-## 🔗 O Poder da Combinação
+## 🔗 O Poder da Combinaçêo
 
 ### Exemplo de Fluxo de Trabalho Completo
 
@@ -132,7 +132,7 @@ Este é apenas um vislumbre do que essas ferramentas podem fazer. O verdadeiro p
 
 ```
 1. ChatGPT → Criar roteiro do vídeo
-2. ElevenLabs → Gerar narração
+2. ElevenLabs → Gerar narraçêo
 3. Midjourney → Criar personagens e cenários
 4. RunwayML → Animar as cenas
 5. CapCut → Editar e finalizar
@@ -144,7 +144,7 @@ Este é apenas um vislumbre do que essas ferramentas podem fazer. O verdadeiro p
 1. ChatGPT → Escrever e-book
 2. Midjourney → Criar capa e ilustrações
 3. Canva → Diagramar páginas
-4. ElevenLabs → Criar versão audiobook
+4. ElevenLabs → Criar versêo audiobook
 ```
 
 ---
@@ -187,7 +187,7 @@ Este é apenas um vislumbre do que essas ferramentas podem fazer. O verdadeiro p
 
 ## 🎯 Exercício Prático
 
-### Parte 1: Exploração (45min)
+### Parte 1: Exploraçêo (45min)
 
 Crie uma conta gratuita em **pelo menos 3 ferramentas** de categorias diferentes:
 
@@ -209,7 +209,7 @@ Para cada ferramenta:
    - O que foi difícil?
    - Qual ferramenta você mais gostou?
 
-### Parte 3: Reflexão (15min)
+### Parte 3: Reflexêo (15min)
 
 Responda:
 - Quais ferramentas você usará nos seus projetos?
@@ -220,9 +220,9 @@ Responda:
 
 ## 💡 Dicas de Ouro
 
-1. **Não tente dominar tudo de uma vez** - Foque em 2-3 ferramentas inicialmente
+1. **Nêo tente dominar tudo de uma vez** - Foque em 2-3 ferramentas inicialmente
 2. **Use planos gratuitos primeiro** - Teste antes de investir
-3. **Combine ferramentas** - O poder está na integração
+3. **Combine ferramentas** - O poder está na integraçêo
 4. **Acompanhe atualizações** - IA evolui rapidamente
 5. **Participe de comunidades** - Discord, Reddit, fóruns das ferramentas
 
@@ -232,7 +232,7 @@ Responda:
 
 - 📄 [Lista completa de ferramentas atualizada](../../../../docs/ferramentas.md)
 - 🎥 [Vídeos tutoriais de cada ferramenta](#) (em breve)
-- 💬 [Discussão: Qual sua ferramenta favorita?](#)
+- 💬 [Discussêo: Qual sua ferramenta favorita?](#)
 
 ---
 

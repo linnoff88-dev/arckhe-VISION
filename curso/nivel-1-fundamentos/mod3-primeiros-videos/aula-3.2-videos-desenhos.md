@@ -1,7 +1,7 @@
 # Aula 2.2: Criando vídeos simples de desenhos com IA
 
 **Módulo:** 2 - Primeiros Passos com Vídeos
-**Duração:** 2-3 horas
+**Duraçêo:** 2-3 horas
 **Nível:** Iniciante
 
 ---
@@ -25,9 +25,9 @@ Crie um roteiro para um vídeo animado de 20 segundos para crianças.
 História: Um robozinho aprende a fazer um amigo.
 
 Estrutura:
-- Introdução (5s): Apresente o robô triste e sozinho
+- Introduçêo (5s): Apresente o robô triste e sozinho
 - Desenvolvimento (10s): Ele tenta fazer amizade com um passarinho
-- Conclusão (5s): Eles se tornam amigos e ficam felizes
+- Conclusêo (5s): Eles se tornam amigos e ficam felizes
 
 Para cada cena, descreva:
 1. O que acontece
@@ -39,12 +39,12 @@ Para cada cena, descreva:
 
 Todo roteiro de vídeo tem:
 
-| Elemento | Descrição | Exemplo |
+| Elemento | Descriçêo | Exemplo |
 |----------|-----------|---------|
 | **CENA** | Número e local | CENA 1 - PARQUE |
 | **VISUAL** | O que vemos | Robô sentado embaixo de árvore |
 | **ÁUDIO/FALA** | O que ouvimos | "Eu queria muito ter um amigo..." |
-| **AÇÃO** | O que acontece | Robô levanta e vê um passarinho |
+| **AÇêO** | O que acontece | Robô levanta e vê um passarinho |
 
 ### Exercício: Seu Roteiro
 
@@ -53,12 +53,12 @@ Crie um roteiro simples com 2-3 cenas:
 ```
 CENA 1 - [LOCAL]
 Visual: ___________________________
-Ação: ____________________________
+Açêo: ____________________________
 Fala/Áudio: ______________________
 
 CENA 2 - [LOCAL]
 Visual: ___________________________
-Ação: ____________________________
+Açêo: ____________________________
 Fala/Áudio: ______________________
 ```
 
@@ -86,7 +86,7 @@ Fala/Áudio: ______________________
 
 **Fórmula do Prompt:**
 ```
-[DESCRIÇÃO] + [ESTILO] + [DETALHES] + [QUALIDADE]
+[DESCRIÇêO] + [ESTILO] + [DETALHES] + [QUALIDADE]
 ```
 
 **Exemplo:**
@@ -100,7 +100,7 @@ high quality, 4k, centered
 **Elementos-chave:**
 - ✅ `cute robot character` - O QUE é
 - ✅ `Pixar animation style` - ESTILO
-- ✅ `white background` - FUNDO simples (facilita animação)
+- ✅ `white background` - FUNDO simples (facilita animaçêo)
 - ✅ `full body view` - Mostra personagem inteiro
 
 #### 2.3. Ajustes Importantes
@@ -144,7 +144,7 @@ illustration style, no characters,
 
 ### Ferramenta: Runway Gen-2
 
-#### 3.1. Preparação
+#### 3.1. Preparaçêo
 
 1. Acesse [runwayml.com](https://runwayml.com)
 2. Crie conta (créditos grátis!)
@@ -152,7 +152,7 @@ illustration style, no characters,
 
 #### 3.2. Duas Formas de Animar
 
-**Opção A: Text + Image to Video**
+**Opçêo A: Text + Image to Video**
 1. Upload da imagem do personagem
 2. Adicione prompt de movimento:
    ```
@@ -160,7 +160,7 @@ illustration style, no characters,
    slow gentle movement, smooth animation
    ```
 
-**Opção B: Image to Video**
+**Opçêo B: Image to Video**
 1. Apenas upload da imagem
 2. Runway analisa e anima automaticamente
 
@@ -174,7 +174,7 @@ illustration style, no characters,
 
 ✅ **Movimentos simples** - "wave hand", "blink eyes"
 ✅ **Descrições claras** - Seja específico
-✅ **Evite múltiplas ações** - Uma ação por clipe
+✅ **Evite múltiplas ações** - Uma açêo por clipe
 
 ❌ Evite: "robot dances, jumps, spins and flies" (muito complexo)
 ✅ Melhor: "robot waves hand slowly" (simples e claro)
@@ -205,7 +205,7 @@ illustration style, no characters,
 **Camadas:**
 1. **Background:** Arraste cenário para timeline
 2. **Character:** Coloque vídeo do personagem por cima
-3. **Ajuste duração:** Corte ou estenda conforme roteiro
+3. **Ajuste duraçêo:** Corte ou estenda conforme roteiro
 
 **Chroma Key (Fundo Verde):**
 Se seu personagem tem fundo:
@@ -224,14 +224,14 @@ Entre cenas, adicione transições suaves:
 1. Vá entre dois clipes
 2. Clique em "Transition"
 3. Escolha efeito
-4. Ajuste duração (0.5-1s)
+4. Ajuste duraçêo (0.5-1s)
 
 ### 4.5. Texto e Legendas
 
 Adicione título ou legendas:
 1. "Text" → Escolha estilo
 2. Digite texto
-3. Ajuste posição e duração
+3. Ajuste posiçêo e duraçêo
 4. Anime entrada/saída
 
 ---
@@ -240,22 +240,22 @@ Adicione título ou legendas:
 
 ### Projeto: "O Robô e o Passarinho"
 
-**Duração:** 20 segundos
+**Duraçêo:** 20 segundos
 
-#### Checklist de Produção:
+#### Checklist de Produçêo:
 
-**Pré-Produção** (30min)
+**Pré-Produçêo** (30min)
 - [ ] Roteiro escrito (3 cenas)
 - [ ] Personagens definidos (robô + passarinho)
 - [ ] Cenários planejados (parque)
 
-**Produção** (60-90min)
+**Produçêo** (60-90min)
 - [ ] Personagens gerados no Leonardo.Ai
 - [ ] SEED anotado para consistência
 - [ ] Cenário criado
 - [ ] 2-3 clipes animados no Runway
 
-**Pós-Produção** (30-45min)
+**Pós-Produçêo** (30-45min)
 - [ ] Clipes importados no CapCut
 - [ ] Timeline montada
 - [ ] Transições adicionadas
@@ -311,23 +311,23 @@ Para criar GIFs/loops:
 ### Problema 1: Personagem Muda Entre Imagens
 
 **Causa:** SEED diferente
-**Solução:** Sempre use mesmo SEED + prompt similar
+**Soluçêo:** Sempre use mesmo SEED + prompt similar
 
-### Problema 2: Animação Muito Rápida/Lenta
+### Problema 2: Animaçêo Muito Rápida/Lenta
 
-**Causa:** Configuração de duração errada
-**Solução:** Ajuste speed no CapCut (0.5x a 2x)
+**Causa:** Configuraçêo de duraçêo errada
+**Soluçêo:** Ajuste speed no CapCut (0.5x a 2x)
 
 ### Problema 3: Qualidade Baixa
 
-**Causa:** Exportação em resolução baixa
-**Solução:** Sempre exporte em 1080p mínimo
+**Causa:** Exportaçêo em resoluçêo baixa
+**Soluçêo:** Sempre exporte em 1080p mínimo
 - CapCut: Settings → Resolution → 1080p/60fps
 
 ### Problema 4: Personagem "Treme" ou "Glitch"
 
 **Causa:** Prompt muito complexo no Runway
-**Solução:** Simplifique movimento, teste em 2s primeiro
+**Soluçêo:** Simplifique movimento, teste em 2s primeiro
 
 ---
 
