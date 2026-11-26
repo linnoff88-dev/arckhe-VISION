@@ -171,7 +171,7 @@
 
 ## ê°Å¸Å½Â¨ Design System
 
-Este projeto utiliza um design system profissional baseado no site [FEP](https://inematds.github.io/FEP/).
+Este projeto utiliza um design system profissional baseado no site [FEP](https://linnoff88-dev.github.io/arckhe-/).
 
 **CaracterêÂ­sticas:**
 - ê¢Åâ¦ Responsivo e acessêÂ­vel (WCAG 2.1)
@@ -264,7 +264,7 @@ DêÂºvidas ou sugestêÂµes? Abra uma [issue](https://github.com/SEU-USUA
 
 Este projeto foi inspirado e desenvolvido com base em conteêÂºdo de especialistas em IA e criaêÂ§êÂ£o de conteêÂºdo digital.
 
-Agradecimento especial ao projeto [FEP](https://inematds.github.io/FEP/) pelo design system inspirador.
+Agradecimento especial ao projeto [FEP](https://linnoff88-dev.github.io/arckhe-/) pelo design system inspirador.
 
 ---
 
@@ -276,13 +276,13 @@ Agradecimento especial ao projeto [FEP](https://inematds.github.io/FEP/) pelo de
 
 </div>
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- ARCKHÉ-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/34-vision/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/34-vision/)
+- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
+<!-- /ARCKHÉ-backlink:v1 -->
 
 ---
 

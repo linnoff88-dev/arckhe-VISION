@@ -401,7 +401,7 @@ Este é agora um **curso completo e profissional** sobre Audiovisual com IA, pro
 
 **Relatório gerado em:** 28 de Outubro de 2025
 **Executado por:** BMad Orchestrator + Claude Code
-**Repositório:** https://github.com/inematds/VISION
+**Repositório:** https://github.com/linnoff88-dev/VISION
 
 **🎬 VISION - Audiovisual com Inteligência Artificial**
 *Do zero ao profissional - 100% Completo!*

@@ -23,7 +23,7 @@ No nosso contexto, a IA pode ser entendida como um conjunto de tecnologias capaz
 - **Geraçêo de Vídeo:** Animar personagens, criar cenas e editar vídeos automaticamente.
 - **Geraçêo de Áudio:** Sintetizar vozes, criar músicas e efeitos sonoros.
 
-> "A IA nêo veio para substituir a criatividade humana, mas para potencializá-la. Ela é uma ferramenta que nos permite explorar novas fronteiras e contar histórias de maneiras que antes eram inimagináveis." - *INEMA, especialista em IA para conteúdo.*
+> "A IA nêo veio para substituir a criatividade humana, mas para potencializá-la. Ela é uma ferramenta que nos permite explorar novas fronteiras e contar histórias de maneiras que antes eram inimagináveis." - *ARCKHÉ, especialista em IA para conteúdo.*
 
 ---
 

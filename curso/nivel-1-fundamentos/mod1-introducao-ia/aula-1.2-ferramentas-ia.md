@@ -21,7 +21,7 @@ O vídeo é um dos formatos de conteúdo mais impactantes, e a IA oferece um ata
 | Ferramenta | Principal Funçêo | Descriçêo |
 | :--- | :--- | :--- |
 | **RunwayML** | Geraçêo e ediçêo de vídeo | Uma suíte completa para ediçêo de vídeo com IA, incluindo geraçêo de vídeo a partir de texto (Gen-2), remoçêo de objetos, câmera lenta e muito mais. |
-| **Pika Labs** | Geraçêo de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cinematográfico. |
+| **Pika Labs** | Geraçêo de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cARCKHÉtográfico. |
 | **HeyGen** | Avatares e vídeos com sincronia labial | Permite criar vídeos com avatares realistas que falam a partir de um texto, ideal para vídeos institucionais e educacionais. |
 | **CapCut** | Ediçêo de vídeo para redes sociais | Um editor de vídeo popular para dispositivos móveis que integra diversas funcionalidades de IA, como legendas automáticas, cortes inteligentes e efeitos virais. |
 | **Synthesia** | Avatares humanos realistas | Plataforma líder na criaçêo de vídeos com avatares ultrarrealistas, amplamente utilizada para treinamentos corporativos e comunicaçêo. |
@@ -37,7 +37,7 @@ O vídeo é um dos formatos de conteúdo mais impactantes, e a IA oferece um ata
 #### Pika Labs
 - **Preço:** Acesso gratuito (beta)
 - **Melhor para:** Vídeos curtos e experimentais
-- **Destaque:** Estilo cinematográfico
+- **Destaque:** Estilo cARCKHÉtográfico
 
 #### HeyGen
 - **Preço:** Trial + planos a partir de $24/mês
