@@ -28,7 +28,7 @@ O projeto VISION possui um **curso completo e abrangente** sobre criaçêo de co
    - Tópicos de ética, boas práticas e monetizaçêo
 
 4. **Design System Profissional**
-   - Baseado no site FEP (https://linnoff88-dev.github.io/arckhe-/)
+   - Baseado no site FEP (https://linnoff88-dev.github.io/arckhe-vision/arckhe-/)
    - CSS customizado com variáveis para fácil manutençêo
    - Responsivo e acessível (WCAG 2.1)
 
