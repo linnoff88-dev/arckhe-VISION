@@ -15,7 +15,7 @@ A estrutura de arquivos do projeto VISION foi **completamente reorganizada** par
 ## 🗂️ Estrutura ANTES da Reorganizaçêo
 
 ```
-VISION/
+arckhe-vision/
 ├── css/
 │   └── vision-styles.css
 ├── doc/
@@ -45,7 +45,7 @@ VISION/
 ## 🗂️ Estrutura DEPOIS da Reorganizaçêo
 
 ```
-VISION/
+arckhe-vision/
 ├── README.md                          # ✨ NOVO - Página principal do projeto
 ├── LICENSE                            # 📝 A criar
 ├── .gitignore                         # 📝 A criar

@@ -258,7 +258,7 @@ O curso está 100% funcional e pronto para uso. Opcionalmente:
 ## 📂 ESTRUTURA FINAL DO PROJETO
 
 ```
-VISION/
+arckhe-vision/
 ├── curso/
 │   ├── index.html
 │   ├── nivel-1-fundamentos/

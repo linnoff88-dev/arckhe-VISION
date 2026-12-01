@@ -85,8 +85,8 @@ Ao completar todos os módulos e o projeto final, você terá:
 
 ## 🆘 Precisa de Ajuda?
 
-- 💬 [Discussões no GitHub](https://github.com/SEU-USUARIO/VISION/discussions)
-- 🐛 [Reportar um problema](https://github.com/SEU-USUARIO/VISION/issues)
+- 💬 [Discussões no GitHub](https://github.com/SEU-USUARIO/arckhe-vision/discussions)
+- 🐛 [Reportar um problema](https://github.com/SEU-USUARIO/arckhe-vision/issues)
 - 📧 Contato direto: [Ver README principal](../README.md#-contato)
 
 ---

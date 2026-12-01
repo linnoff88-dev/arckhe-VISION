@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å½Â¬ VISION - Audiovisual com InteligêÂªncia Artificial
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -186,7 +186,7 @@ Este projeto utiliza um design system profissional baseado no site [FEP](https:/
 ## ê°Å¸ââ Estrutura do RepositêÂ³rio
 
 ```
-VISION/
+arckhe-vision/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md                          # VocêÂª estêÂ¡ aqui
 ê¢âÅê¢ââ¬ê¢ââ¬ docs/                              # DocumentaêÂ§êÂ£o geral
 ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ design-system.md
@@ -252,7 +252,7 @@ Se este curso te ajudou, considere:
 
 ## ê°Å¸âÂ§ Contato
 
-DêÂºvidas ou sugestêÂµes? Abra uma [issue](https://github.com/SEU-USUARIO/VISION/issues) ou entre em contato:
+DêÂºvidas ou sugestêÂµes? Abra uma [issue](https://github.com/SEU-USUARIO/arckhe-vision/issues) ou entre em contato:
 
 - ê°Å¸âÂ¼ LinkedIn: [Seu LinkedIn]
 - ê°Å¸ÂÂ¦ Twitter: [@SeuTwitter]
@@ -287,6 +287,6 @@ Agradecimento especial ao projeto [FEP](https://linnoff88-dev.github.io/arckhe-/
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

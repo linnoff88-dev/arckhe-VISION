@@ -173,7 +173,7 @@ Arquivos encontrados:
 
 **Estrutura atual:**
 ```
-VISION/
+arckhe-vision/
 ├── doc/
 │   ├── design-system.md
 │   ├── Critica.txt
@@ -182,7 +182,7 @@ VISION/
 
 **Estrutura recomendada:**
 ```
-VISION/
+arckhe-vision/
 ├── docs/                          # Documentaçêo geral
 │   ├── README.md
 │   ├── design-system.md

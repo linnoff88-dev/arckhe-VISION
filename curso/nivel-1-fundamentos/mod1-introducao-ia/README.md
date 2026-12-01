@@ -100,7 +100,7 @@ Ao completar este módulo, você será capaz de:
 
 - [Lista completa de ferramentas](../../../docs/ferramentas.md)
 - [Glossário de termos](../../../docs/glossario.md)
-- [Comunidade no GitHub Discussions](https://github.com/SEU-USUARIO/VISION/discussions)
+- [Comunidade no GitHub Discussions](https://github.com/SEU-USUARIO/arckhe-vision/discussions)
 
 ---
 

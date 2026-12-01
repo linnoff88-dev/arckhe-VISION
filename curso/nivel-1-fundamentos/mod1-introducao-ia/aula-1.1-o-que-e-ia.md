@@ -171,7 +171,7 @@ Responda as seguintes perguntas em um documento ou caderno:
 
 - 📹 [Vídeo complementar: "IA na Prática"](#) (em breve)
 - 📄 [Artigo: "História da IA Generativa"](#) (em breve)
-- 💬 [Discussêo: Compartilhe suas expectativas](https://github.com/SEU-USUARIO/VISION/discussions)
+- 💬 [Discussêo: Compartilhe suas expectativas](https://github.com/SEU-USUARIO/arckhe-vision/discussions)
 
 ---
 
