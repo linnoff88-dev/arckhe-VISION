@@ -74,7 +74,7 @@ Cada aula segue uma estrutura consistente:
 
 ---
 
-[⬅️ Aula Anterior](link) | [🏠 Módulo](link) | [➡️ Próxima Aula](link)
+[⬅️ Aula Anterior](https://linnoff88-dev.github.io/arckhe-vision/) | [🏠 Módulo](https://linnoff88-dev.github.io/arckhe-vision/) | [➡️ Próxima Aula](https://linnoff88-dev.github.io/arckhe-vision/)
 ```
 
 ### Características do Padrêo
@@ -145,7 +145,7 @@ Total de Aulas: 4/35 completas (11.4%)
 | Aspecto | Antes | Depois |
 |---------|-------|--------|
 | **Estrutura** | Texto corrido | Seções bem definidas com emojis |
-| **Navegaçêo** | Sem links | Links para anterior/próximo |
+| **Navegaçêo** | Sem https://linnoff88-dev.github.io/arckhe-vision/s | Links para anterior/próximo |
 | **Interatividade** | Passivo | Exercícios + checklists |
 | **Metadados** | Nenhum | Módulo, duraçêo, nível |
 | **Recursos** | Limitado | Links para materiais adicionais |
@@ -328,8 +328,8 @@ Para continuar a migraçêo, para cada módulo:
 - [ ] Estruturar conteúdo com emojis e seções
 - [ ] Adicionar exercícios práticos
 - [ ] Adicionar checklist de progresso
-- [ ] Adicionar links de navegaçêo
-- [ ] Validar todos os links
+- [ ] Adicionar https://linnoff88-dev.github.io/arckhe-vision/s de navegaçêo
+- [ ] Validar todos os https://linnoff88-dev.github.io/arckhe-vision/s
 - [ ] Revisar formataçêo markdown
 
 ---

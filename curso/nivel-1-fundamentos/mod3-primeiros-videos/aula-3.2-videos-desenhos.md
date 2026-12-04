@@ -358,8 +358,8 @@ Para criar GIFs/loops:
 
 Seu vídeo está visualmente pronto! Agora vamos adicionar voz e áudio profissional.
 
-**[Aula 2.3: Adicionando voz nos vídeos →](aula-2.3-adicionando-voz.md)**
+**[Aula 2.3: Adicionando voz nos vídeos →](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/mod3-primeiros-videos/)**
 
 ---
 
-[⬅️ Aula Anterior](aula-2.1-introducao-videos-ia.md) | [🏠 Módulo 2](README.md) | [➡️ Próxima Aula](aula-2.3-adicionando-voz.md)
+[⬅️ Aula Anterior](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/mod3-primeiros-videos/) | [🏠 Módulo 2](README.md) | [➡️ Próxima Aula](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/mod3-primeiros-videos/)

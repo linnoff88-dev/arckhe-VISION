@@ -309,8 +309,8 @@ Invista tempo em:
 
 Hora de colocar a mêo na massa! Vamos criar nosso primeiro vídeo animado.
 
-**[Aula 2.2: Criando vídeos simples de desenhos →](aula-2.2-videos-desenhos.md)**
+**[Aula 2.2: Criando vídeos simples de desenhos →](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/mod3-primeiros-videos/)**
 
 ---
 
-[⬅️ Módulo 2](README.md) | [➡️ Próxima Aula](aula-2.2-videos-desenhos.md)
+[⬅️ Módulo 2](README.md) | [➡️ Próxima Aula](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/mod3-primeiros-videos/)

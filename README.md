@@ -161,13 +161,13 @@
 - ChatGPT
 - Google Gemini
 
-[➡️ Ver lista completa de ferramentas](docs/ferramentas.md)
+[➡️ Ver lista completa de ferramentas](https://linnoff88-dev.github.io/arckhe-vision/)
 
 ---
 
 ## 🎨 Design System
 
-Este projeto utiliza um design system profissional baseado no site [FEP](https://linnoff88-dev.github.io/arckhe-vision/FEP/).
+Este projeto utiliza um design system profissional baseado no site [FEP](https://linnoff88-dev.github.io/arckhe-vision/).
 
 **Características:**
 - ✅ Responsivo e acessível (WCAG 2.1)
@@ -225,7 +225,7 @@ Contribuições são muito bem-vindas! 🎉
 4. **Push** para a branch (`git push origin feature/MinhaFeature`)
 5. Abra um **Pull Request**
 
-[➡️ Ver guia completo de contribuição](docs/CONTRIBUTING.md)
+[➡️ Ver guia completo de contribuição](https://linnoff88-dev.github.io/arckhe-vision/)
 
 ---
 
@@ -260,7 +260,7 @@ Dúvidas ou sugestões? Abra uma [issue](https://github.com/SEU-USUARIO/VISION/i
 
 Este projeto foi inspirado e desenvolvido com base em conteúdo de especialistas em IA e criação de conteúdo digital.
 
-Agradecimento especial ao projeto [FEP](https://linnoff88-dev.github.io/arckhe-vision/FEP/) pelo design system inspirador.
+Agradecimento especial ao projeto [FEP](https://linnoff88-dev.github.io/arckhe-vision/) pelo design system inspirador.
 
 ---
 
@@ -275,7 +275,7 @@ Agradecimento especial ao projeto [FEP](https://linnoff88-dev.github.io/arckhe-v
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-vision/cursos/34-vision/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-vision/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-vision/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-vision/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-vision/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-vision/)
 <!-- /arckhe-backlink:v1 -->

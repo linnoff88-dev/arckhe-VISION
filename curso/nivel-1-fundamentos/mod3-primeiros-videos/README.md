@@ -50,7 +50,7 @@ Crie seu primeiro vídeo animado do zero usando IA.
 
 ---
 
-### [Aula 3.3: Adicionando voz nos vídeos](aula-3.3-adicionando-voz.md)
+### [Aula 3.3: Adicionando voz nos vídeos](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/mod3-primeiros-videos/)
 **Duraçêo:** 2-3 horas
 
 Aprenda a gerar narrações realistas e sincronizar com animações.
@@ -63,7 +63,7 @@ Aprenda a gerar narrações realistas e sincronizar com animações.
 
 ---
 
-### [Aula 3.4: Gerando vídeos a partir de texto](aula-3.4-text-to-video.md)
+### [Aula 3.4: Gerando vídeos a partir de texto](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/mod3-primeiros-videos/)
 **Duraçêo:** 1-2 horas
 
 Descubra o poder do text-to-video: criar vídeos completos apenas com descrições textuais.

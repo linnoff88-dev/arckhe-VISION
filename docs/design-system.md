@@ -1,6 +1,6 @@
 # VISION - Design System
 
-**Baseado em:** [FEP Course Website](https://linnoff88-dev.github.io/arckhe-vision/arckhe-/)
+**Baseado em:** [FEP Course Website](https://linnoff88-dev.github.io/arckhe-vision/)
 **Data de criaçêo:** 25 de Outubro de 2025
 **Arquivo CSS:** `css/vision-styles.css`
 

@@ -230,7 +230,7 @@ Responda:
 
 ## 📚 Recursos Adicionais
 
-- 📄 [Lista completa de ferramentas atualizada](../../../../docs/ferramentas.md)
+- 📄 [Lista completa de ferramentas atualizada](https://linnoff88-dev.github.io/arckhe-vision/)
 - 🎥 [Vídeos tutoriais de cada ferramenta](#) (em breve)
 - 💬 [Discussêo: Qual sua ferramenta favorita?](#)
 

@@ -14,7 +14,7 @@ Neste nível, você aprofundará suas habilidades em criaçêo de conteúdo com 
 
 ## 📚 Módulos
 
-### [Módulo 4: Produçêo Avançada de Vídeos](mod4-producao-videos/)
+### [Módulo 4: Produçêo Avançada de Vídeos](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-2-desenvolvimento/)
 **Duraçêo:** 10-12 horas
 
 - Aula 4.1: Criando mascotes animados
@@ -32,7 +32,7 @@ Neste nível, você aprofundará suas habilidades em criaçêo de conteúdo com 
 
 ---
 
-### [Módulo 5: Técnicas Avançadas de Imagens](mod5-tecnicas-imagens/)
+### [Módulo 5: Técnicas Avançadas de Imagens](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-2-desenvolvimento/)
 **Duraçêo:** 8-10 horas
 
 - Aula 5.1: Vetorizaçêo de imagens
@@ -50,7 +50,7 @@ Neste nível, você aprofundará suas habilidades em criaçêo de conteúdo com 
 
 ---
 
-### [Módulo 6: Áudio e Música com IA](mod6-audio-musica/)
+### [Módulo 6: Áudio e Música com IA](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-2-desenvolvimento/)
 **Duraçêo:** 6-8 horas
 
 - Aula 6.1: Criaçêo de músicas com IA
@@ -65,7 +65,7 @@ Neste nível, você aprofundará suas habilidades em criaçêo de conteúdo com 
 
 ---
 
-### [Módulo 7: Automaçêo e Produtividade](mod7-automacao/)
+### [Módulo 7: Automaçêo e Produtividade](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-2-desenvolvimento/)
 **Duraçêo:** 6-8 horas
 
 - Aula 7.1: Automaçêo de tarefas com Zapier e Make

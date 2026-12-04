@@ -338,7 +338,7 @@ Se encontrar problemas com a nova estrutura ou tiver sugestões de melhoria:
 
 **Status Final:** ✅ Reorganizaçêo concluída com sucesso!
 
-**Próximo passo:** [Completar conteúdo faltante](../AVALIACAO_CONTEUDO.md#pontos-de-atençêo-e-oportunidades)
+**Próximo passo:** [Completar conteúdo faltante](https://linnoff88-dev.github.io/arckhe-vision/)
 
 ---
 

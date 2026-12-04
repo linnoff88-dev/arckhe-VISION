@@ -98,8 +98,8 @@ Ao completar este módulo, você será capaz de:
 
 ## 🛠️ Recursos Adicionais
 
-- [Lista completa de ferramentas](../../../docs/ferramentas.md)
-- [Glossário de termos](../../../docs/glossario.md)
+- [Lista completa de ferramentas](https://linnoff88-dev.github.io/arckhe-vision/)
+- [Glossário de termos](https://linnoff88-dev.github.io/arckhe-vision/)
 - [Comunidade no GitHub Discussions](https://github.com/SEU-USUARIO/arckhe-vision/discussions)
 
 ---
@@ -108,7 +108,7 @@ Ao completar este módulo, você será capaz de:
 
 Após completar todas as aulas deste módulo, continue para:
 
-**[Módulo 2: Primeiros Passos com Vídeos](../mod2-primeiros-videos/)**
+**[Módulo 2: Primeiros Passos com Vídeos](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-1-fundamentos/)**
 
 ---
 

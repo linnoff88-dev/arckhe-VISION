@@ -14,7 +14,7 @@ Neste nível final, você aprenderá a transformar suas habilidades em negócio.
 
 ## 📚 Módulos
 
-### [Módulo 8: Monetizaçêo e Marketing Digital](mod8-monetizacao/)
+### [Módulo 8: Monetizaçêo e Marketing Digital](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-3-especializacao/)
 **Duraçêo:** 10-12 horas
 
 - Aula 8.1: Estratégias de monetizaçêo
@@ -30,7 +30,7 @@ Neste nível final, você aprenderá a transformar suas habilidades em negócio.
 
 ---
 
-### [Módulo 9: Ferramentas Avançadas e Futuro da IA](mod9-ferramentas-avancadas/)
+### [Módulo 9: Ferramentas Avançadas e Futuro da IA](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-3-especializacao/)
 **Duraçêo:** 5-7 horas
 
 - Aula 9.1: Deepfakes éticos e responsáveis
@@ -45,7 +45,7 @@ Neste nível final, você aprenderá a transformar suas habilidades em negócio.
 
 ---
 
-### [Módulo 10: Projetos Práticos e Desafios](mod10-projetos-praticos/)
+### [Módulo 10: Projetos Práticos e Desafios](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-3-especializacao/)
 **Duraçêo:** 8-10 horas
 
 - Aula 10.1: Projeto - Canal automatizado no YouTube
@@ -60,7 +60,7 @@ Neste nível final, você aprenderá a transformar suas habilidades em negócio.
 
 ---
 
-### [Módulo 11: Conclusêo e Próximos Passos](mod11-conclusao/)
+### [Módulo 11: Conclusêo e Próximos Passos](https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-3-especializacao/)
 **Duraçêo:** 2-3 horas
 
 - Aula 11.1: Conclusêo do curso

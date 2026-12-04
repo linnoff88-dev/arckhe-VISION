@@ -344,7 +344,7 @@ Antes de prosseguir, certifique-se de que você:
 
 Prepare-se para criar seu primeiro vídeo completo com IA!
 
-**[Módulo 2: Primeiros Passos com Vídeos →](../../mod2-primeiros-videos/README.md)**
+**[Módulo 2: Primeiros Passos com Vídeos →](https://linnoff88-dev.github.io/arckhe-vision/curso/)**
 
 ---
 
@@ -358,7 +358,7 @@ Antes de prosseguir:
 
 ---
 
-[⬅️ Aula Anterior](aula-1.3-etica-boas-praticas.md) | [🏠 Módulo 1](README.md) | [➡️ Módulo 2](../../mod2-primeiros-videos/README.md)
+[⬅️ Aula Anterior](aula-1.3-etica-boas-praticas.md) | [🏠 Módulo 1](README.md) | [➡️ Módulo 2](https://linnoff88-dev.github.io/arckhe-vision/curso/)
 
 ---
 
