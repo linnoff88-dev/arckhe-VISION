@@ -84,7 +84,7 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 - **Dica:** Use Gen-2 para text-to-video
 
 #### Pika Labs
-- **O que faz:** Text/image-to-video cARCKHÉtográfico
+- **O que faz:** Text/image-to-video cinematográfico
 - **Melhor para:** Efeitos visuais impressionantes
 - **Preço:** Beta gratuito
 - **Dica:** Experimente com prompts criativos
@@ -123,7 +123,7 @@ Neste módulo, você aprenderá a criar vídeos de alta qualidade com IA, desde 
 
 ### 1. Frames por Segundo (FPS)
 
-- **24 FPS:** Padrêo cARCKHÉ (mais "cARCKHÉtográfico")
+- **24 FPS:** Padrêo cinema (mais "cinematográfico")
 - **30 FPS:** Padrêo web/YouTube (mais suave)
 - **60 FPS:** Gameplays, esportes (muito suave)
 

@@ -78,7 +78,7 @@ O vídeo é um dos formatos de conteúdo mais impactantes, e a IA oferece um ata
 | Ferramenta | Principal Funçêo | Descriçêo |
 | :--- | :--- | :--- |
 | **RunwayML** | Geraçêo e ediçêo de vídeo | Uma suíte completa para ediçêo de vídeo com IA, incluindo geraçêo de vídeo a partir de texto (Gen-2), remoçêo de objetos, câmera lenta e muito mais. |
-| **Pika Labs** | Geraçêo de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cARCKHÉtográfico. |
+| **Pika Labs** | Geraçêo de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cinematográfico. |
 | **HeyGen** | Avatares e vídeos com sincronia labial | Permite criar vídeos com avatares realistas que falam a partir de um texto, ideal para vídeos institucionais e educacionais. |
 | **CapCut** | Ediçêo de vídeo para redes sociais | Um editor de vídeo popular para dispositivos móveis que integra diversas funcionalidades de IA, como legendas automáticas, cortes inteligentes e efeitos virais. |
 | **Synthesia** | Avatares humanos realistas | Plataforma líder na criaçêo de vídeos com avatares ultrarrealistas, amplamente utilizada para treinamentos corporativos e comunicaçêo. |
@@ -3563,7 +3563,7 @@ Nesta aula, exploraremos como usar deepfakes de forma responsável, as ferrament
 - Shakespeare recita suas peças
 - Gandhi fala sobre paz
 
-### 🎬 CARCKHÉ Independente:
+### 🎬 Cinema Independente:
 **Projeto:** Efeitos visuais de baixo custo
 - Rejuvenescimento de atores
 - Dublagem em múltiplos idiomas
@@ -3653,7 +3653,7 @@ O campo da Inteligência Artificial está em constante e rápida evoluçêo. O q
 
 ### Tendências Emergentes
 
-- **IA Generativa de Vídeo:** Ferramentas como o Sora da OpenAI prometem criar cenas de vídeo fotorrealistas a partir de simples prompts de texto, revolucionando a produçêo cARCKHÉtográfica e de conteúdo.
+- **IA Generativa de Vídeo:** Ferramentas como o Sora da OpenAI prometem criar cenas de vídeo fotorrealistas a partir de simples prompts de texto, revolucionando a produçêo cinematográfica e de conteúdo.
 - **Agentes de IA Autônomos:** Em vez de apenas executar tarefas, os agentes de IA serêo capazes de gerenciar projetos inteiros. Você poderá dizer: `"Crie uma campanha de marketing para o meu novo produto"`, e o agente cuidará de tudo, desde a estratégia até a criaçêo e publicaçêo do conteúdo.
 - **IA Multimodal:** Modelos de IA que entendem e geram conteúdo em múltiplos formatos simultaneamente (texto, imagem, áudio, vídeo). Você poderá, por exemplo, enviar um vídeo e pedir para a IA transformá-lo em um artigo de blog, uma apresentaçêo de slides e uma trilha sonora.
 - **Mundos Virtuais e o Metaverso:** A IA será a força motriz na criaçêo de ambientes, personagens e experiências dentro de mundos virtuais, tornando-os mais dinâmicos e interativos.

@@ -1,412 +1,35 @@
-<!DOCTYPE html>
-
-<html class="dark" lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Aula 8.2: ElevenLabs v3 — Clonagem, Music e SFX · VISION — Curso VISION de IA Audiovisual" name="description"/>
-<title>Aula 8.2: ElevenLabs v3 — Clonagem, Music e SFX · VISION</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-    tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
-  </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🎬&lt;/text&gt;&lt;/svg&gt;" rel="icon"/>
-<style>
-    body { font-family: 'Inter', sans-serif; }
-    .dark body { background-color: #111827; }
-    article h1, article h2, article h3, article h4 { color: inherit; }
-    article p, article li { color: inherit; }
-
-    html:not(.dark) body { background-color: #f8fafc; }
-    html:not(.dark) .bg-dark-900 { background-color: #ffffff; }
-    html:not(.dark) .bg-dark-800 { background-color: #f9fafb; }
-    html:not(.dark) .bg-dark-700 { background-color: #f3f4f6; }
-    html:not(.dark) .bg-dark-600 { background-color: #e5e7eb; }
-    html:not(.dark) .text-neutral-100 { color: #111827; }
-    html:not(.dark) .text-neutral-300 { color: #4b5563; }
-    html:not(.dark) .text-neutral-400 { color: #6b7280; }
-    html:not(.dark) .text-neutral-500 { color: #9ca3af; }
-    html:not(.dark) .border-dark-600 { border-color: #d1d5db; }
-    html:not(.dark) .border-dark-700 { border-color: #e5e7eb; }
-
-    html:not(.dark) .text-emerald-400 { color: #059669; }
-    html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5, 150, 105, 0.12); }
-    html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5, 150, 105, 0.08); }
-    html:not(.dark) .border-emerald-500\/30 { border-color: rgba(5, 150, 105, 0.25); }
-    html:not(.dark) .hover\:text-emerald-400:hover { color: #059669; }
-    html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5, 150, 105, 0.08); }
-
-    html:not(.dark) .text-blue-400 { color: #2563eb; }
-    html:not(.dark) .bg-blue-500\/20 { background-color: rgba(37, 99, 235, 0.12); }
-    html:not(.dark) .bg-blue-500\/10 { background-color: rgba(37, 99, 235, 0.08); }
-    html:not(.dark) .border-blue-500\/30 { border-color: rgba(37, 99, 235, 0.25); }
-    html:not(.dark) .hover\:text-blue-400:hover { color: #2563eb; }
-    html:not(.dark) .hover\:bg-blue-500\/10:hover { background-color: rgba(37, 99, 235, 0.08); }
-
-    html:not(.dark) .text-purple-400 { color: #7c3aed; }
-    html:not(.dark) .bg-purple-500\/20 { background-color: rgba(124, 58, 237, 0.12); }
-    html:not(.dark) .bg-purple-500\/10 { background-color: rgba(124, 58, 237, 0.08); }
-    html:not(.dark) .border-purple-500\/30 { border-color: rgba(124, 58, 237, 0.25); }
-    html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
-    html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124, 58, 237, 0.08); }
-
-    html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #6C67BD; }
-    html:not(.dark) .bg-primary\/10 { background-color: rgba(108, 103, 189, 0.12); }
-    html:not(.dark) .text-sky-400 { color: #697B93; }
-    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
-    html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255, 255, 255, 0.95); }
-
-    /* Compatibilidade com classes antigas do tailwind padrêo (cor de texto preto/cinza usada nas aulas antigas) */
-    html.dark .bg-white { background-color: #1f2937; }
-    html.dark .text-gray-900 { color: #f9fafb; }
-    html.dark .text-neutral-100 { color: #f3f4f6; }
-    html.dark .text-neutral-300 { color: #d1d5db; }
-    html.dark .text-gray-600 { color: #9ca3af; }
-    html.dark .text-gray-500 { color: #6b7280; }
-    html.dark .bg-gray-50 { background-color: #111827; }
-    html.dark .bg-gray-100 { background-color: #1f2937; }
-    html.dark .bg-blue-50 { background-color: rgba(37, 99, 235, 0.10); }
-    html.dark .bg-green-50 { background-color: rgba(5, 150, 105, 0.10); }
-    html.dark .bg-primary/10 { background-color: rgba(250, 204, 21, 0.10); }
-    html.dark .bg-red-50 { background-color: rgba(239, 68, 68, 0.10); }
-    html.dark .bg-purple-50 { background-color: rgba(124, 58, 237, 0.10); }
-    html.dark .border-gray-200 { border-color: #374151; }
-    html.dark .border-gray-300 { border-color: #4b5563; }
-    html.dark .shadow-md, html.dark .shadow-sm, html.dark .shadow-lg { box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); }
-  
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style>
-<link href="https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-vision/en/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-vision/es/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
-</head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../../en/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../../es/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
-<a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-primary focus:text-dark-900 focus:px-4 focus:py-2 focus:rounded" href="#main-content">Pular para conteúdo</a>
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14">
-<div class="flex items-center space-x-4">
-<a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../../index.html">
-<span class="text-2xl">🎬</span>
-<span class="font-bold text-lg hidden sm:inline">VISION</span>
-</a>
-<span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a>
-</div>
-<div class="flex items-center space-x-1 sm:space-x-2">
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../../nivel-1-fundamentos/index.html">
-<span class="sm:hidden">T1</span>
-<span class="hidden sm:inline">Fundamentos</span>
-</a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="../../nivel-2-desenvolvimento/index.html">
-<span class="sm:hidden">T2</span>
-<span class="hidden sm:inline">Desenvolvimento</span>
-</a>
-<a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../../nivel-3-especializacao/index.html">
-<span class="sm:hidden">T3</span>
-<span class="hidden sm:inline">Especializaçêo</span>
-</a>
-<button aria-label="Alternar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle">
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
-<svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
-</button>
-</div>
-</div>
-</div>
-</nav>
-<main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="main-content">
-<nav aria-label="Breadcrumb" class="text-sm text-neutral-400 mb-8">
-<a href="../../../">Início</a>
-<span class="mx-2">/</span>
-<a href="../../">Curso</a>
-<span class="mx-2">/</span>
-<a href="../">Nível 2</a>
-<span class="mx-2">/</span>
-<a href="./">Módulo 8</a>
-<span class="mx-2">/</span>
-<span>Aula 8.2</span>
-</nav>
-<article class="max-w-4xl mx-auto">
-<div class="mb-8">
-<span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">🔵 Nível 2</span>
-<h1 class="text-4xl font-bold text-neutral-100 mb-4">
-          ElevenLabs v3 (ElevenMusic) (ElevenMusic) — Clonagem, Music e SFX
-        </h1>
-<p class="text-xl text-neutral-400">
-          O ecossistema completo de áudio com IA: voz ultrarrealista, clonagem, música licenciada e efeitos sonoros de última geraçêo.
-        </p>
-<p class="text-sm text-neutral-500 mt-2">~90 minutos • Atualizado em Abril 2026</p>
-</div>
-<div class="bg-white rounded-lg shadow-md p-8">
-<!-- Introduçêo -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4">🎙️ O ecossistema ElevenLabs em 2026</h2>
-<p class="text-neutral-300 mb-4">
-          A ElevenLabs se consolidou como a plataforma mais completa de áudio com IA do mercado. O que começou como um serviço de text-to-speech evoluiu para um ecossistema inteiro que inclui síntese de voz, clonagem, geraçêo de música, efeitos sonoros, transcriçêo e agentes conversacionais.
-        </p>
-<div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-4 mb-8-lg">
-<p class="text-neutral-100 font-semibold mb-2">🏢 Produtos ElevenLabs (Abril 2026)</p>
-<ul class="text-neutral-300 space-y-1">
-<li>🗣️ <strong>Eleven v3 TTS</strong> — Text-to-speech mais expressivo já criado</li>
-<li>🎤 <strong>Voice Cloning</strong> — Clonagem profissional de voz</li>
-<li>🎵 <strong>Eleven Music</strong> — Geraçêo de música licenciada</li>
-<li>🔊 <strong>SFX v2</strong> — Efeitos sonoros de última geraçêo</li>
-<li>💬 <strong>Conversational AI 2.0</strong> — Agentes de voz com MCP</li>
-<li>📝 <strong>Scribe v2</strong> — Transcriçêo speech-to-text atualizada</li>
-</ul>
-</div>
-<!-- Eleven v3 TTS -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🗣️ Eleven v3 TTS — A voz mais expressiva</h2>
-<p class="text-neutral-300 mb-4">
-          O Eleven v3 é o modelo de text-to-speech mais expressivo já criado. A grande evoluçêo está nas <strong>nuances emocionais</strong>: o modelo consegue reproduzir suspiros, sussurros, risadas e variações de tom que tornam a fala praticamente indistinguível de uma voz humana real.
-        </p>
-<div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">🎭 Recursos do Eleven v3</p>
-<ul class="text-purple-700 space-y-1">
-<li>✅ <strong>Suspiros, sussurros e risadas</strong> naturais no meio da fala</li>
-<li>✅ <strong>Audio tags</strong> para controle de tom: <code>&lt;happy&gt;</code>, <code>&lt;sad&gt;</code>, <code>&lt;whisper&gt;</code></li>
-<li>✅ <strong>29 idiomas</strong> com pronúncia nativa</li>
-<li>✅ <strong>Latência ultrabaixa</strong> para streaming em tempo real</li>
-<li>✅ Vozes pré-definidas e <strong>vozes customizadas</strong></li>
-</ul>
-</div>
-<h3 class="text-xl font-bold text-neutral-100 mb-3">Audio Tags para controle de tom</h3>
-<p class="text-neutral-300 mb-4">
-          Uma das funcionalidades mais poderosas do v3 sêo os <strong>audio tags</strong>. Você pode inserir marcações diretamente no texto para controlar o tom emocional da fala:
-        </p>
-<div class="bg-gray-100 rounded-lg p-4 mb-6 font-mono text-sm">
-<p class="text-neutral-100">"Bom dia a todos! &lt;happy&gt;Estou muito feliz com o resultado!&lt;/happy&gt;</p>
-<p class="text-neutral-100">&lt;whisper&gt;Mas preciso contar um segredo...&lt;/whisper&gt;</p>
-<p class="text-neutral-100">&lt;sad&gt;Infelizmente, nem tudo saiu como planejado.&lt;/sad&gt;"</p>
-</div>
-<!-- Voice Cloning -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🎤 Voice Cloning — Replicando sua voz</h2>
-<p class="text-neutral-300 mb-4">
-          A clonagem de voz permite criar uma réplica digital da sua própria voz (ou de outra pessoa com consentimento). Com poucos minutos de amostra de áudio, o sistema cria uma voz que mantém timbre, ritmo e características únicas.
-        </p>
-<div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">✅ Usos legítimos da clonagem de voz</p>
-<ul class="text-neutral-300 space-y-1">
-<li>🎙️ Narrar vídeos com sua voz sem gravar cada vez</li>
-<li>🌍 Dublar seu conteúdo em outros idiomas mantendo sua voz</li>
-<li>♿ Acessibilidade: dar voz a quem perdeu a capacidade de falar</li>
-<li>📚 Criar audiolivros com voz consistente</li>
-<li>📺 Manter consistência vocal em séries de conteúdo</li>
-</ul>
-</div>
-<div class="bg-red-900/20 rounded-xl border border-red-500/30 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-1">⚠️ Diretrizes éticas obrigatórias</p>
-<p class="text-neutral-300 mb-2">A clonagem de voz é uma tecnologia poderosa que exige responsabilidade:</p>
-<ul class="text-neutral-300 space-y-1">
-<li>❌ <strong>NUNCA</strong> clone a voz de outra pessoa sem consentimento explícito por escrito</li>
-<li>❌ <strong>NUNCA</strong> use vozes clonadas para enganar, fraudar ou desinformar</li>
-<li>❌ <strong>NUNCA</strong> crie conteúdo que simule declarações que a pessoa nunca fez</li>
-<li>✅ <strong>SEMPRE</strong> informe quando uma voz é gerada por IA</li>
-<li>✅ <strong>SEMPRE</strong> tenha documentaçêo de consentimento</li>
-</ul>
-</div>
-<!-- Eleven Music -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🎵 Eleven Music — Música licenciada com IA</h2>
-<p class="text-neutral-300 mb-4">
-          O Eleven Music é a resposta da ElevenLabs ao Suno e Udio, com um diferencial importante: toda música gerada já vem com <strong>licença comercial incluída</strong>. O foco é em trilhas instrumentais e músicas de fundo para criadores de conteúdo.
-        </p>
-<div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">🎼 Vantagens do Eleven Music</p>
-<ul class="text-neutral-300 space-y-1">
-<li>✅ Licença comercial incluída em todos os planos</li>
-<li>✅ Integraçêo nativa com os outros produtos ElevenLabs</li>
-<li>✅ Trilhas otimizadas para conteúdo (nêo compete com música "artística")</li>
-<li>✅ Geraçêo rápida de variações e loops</li>
-</ul>
-</div>
-<!-- SFX v2 -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🔊 SFX v2 — Efeitos sonoros de última geraçêo</h2>
-<p class="text-neutral-300 mb-4">
-          O SFX v2 gera efeitos sonoros realistas a partir de descrições textuais. De "porta de madeira rangendo" a "multidêo aplaudindo em estádio", a qualidade é impressionante e os efeitos podem ser usados diretamente em produções.
-        </p>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">🎚️ Recursos do SFX v2</p>
-<ul class="text-neutral-300 space-y-1">
-<li>✅ Geraçêo por descriçêo textual em linguagem natural</li>
-<li>✅ <strong>Looping automático</strong> — cria efeitos que repetem sem corte</li>
-<li>✅ <strong>Separaçêo de stems</strong> — isole camadas do efeito</li>
-<li>✅ Controle de duraçêo (1 segundo a 30 segundos)</li>
-<li>✅ Alta qualidade (48kHz)</li>
-</ul>
-</div>
-<!-- Conversational AI 2.0 -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">💬 Conversational AI 2.0 — Agentes de voz</h2>
-<p class="text-neutral-300 mb-4">
-          O Conversational AI 2.0 permite criar agentes de voz interativos. Com integraçêo via <strong>MCP (Model Context Protocol)</strong>, esses agentes podem acessar dados externos, ferramentas e APIs enquanto mantêm uma conversa natural por voz.
-        </p>
-<div class="bg-cyan-900/20 rounded-xl border border-cyan-500/30 p-4 mb-6">
-<p class="text-cyan-800 font-semibold mb-2">🤖 Capacidades do Conversational AI 2.0</p>
-<ul class="text-cyan-700 space-y-1">
-<li>✅ <strong>Integrações MCP</strong> — conecte com qualquer serviço externo</li>
-<li>✅ <strong>Reconhecimento de emoçêo</strong> — detecta tom do interlocutor</li>
-<li>✅ Respostas em tempo real com latência mínima</li>
-<li>✅ Suporte a múltiplos idiomas na mesma conversa</li>
-<li>✅ <strong>HIPAA compliance</strong> para uso empresarial na área de saúde</li>
-</ul>
-</div>
-<!-- Scribe v2 -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">📝 Scribe v2 — Transcriçêo atualizada</h2>
-<p class="text-neutral-300 mb-4">
-          O Scribe v2 é o modelo de speech-to-text da ElevenLabs. Ideal para transcrever entrevistas, podcasts e vídeos com alta precisêo, incluindo identificaçêo de falantes e timestamps automáticos.
-        </p>
-<!-- Preços -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">💰 Planos e preços</h2>
-<div class="overflow-x-auto mb-8">
-<table class="w-full border-collapse rounded-lg overflow-hidden border border-dark-600">
-<thead>
-<tr class="bg-dark-700">
-<th class="text-left p-3 font-semibold text-neutral-100">Plano</th>
-<th class="text-left p-3 font-semibold text-neutral-100">Preço</th>
-<th class="text-left p-3 font-semibold text-neutral-100">Caracteres/mês</th>
-<th class="text-left p-3 font-semibold text-neutral-100">Recursos</th>
-</tr>
-</thead>
-<tbody class="divide-y divide-dark-600">
-<tr class="hover:bg-dark-700/30 transition-colors">
-<td class="p-3 text-neutral-300">Free</td>
-<td class="p-3 text-neutral-300">Grátis</td>
-<td class="p-3 text-neutral-300">10.000</td>
-<td class="p-3 text-neutral-300">TTS básico, 3 vozes clonadas, SFX limitado</td>
-</tr>
-<tr class="hover:bg-dark-700/30 transition-colors">
-<td class="p-3 text-neutral-300">Starter</td>
-<td class="p-3 text-neutral-300">$5/mês</td>
-<td class="p-3 text-neutral-300">30.000</td>
-<td class="p-3 text-neutral-300">TTS v3, 10 vozes clonadas, SFX, Music</td>
-</tr>
-<tr class="hover:bg-dark-700/30 transition-colors">
-<td class="p-3 text-neutral-300">Creator</td>
-<td class="p-3 text-neutral-300">$22/mês</td>
-<td class="p-3 text-neutral-300">100.000</td>
-<td class="p-3 text-neutral-300">Tudo do Starter + uso comercial + Scribe</td>
-</tr>
-<tr class="hover:bg-dark-700/30 transition-colors">
-<td class="p-3 text-neutral-300">Pro</td>
-<td class="p-3 text-neutral-300">$99/mês</td>
-<td class="p-3 text-neutral-300">500.000</td>
-<td class="p-3 text-neutral-300">Tudo + API, Conversational AI, prioridade</td>
-</tr>
-<tr class="hover:bg-dark-700/30 transition-colors">
-<td class="p-3 text-neutral-300">Enterprise</td>
-<td class="p-3 text-neutral-300">Sob consulta</td>
-<td class="p-3 text-neutral-300">Customizado</td>
-<td class="p-3 text-neutral-300">HIPAA, SLA, suporte dedicado, volume</td>
-</tr>
-</tbody>
-</table>
-</div>
-<!-- Prática -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🛠️ Prática: Clonando sua voz e criando um vídeo narrado</h2>
-<p class="text-neutral-300 mb-4">
-          Vamos colocar tudo em prática: clonar sua voz e usá-la para narrar um vídeo com trilha sonora e efeitos sonoros gerados por IA.
-        </p>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">📝 Passo 1: Prepare sua amostra de voz</p>
-<p class="text-neutral-300">Grave pelo menos 1 minuto de áudio limpo da sua voz. Fale naturalmente, com boa dicçêo. Use um ambiente silencioso e um microfone decente (até o microfone do celular funciona se o ambiente for quieto).</p>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">📝 Passo 2: Clone sua voz</p>
-<p class="text-neutral-300">No ElevenLabs, vá em "Voices" &gt; "Add Voice" &gt; "Instant Voice Cloning". Faça upload da sua amostra de áudio e dê um nome. Aceite os termos de uso (confirmando que é sua própria voz ou que tem consentimento).</p>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">📝 Passo 3: Gere a narraçêo</p>
-<p class="text-neutral-300">Escreva o roteiro do seu vídeo e gere a narraçêo usando sua voz clonada. Use audio tags para controlar a emoçêo nos trechos-chave. Exporte em alta qualidade (MP3 ou WAV).</p>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">📝 Passo 4: Gere trilha e efeitos</p>
-<p class="text-neutral-300">Use o Eleven Music para criar uma trilha de fundo e o SFX v2 para gerar efeitos sonoros relevantes. Exporte tudo separadamente.</p>
-</div>
-<div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6">
-<p class="text-neutral-100 font-semibold mb-2">📝 Passo 5: Monte no editor</p>
-<p class="text-neutral-300">Importe narraçêo, trilha e efeitos no seu editor de vídeo. Ajuste os volumes: narraçêo em destaque (~-6dB), trilha de fundo mais baixa (~-18dB), efeitos pontualmente (~-12dB). Exporte o vídeo final.</p>
-</div>
-<!-- Checklist -->
-<h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">✅ Checklist da aula</h2>
-<div class="bg-gray-50 rounded-lg p-6">
-<ul class="space-y-3">
-<li class="flex items-start gap-2">
-<span class="text-gray-400 mt-1">☐</span>
-<span class="text-neutral-300">Criar conta na ElevenLabs e explorar o painel</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-gray-400 mt-1">☐</span>
-<span class="text-neutral-300">Testar o Eleven v3 TTS com audio tags</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-gray-400 mt-1">☐</span>
-<span class="text-neutral-300">Clonar sua própria voz (com áudio de pelo menos 1 min)</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-gray-400 mt-1">☐</span>
-<span class="text-neutral-300">Gerar uma narraçêo com a voz clonada</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-gray-400 mt-1">☐</span>
-<span class="text-neutral-300">Criar uma trilha musical com Eleven Music</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-gray-400 mt-1">☐</span>
-<span class="text-neutral-300">Gerar pelo menos 5 efeitos sonoros com SFX v2</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-gray-400 mt-1">☐</span>
-<span class="text-neutral-300">Montar um vídeo narrado com trilha e efeitos</span>
-</li>
-</ul>
-</div>
-</div>
-<!-- Navegaçêo -->
-<div class="flex justify-between items-center mt-12">
-<a class="px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="aula-8.1-suno-udio-musica.html">
-          ← Aula anterior
-        </a>
-<a class="px-6 py-3 bg-blue-500 text-white rounded-lg font-semibold hover:bg-blue-600 transition-colors" href="aula-8.3-edicao-audio-sound-design.html">
-          Próxima aula →
-        </a>
-</div>
-</article>
-</main>
-<footer class="border-t border-dark-600 py-8 mt-8">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-<p class="text-neutral-400 mb-2">© 2026 VISION · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-vision" target="_blank">GitHub</a> · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">ARCKHÉ AI</a></p>
-<p class="text-sm text-neutral-500">Atualizado maio/2026</p>
-</div>
-</footer>
-<script>
-    const themeToggle = document.getElementById('theme-toggle');
+<!DOCTYPE html> <html class="dark" lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="utf-8"> <meta content="width=device-width,initial-scale=1" name="viewport"> <meta content="Aula 8.2: ElevenLabs v3 — Clonagem, Music e SFX · VISION — Curso VISION de IA Audiovisual" name="description"> <title>Aula 8.2: ElevenLabs v3 — Clonagem, Music e SFX · VISION</title> <script src="https://cdn.tailwindcss.com"></script> <script> tailwind.config = { darkMode: 'class', theme: { extend: { colors: { primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } } </script> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet"> <link href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='.9em' font-size='90'&gt;🎬&lt;/text&gt;&lt;/svg&gt;" rel="icon"> <style>body{font-family:Inter,sans-serif}.dark body{background-color:#111827}article h1,article h2,article h3,article h4{color:inherit}article li,article p{color:inherit}html:not(.dark) body{background-color:#f8fafc}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) .border-dark-700{border-color:#e5e7eb}html:not(.dark) .text-emerald-400{color:#059669}html:not(.dark) .bg-emerald-500\/20{background-color:rgba(5,150,105,.12)}html:not(.dark) .bg-emerald-500\/10{background-color:rgba(5,150,105,.08)}html:not(.dark) .border-emerald-500\/30{border-color:rgba(5,150,105,.25)}html:not(.dark) .hover\:text-emerald-400:hover{color:#059669}html:not(.dark) .hover\:bg-emerald-500\/10:hover{background-color:rgba(5,150,105,.08)}html:not(.dark) .text-blue-400{color:#2563eb}html:not(.dark) .bg-blue-500\/20{background-color:rgba(37,99,235,.12)}html:not(.dark) .bg-blue-500\/10{background-color:rgba(37,99,235,.08)}html:not(.dark) .border-blue-500\/30{border-color:rgba(37,99,235,.25)}html:not(.dark) .hover\:text-blue-400:hover{color:#2563eb}html:not(.dark) .hover\:bg-blue-500\/10:hover{background-color:rgba(37,99,235,.08)}html:not(.dark) .text-purple-400{color:#7c3aed}html:not(.dark) .bg-purple-500\/20{background-color:rgba(124,58,237,.12)}html:not(.dark) .bg-purple-500\/10{background-color:rgba(124,58,237,.08)}html:not(.dark) .border-purple-500\/30{border-color:rgba(124,58,237,.25)}html:not(.dark) .hover\:text-purple-400:hover{color:#7c3aed}html:not(.dark) .hover\:bg-purple-500\/10:hover{background-color:rgba(124,58,237,.08)}html:not(.dark) [class*=bg-gradient-to]{background-image:none!important}html:not(.dark) .text-primary{color:#6c67bd}html:not(.dark) .bg-primary\/10{background-color:rgba(108,103,189,.12)}html:not(.dark) .text-sky-400{color:#697b93}html:not(.dark) .text-yellow-400{color:#6c67bd}html:not(.dark) .hover\:text-sky-300:hover{color:#697b93}html:not(.dark) .hover\:text-yellow-300:hover{color:#6c67bd}html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}html.dark .bg-white{background-color:#1f2937}html.dark .text-gray-900{color:#f9fafb}html.dark .text-neutral-100{color:#f3f4f6}html.dark .text-neutral-300{color:#d1d5db}html.dark .text-gray-600{color:#9ca3af}html.dark .text-gray-500{color:#6b7280}html.dark .bg-gray-50{background-color:#111827}html.dark .bg-gray-100{background-color:#1f2937}html.dark .bg-blue-50{background-color:rgba(37,99,235,.1)}html.dark .bg-green-50{background-color:rgba(5,150,105,.1)}html.dark .bg-primary/10{background-color:rgba(250,204,21,.1)}html.dark .bg-red-50{background-color:rgba(239,68,68,.1)}html.dark .bg-purple-50{background-color:rgba(124,58,237,.1)}html.dark .border-gray-200{border-color:#374151}html.dark .border-gray-300{border-color:#4b5563}html.dark .shadow-lg,html.dark .shadow-md,html.dark .shadow-sm{box-shadow:0 4px 6px rgba(0,0,0,.3)}@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <link href="https://linnoff88-dev.github.io/arckhe-vision/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="pt-BR" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-vision/en/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="en" rel="alternate"><link href="https://linnoff88-dev.github.io/arckhe-vision/es/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="es" rel="alternate"> <meta name="viewport" content="width=device-width,initial-scale=1"> </head> <body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(108,103,189,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6c67bd">PT</a><a href="../../../en/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../../es/curso/nivel-2-desenvolvimento/mod8-audio-musica/aula-8.2-elevenlabs-clonagem-sfx.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div> <a class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-primary focus:text-dark-900 focus:px-4 focus:py-2 focus:rounded" href="#main-content">Pular para conteúdo</a> <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"> <div class="flex justify-between items-center h-14"> <div class="flex items-center space-x-4"> <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../../index.html"> <span class="text-2xl">🎬</span> <span class="font-bold text-lg hidden sm:inline">VISION</span> </a> <span class="text-neutral-600">|</span> <a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a> </div> <div class="flex items-center space-x-1 sm:space-x-2"> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../../nivel-1-fundamentos/index.html"> <span class="sm:hidden">T1</span> <span class="hidden sm:inline">Fundamentos</span> </a> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-blue-400 bg-blue-500/10" href="../../nivel-2-desenvolvimento/index.html"> <span class="sm:hidden">T2</span> <span class="hidden sm:inline">Desenvolvimento</span> </a> <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../../nivel-3-especializacao/index.html"> <span class="sm:hidden">T3</span> <span class="hidden sm:inline">Especialização</span> </a> <button aria-label="Alternar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-2" id="theme-toggle"> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg> <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg> </button> </div> </div> </div> </nav> <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12" id="main-content"> <nav aria-label="Breadcrumb" class="text-sm text-neutral-400 mb-8"> <a href="../../../">Início</a> <span class="mx-2">/</span> <a href="../../">Curso</a> <span class="mx-2">/</span> <a href="../">Nível 2</a> <span class="mx-2">/</span> <a href="./">Módulo 8</a> <span class="mx-2">/</span> <span>Aula 8.2</span> </nav> <article class="max-w-4xl mx-auto"> <div class="mb-8"> <span class="inline-block px-3 py-1 bg-blue-500/20 text-blue-400 text-xs font-semibold rounded-full">🔵 Nível 2</span> <h1 class="text-4xl font-bold text-neutral-100 mb-4"> ElevenLabs v3 (ElevenMusic) (ElevenMusic) — Clonagem, Music e SFX </h1> <p class="text-xl text-neutral-400"> O ecossistema completo de áudio com IA: voz ultrarrealista, clonagem, música licenciada e efeitos sonoros de última geração. </p> <p class="text-sm text-neutral-500 mt-2">~90 minutos • Atualizado em Abril 2026</p> </div> <div class="bg-white rounded-lg shadow-md p-8"> <h2 class="text-2xl font-bold text-neutral-100 mb-4">🎙️ O ecossistema ElevenLabs em 2026</h2> <p class="text-neutral-300 mb-4"> A ElevenLabs se consolidou como a plataforma mais completa de áudio com IA do mercado. O que começou como um serviço de text-to-speech evoluiu para um ecossistema inteiro que inclui síntese de voz, clonagem, geração de música, efeitos sonoros, transcrição e agentes conversacionais. </p> <div class="bg-blue-900/20 rounded-xl border border-blue-500/30 p-4 mb-8-lg"> <p class="text-neutral-100 font-semibold mb-2">🏢 Produtos ElevenLabs (Abril 2026)</p> <ul class="text-neutral-300 space-y-1"> <li>🗣️ <strong>Eleven v3 TTS</strong> — Text-to-speech mais expressivo já criado</li> <li>🎤 <strong>Voice Cloning</strong> — Clonagem profissional de voz</li> <li>🎵 <strong>Eleven Music</strong> — Geração de música licenciada</li> <li>🔊 <strong>SFX v2</strong> — Efeitos sonoros de última geração</li> <li>💬 <strong>Conversational AI 2.0</strong> — Agentes de voz com MCP</li> <li>📝 <strong>Scribe v2</strong> — Transcrição speech-to-text atualizada</li> </ul> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🗣️ Eleven v3 TTS — A voz mais expressiva</h2> <p class="text-neutral-300 mb-4"> O Eleven v3 é o modelo de text-to-speech mais expressivo já criado. A grande evolução está nas <strong>nuances emocionais</strong>: o modelo consegue reproduzir suspiros, sussurros, risadas e variações de tom que tornam a fala praticamente indistinguível de uma voz humana real. </p> <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">🎭 Recursos do Eleven v3</p> <ul class="text-purple-700 space-y-1"> <li>✅ <strong>Suspiros, sussurros e risadas</strong> naturais no meio da fala</li> <li>✅ <strong>Audio tags</strong> para controle de tom: <code>&lt;happy&gt;</code>, <code>&lt;sad&gt;</code>, <code>&lt;whisper&gt;</code></li> <li>✅ <strong>29 idiomas</strong> com pronúncia nativa</li> <li>✅ <strong>Latência ultrabaixa</strong> para streaming em tempo real</li> <li>✅ Vozes pré-definidas e <strong>vozes customizadas</strong></li> </ul> </div> <h3 class="text-xl font-bold text-neutral-100 mb-3">Audio Tags para controle de tom</h3> <p class="text-neutral-300 mb-4"> Uma das funcionalidades mais poderosas do v3 são os <strong>audio tags</strong>. Você pode inserir marcações diretamente no texto para controlar o tom emocional da fala: </p> <div class="bg-gray-100 rounded-lg p-4 mb-6 font-mono text-sm"> <p class="text-neutral-100">"Bom dia a todos! &lt;happy&gt;Estou muito feliz com o resultado!&lt;/happy&gt;</p> <p class="text-neutral-100">&lt;whisper&gt;Mas preciso contar um segredo...&lt;/whisper&gt;</p> <p class="text-neutral-100">&lt;sad&gt;Infelizmente, nem tudo saiu como planejado.&lt;/sad&gt;"</p> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🎤 Voice Cloning — Replicando sua voz</h2> <p class="text-neutral-300 mb-4"> A clonagem de voz permite criar uma réplica digital da sua própria voz (ou de outra pessoa com consentimento). Com poucos minutos de amostra de áudio, o sistema cria uma voz que mantém timbre, ritmo e características únicas. </p> <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">✅ Usos legítimos da clonagem de voz</p> <ul class="text-neutral-300 space-y-1"> <li>🎙️ Narrar vídeos com sua voz sem gravar cada vez</li> <li>🌍 Dublar seu conteúdo em outros idiomas mantendo sua voz</li> <li>♿ Acessibilidade: dar voz a quem perdeu a capacidade de falar</li> <li>📚 Criar audiolivros com voz consistente</li> <li>📺 Manter consistência vocal em séries de conteúdo</li> </ul> </div> <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-1">⚠️ Diretrizes éticas obrigatórias</p> <p class="text-neutral-300 mb-2">A clonagem de voz é uma tecnologia poderosa que exige responsabilidade:</p> <ul class="text-neutral-300 space-y-1"> <li>❌ <strong>NUNCA</strong> clone a voz de outra pessoa sem consentimento explícito por escrito</li> <li>❌ <strong>NUNCA</strong> use vozes clonadas para enganar, fraudar ou desinformar</li> <li>❌ <strong>NUNCA</strong> crie conteúdo que simule declarações que a pessoa nunca fez</li> <li>✅ <strong>SEMPRE</strong> informe quando uma voz é gerada por IA</li> <li>✅ <strong>SEMPRE</strong> tenha documentação de consentimento</li> </ul> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🎵 Eleven Music — Música licenciada com IA</h2> <p class="text-neutral-300 mb-4"> O Eleven Music é a resposta da ElevenLabs ao Suno e Udio, com um diferencial importante: toda música gerada já vem com <strong>licença comercial incluída</strong>. O foco é em trilhas instrumentais e músicas de fundo para criadores de conteúdo. </p> <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">🎼 Vantagens do Eleven Music</p> <ul class="text-neutral-300 space-y-1"> <li>✅ Licença comercial incluída em todos os planos</li> <li>✅ Integração nativa com os outros produtos ElevenLabs</li> <li>✅ Trilhas otimizadas para conteúdo (não compete com música "artística")</li> <li>✅ Geração rápida de variações e loops</li> </ul> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🔊 SFX v2 — Efeitos sonoros de última geração</h2> <p class="text-neutral-300 mb-4"> O SFX v2 gera efeitos sonoros realistas a partir de descrições textuais. De "porta de madeira rangendo" a "multidão aplaudindo em estádio", a qualidade é impressionante e os efeitos podem ser usados diretamente em produções. </p> <div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">🎚️ Recursos do SFX v2</p> <ul class="text-neutral-300 space-y-1"> <li>✅ Geração por descrição textual em linguagem natural</li> <li>✅ <strong>Looping automático</strong> — cria efeitos que repetem sem corte</li> <li>✅ <strong>Separação de stems</strong> — isole camadas do efeito</li> <li>✅ Controle de duração (1 segundo a 30 segundos)</li> <li>✅ Alta qualidade (48kHz)</li> </ul> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">💬 Conversational AI 2.0 — Agentes de voz</h2> <p class="text-neutral-300 mb-4"> O Conversational AI 2.0 permite criar agentes de voz interativos. Com integração via <strong>MCP (Model Context Protocol)</strong>, esses agentes podem acessar dados externos, ferramentas e APIs enquanto mantêm uma conversa natural por voz. </p> <div class="bg-cyan-900/20 rounded-xl border border-cyan-500/30 p-4 mb-6"> <p class="text-cyan-800 font-semibold mb-2">🤖 Capacidades do Conversational AI 2.0</p> <ul class="text-cyan-700 space-y-1"> <li>✅ <strong>Integrações MCP</strong> — conecte com qualquer serviço externo</li> <li>✅ <strong>Reconhecimento de emoção</strong> — detecta tom do interlocutor</li> <li>✅ Respostas em tempo real com latência mínima</li> <li>✅ Suporte a múltiplos idiomas na mesma conversa</li> <li>✅ <strong>HIPAA compliance</strong> para uso empresarial na área de saúde</li> </ul> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">📝 Scribe v2 — Transcrição atualizada</h2> <p class="text-neutral-300 mb-4"> O Scribe v2 é o modelo de speech-to-text da ElevenLabs. Ideal para transcrever entrevistas, podcasts e vídeos com alta precisão, incluindo identificação de falantes e timestamps automáticos. </p> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">💰 Planos e preços</h2> <div class="overflow-x-auto mb-8"> <table class="w-full border-collapse rounded-lg overflow-hidden border border-dark-600"> <thead> <tr class="bg-dark-700"> <th class="text-left p-3 font-semibold text-neutral-100">Plano</th> <th class="text-left p-3 font-semibold text-neutral-100">Preço</th> <th class="text-left p-3 font-semibold text-neutral-100">Caracteres/mês</th> <th class="text-left p-3 font-semibold text-neutral-100">Recursos</th> </tr> </thead> <tbody class="divide-y divide-dark-600"> <tr class="hover:bg-dark-700/30 transition-colors"> <td class="p-3 text-neutral-300">Free</td> <td class="p-3 text-neutral-300">Grátis</td> <td class="p-3 text-neutral-300">10.000</td> <td class="p-3 text-neutral-300">TTS básico, 3 vozes clonadas, SFX limitado</td> </tr> <tr class="hover:bg-dark-700/30 transition-colors"> <td class="p-3 text-neutral-300">Starter</td> <td class="p-3 text-neutral-300">$5/mês</td> <td class="p-3 text-neutral-300">30.000</td> <td class="p-3 text-neutral-300">TTS v3, 10 vozes clonadas, SFX, Music</td> </tr> <tr class="hover:bg-dark-700/30 transition-colors"> <td class="p-3 text-neutral-300">Creator</td> <td class="p-3 text-neutral-300">$22/mês</td> <td class="p-3 text-neutral-300">100.000</td> <td class="p-3 text-neutral-300">Tudo do Starter + uso comercial + Scribe</td> </tr> <tr class="hover:bg-dark-700/30 transition-colors"> <td class="p-3 text-neutral-300">Pro</td> <td class="p-3 text-neutral-300">$99/mês</td> <td class="p-3 text-neutral-300">500.000</td> <td class="p-3 text-neutral-300">Tudo + API, Conversational AI, prioridade</td> </tr> <tr class="hover:bg-dark-700/30 transition-colors"> <td class="p-3 text-neutral-300">Enterprise</td> <td class="p-3 text-neutral-300">Sob consulta</td> <td class="p-3 text-neutral-300">Customizado</td> <td class="p-3 text-neutral-300">HIPAA, SLA, suporte dedicado, volume</td> </tr> </tbody> </table> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">🛠️ Prática: Clonando sua voz e criando um vídeo narrado</h2> <p class="text-neutral-300 mb-4"> Vamos colocar tudo em prática: clonar sua voz e usá-la para narrar um vídeo com trilha sonora e efeitos sonoros gerados por IA. </p> <div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">📝 Passo 1: Prepare sua amostra de voz</p> <p class="text-neutral-300">Grave pelo menos 1 minuto de áudio limpo da sua voz. Fale naturalmente, com boa dicção. Use um ambiente silencioso e um microfone decente (até o microfone do celular funciona se o ambiente for quieto).</p> </div> <div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">📝 Passo 2: Clone sua voz</p> <p class="text-neutral-300">No ElevenLabs, vá em "Voices" &gt; "Add Voice" &gt; "Instant Voice Cloning". Faça upload da sua amostra de áudio e dê um nome. Aceite os termos de uso (confirmando que é sua própria voz ou que tem consentimento).</p> </div> <div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">📝 Passo 3: Gere a narração</p> <p class="text-neutral-300">Escreva o roteiro do seu vídeo e gere a narração usando sua voz clonada. Use audio tags para controlar a emoção nos trechos-chave. Exporte em alta qualidade (MP3 ou WAV).</p> </div> <div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">📝 Passo 4: Gere trilha e efeitos</p> <p class="text-neutral-300">Use o Eleven Music para criar uma trilha de fundo e o SFX v2 para gerar efeitos sonoros relevantes. Exporte tudo separadamente.</p> </div> <div class="bg-primary/10 rounded-xl border border-primary/40 p-4 mb-6"> <p class="text-neutral-100 font-semibold mb-2">📝 Passo 5: Monte no editor</p> <p class="text-neutral-300">Importe narração, trilha e efeitos no seu editor de vídeo. Ajuste os volumes: narração em destaque (~-6dB), trilha de fundo mais baixa (~-18dB), efeitos pontualmente (~-12dB). Exporte o vídeo final.</p> </div> <h2 class="text-2xl font-bold text-neutral-100 mb-4 mt-10">✅ Checklist da aula</h2> <div class="bg-gray-50 rounded-lg p-6"> <ul class="space-y-3"> <li class="flex items-start gap-2"> <span class="text-gray-400 mt-1">☐</span> <span class="text-neutral-300">Criar conta na ElevenLabs e explorar o painel</span> </li> <li class="flex items-start gap-2"> <span class="text-gray-400 mt-1">☐</span> <span class="text-neutral-300">Testar o Eleven v3 TTS com audio tags</span> </li> <li class="flex items-start gap-2"> <span class="text-gray-400 mt-1">☐</span> <span class="text-neutral-300">Clonar sua própria voz (com áudio de pelo menos 1 min)</span> </li> <li class="flex items-start gap-2"> <span class="text-gray-400 mt-1">☐</span> <span class="text-neutral-300">Gerar uma narração com a voz clonada</span> </li> <li class="flex items-start gap-2"> <span class="text-gray-400 mt-1">☐</span> <span class="text-neutral-300">Criar uma trilha musical com Eleven Music</span> </li> <li class="flex items-start gap-2"> <span class="text-gray-400 mt-1">☐</span> <span class="text-neutral-300">Gerar pelo menos 5 efeitos sonoros com SFX v2</span> </li> <li class="flex items-start gap-2"> <span class="text-gray-400 mt-1">☐</span> <span class="text-neutral-300">Montar um vídeo narrado com trilha e efeitos</span> </li> </ul> </div> </div> <div class="flex justify-between items-center mt-12"> <a class="px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition-colors" href="aula-8.1-suno-udio-musica.html"> ← Aula anterior </a> <a class="px-6 py-3 bg-blue-500 text-white rounded-lg font-semibold hover:bg-blue-600 transition-colors" href="aula-8.3-edicao-audio-sound-design.html"> Próxima aula → </a> </div> </article> </main> <footer class="border-t border-dark-600 py-8 mt-8"> <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center"> <p class="text-neutral-400 mb-2">© 2026 VISION · <a class="text-sky-400 hover:text-sky-300" href="https://github.com/linnoff88-dev/arckhe-vision" target="_blank">GitHub</a> · <a class="text-sky-400 hover:text-sky-300" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank">Arckhé</a></p> <p class="text-sm text-neutral-500">Atualizado maio/2026</p> </div> </footer> <script> const themeToggle = document.getElementById('theme-toggle');
     const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
     const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
     const html = document.documentElement;
@@ -417,7 +40,45 @@
       themeToggleLightIcon.classList.toggle('hidden');
       html.classList.toggle('dark');
       localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+    }); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  </script>
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html>

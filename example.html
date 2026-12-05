@@ -1,289 +1,35 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VISION - Design System Demo</title>
-
-  <!-- Tailwind CSS (para layout básico) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- VISION Design System -->
-  <link rel="stylesheet" href="css/vision-styles.css">
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-</head>
-<body class="bg-gray-50">
-
-  <!-- Skip to main content (Acessibilidade) -->
-  <a href="#main-content" class="skip-to-main">Pular para conteúdo principal</a>
-
-  <!-- Header -->
-  <header class="bg-white shadow-sm">
-    <div class="container mx-auto px-4 py-4">
-      <nav class="flex items-center justify-between">
-        <h1 class="text-2xl font-bold text-gray-800">VISION</h1>
-        <div class="flex gap-md">
-          <a href="#" class="text-gray-600 hover:text-gray-900">Início</a>
-          <a href="#" class="text-gray-600 hover:text-gray-900">Cursos</a>
-          <a href="#" class="text-gray-600 hover:text-gray-900">Recursos</a>
-        </div>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Main Content -->
-  <main id="main-content" class="container mx-auto px-4 py-8">
-
-    <!-- Breadcrumb -->
-    <nav class="breadcrumb">
-      <a href="#">Início</a>
-      <span class="breadcrumb-separator">/</span>
-      <a href="#">Cursos</a>
-      <span class="breadcrumb-separator">/</span>
-      <span>Audiovisual com IA</span>
-    </nav>
-
-    <!-- Hero Section -->
-    <section class="mb-xl animate-fade-in">
-      <h1 class="text-4xl font-bold text-gray-900 mb-4">
-        Audiovisual com Inteligência Artificial
-      </h1>
-      <p class="text-xl text-gray-600 mb-6">
-        Aprenda a criar conteúdo audiovisual profissional usando ferramentas de IA
-      </p>
-
-      <!-- Category Filters -->
-      <div class="flex gap-sm mb-8 flex-wrap">
-        <button class="category-filter active">Todos</button>
-        <button class="category-filter">Iniciante</button>
-        <button class="category-filter">Técnico</button>
-        <button class="category-filter">Masterclass</button>
-      </div>
-    </section>
-
-    <!-- Cards Grid -->
-    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-xl">
-
-      <!-- Card 1 - Iniciante -->
-      <div class="level-card bg-white p-6 rounded-lg shadow-md animate-on-scroll fade-in">
-        <div class="flex items-center justify-between mb-4">
-          <span class="badge badge-iniciante">🌟 Iniciante</span>
-          <span class="text-sm text-gray-500">12-15 horas</span>
-        </div>
-
-        <h3 class="text-xl font-bold text-gray-900 mb-3">
-          Fundamentos de Audiovisual
-        </h3>
-
-        <p class="text-gray-600 mb-4">
-          Conceitos básicos de produçêo audiovisual, equipamentos, e técnicas fundamentais.
-        </p>
-
-        <!-- Progress Bar -->
-        <div class="progress-bar mb-4">
-          <div class="progress-fill" style="width: 35%;"></div>
-        </div>
-        <p class="text-xs text-gray-500 mb-4">35% Completo</p>
-
-        <!-- Features List -->
-        <ul class="space-y-2 mb-6 text-sm text-gray-700">
-          <li>✓ Introduçêo à produçêo audiovisual</li>
-          <li>✓ Equipamentos essenciais</li>
-          <li>✓ Composiçêo de cena</li>
-          <li>✓ Iluminaçêo básica</li>
-        </ul>
-
-        <button class="content-button content-button-primary w-full">
-          Continuar Curso →
-        </button>
-      </div>
-
-      <!-- Card 2 - Técnico -->
-      <div class="level-card bg-white p-6 rounded-lg shadow-md animate-on-scroll fade-in">
-        <div class="flex items-center justify-between mb-4">
-          <span class="badge badge-tecnico">⚡ Técnico</span>
-          <span class="text-sm text-gray-500">35-45 horas</span>
-        </div>
-
-        <h3 class="text-xl font-bold text-gray-900 mb-3">
-          IA para Ediçêo Profissional
-        </h3>
-
-        <p class="text-gray-600 mb-4">
-          Técnicas avançadas de ediçêo usando ferramentas de inteligência artificial.
-        </p>
-
-        <!-- Progress Bar -->
-        <div class="progress-bar mb-4">
-          <div class="progress-fill" style="width: 60%;"></div>
-        </div>
-        <p class="text-xs text-gray-500 mb-4">60% Completo</p>
-
-        <!-- Features List -->
-        <ul class="space-y-2 mb-6 text-sm text-gray-700">
-          <li>✓ Color grading com IA</li>
-          <li>✓ Ediçêo automatizada</li>
-          <li>✓ Correçêo de áudio inteligente</li>
-          <li>✓ Efeitos visuais generativos</li>
-        </ul>
-
-        <button class="content-button content-button-primary w-full">
-          Continuar Curso →
-        </button>
-      </div>
-
-      <!-- Card 3 - Masterclass -->
-      <div class="level-card bg-white p-6 rounded-lg shadow-md animate-on-scroll fade-in">
-        <div class="flex items-center justify-between mb-4">
-          <span class="badge badge-masterclass">👑 Masterclass</span>
-          <span class="text-sm text-gray-500">50-60 horas</span>
-        </div>
-
-        <h3 class="text-xl font-bold text-gray-900 mb-3">
-          Produçêo Completa com IA
-        </h3>
-
-        <p class="text-gray-600 mb-4">
-          Domine todo o pipeline de produçêo audiovisual profissional com IA.
-        </p>
-
-        <!-- Progress Bar -->
-        <div class="progress-bar mb-4">
-          <div class="progress-fill" style="width: 15%;"></div>
-        </div>
-        <p class="text-xs text-gray-500 mb-4">15% Completo</p>
-
-        <!-- Features List -->
-        <ul class="space-y-2 mb-6 text-sm text-gray-700">
-          <li>✓ Roteiro gerado por IA</li>
-          <li>✓ Storyboard automático</li>
-          <li>✓ Pós-produçêo avançada</li>
-          <li>✓ Projeto final profissional</li>
-        </ul>
-
-        <button class="content-button content-button-primary w-full">
-          Começar Masterclass →
-        </button>
-      </div>
-
-    </section>
-
-    <!-- Module Cards Example -->
-    <section class="mb-xl">
-      <h2 class="text-2xl font-bold text-gray-900 mb-6">Módulos em Destaque</h2>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-
-        <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4">
-          <div class="text-4xl">🎥</div>
-          <div class="flex-1">
-            <h4 class="font-semibold text-gray-900">Captaçêo de Vídeo</h4>
-            <p class="text-sm text-gray-600">Técnicas de filmagem profissional</p>
-          </div>
-          <button class="content-button content-button-secondary">Ver</button>
-        </div>
-
-        <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4">
-          <div class="text-4xl">🎬</div>
-          <div class="flex-1">
-            <h4 class="font-semibold text-gray-900">Ediçêo Avançada</h4>
-            <p class="text-sm text-gray-600">Montagem e finalizaçêo</p>
-          </div>
-          <button class="content-button content-button-secondary">Ver</button>
-        </div>
-
-        <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4">
-          <div class="text-4xl">🎨</div>
-          <div class="flex-1">
-            <h4 class="font-semibold text-gray-900">Color Grading</h4>
-            <p class="text-sm text-gray-600">Correçêo de cor profissional</p>
-          </div>
-          <button class="content-button content-button-secondary">Ver</button>
-        </div>
-
-        <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4">
-          <div class="text-4xl">🤖</div>
-          <div class="flex-1">
-            <h4 class="font-semibold text-gray-900">IA Generativa</h4>
-            <p class="text-sm text-gray-600">Ferramentas de IA para vídeo</p>
-          </div>
-          <button class="content-button content-button-secondary">Ver</button>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Buttons Demo -->
-    <section class="mb-xl">
-      <h2 class="text-2xl font-bold text-gray-900 mb-6">Exemplos de Botões</h2>
-
-      <div class="flex gap-md flex-wrap">
-        <button class="content-button content-button-primary">
-          Botêo Primário
-        </button>
-        <button class="content-button content-button-secondary">
-          Botêo Secundário
-        </button>
-        <button class="content-button content-button-primary loading">
-          Carregando...
-        </button>
-      </div>
-    </section>
-
-    <!-- Badges Demo -->
-    <section class="mb-xl">
-      <h2 class="text-2xl font-bold text-gray-900 mb-6">Badges</h2>
-
-      <div class="flex gap-md flex-wrap">
-        <span class="badge badge-iniciante">Iniciante</span>
-        <span class="badge badge-tecnico">Técnico</span>
-        <span class="badge badge-masterclass">Masterclass</span>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Footer -->
-  <footer class="bg-white border-t border-gray-200 mt-16">
-    <div class="container mx-auto px-4 py-8">
-      <div class="text-center text-gray-600">
-        <p>&copy; 2025 VISION. Design System baseado em FEP.</p>
-        <p class="text-sm mt-2">Desenvolvido com ❤️ para projetos educacionais</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- JavaScript para animações de scroll -->
-  <script>
-    // Intersection Observer para animações no scroll
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <link rel="icon" href="/capa/favicon.ico" type="image/x-icon"> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>VISION - Design System Demo</title> <script src="https://cdn.tailwindcss.com"></script> <link rel="stylesheet" href="css/vision-styles.css"> <style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body class="bg-gray-50"> <a href="#main-content" class="skip-to-main">Pular para conteúdo principal</a> <header class="bg-white shadow-sm"> <div class="container mx-auto px-4 py-4"> <nav class="flex items-center justify-between"> <h1 class="text-2xl font-bold text-gray-800">VISION</h1> <div class="flex gap-md"> <a href="#" class="text-gray-600 hover:text-gray-900">Início</a> <a href="#" class="text-gray-600 hover:text-gray-900">Cursos</a> <a href="#" class="text-gray-600 hover:text-gray-900">Recursos</a> </div> </nav> </div> </header> <main id="main-content" class="container mx-auto px-4 py-8"> <nav class="breadcrumb"> <a href="#">Início</a> <span class="breadcrumb-separator">/</span> <a href="#">Cursos</a> <span class="breadcrumb-separator">/</span> <span>Audiovisual com IA</span> </nav> <section class="mb-xl animate-fade-in"> <h1 class="text-4xl font-bold text-gray-900 mb-4"> Audiovisual com Inteligência Artificial </h1> <p class="text-xl text-gray-600 mb-6"> Aprenda a criar conteúdo audiovisual profissional usando ferramentas de IA </p> <div class="flex gap-sm mb-8 flex-wrap"> <button class="category-filter active">Todos</button> <button class="category-filter">Iniciante</button> <button class="category-filter">Técnico</button> <button class="category-filter">Masterclass</button> </div> </section> <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-xl"> <div class="level-card bg-white p-6 rounded-lg shadow-md animate-on-scroll fade-in"> <div class="flex items-center justify-between mb-4"> <span class="badge badge-iniciante">🌟 Iniciante</span> <span class="text-sm text-gray-500">12-15 horas</span> </div> <h3 class="text-xl font-bold text-gray-900 mb-3"> Fundamentos de Audiovisual </h3> <p class="text-gray-600 mb-4"> Conceitos básicos de produção audiovisual, equipamentos, e técnicas fundamentais. </p> <div class="progress-bar mb-4"> <div class="progress-fill" style="width:35%"></div> </div> <p class="text-xs text-gray-500 mb-4">35% Completo</p> <ul class="space-y-2 mb-6 text-sm text-gray-700"> <li>✓ Introdução à produção audiovisual</li> <li>✓ Equipamentos essenciais</li> <li>✓ Composição de cena</li> <li>✓ Iluminação básica</li> </ul> <button class="content-button content-button-primary w-full"> Continuar Curso → </button> </div> <div class="level-card bg-white p-6 rounded-lg shadow-md animate-on-scroll fade-in"> <div class="flex items-center justify-between mb-4"> <span class="badge badge-tecnico">⚡ Técnico</span> <span class="text-sm text-gray-500">35-45 horas</span> </div> <h3 class="text-xl font-bold text-gray-900 mb-3"> IA para Edição Profissional </h3> <p class="text-gray-600 mb-4"> Técnicas avançadas de edição usando ferramentas de inteligência artificial. </p> <div class="progress-bar mb-4"> <div class="progress-fill" style="width:60%"></div> </div> <p class="text-xs text-gray-500 mb-4">60% Completo</p> <ul class="space-y-2 mb-6 text-sm text-gray-700"> <li>✓ Color grading com IA</li> <li>✓ Edição automatizada</li> <li>✓ Correção de áudio inteligente</li> <li>✓ Efeitos visuais generativos</li> </ul> <button class="content-button content-button-primary w-full"> Continuar Curso → </button> </div> <div class="level-card bg-white p-6 rounded-lg shadow-md animate-on-scroll fade-in"> <div class="flex items-center justify-between mb-4"> <span class="badge badge-masterclass">👑 Masterclass</span> <span class="text-sm text-gray-500">50-60 horas</span> </div> <h3 class="text-xl font-bold text-gray-900 mb-3"> Produção Completa com IA </h3> <p class="text-gray-600 mb-4"> Domine todo o pipeline de produção audiovisual profissional com IA. </p> <div class="progress-bar mb-4"> <div class="progress-fill" style="width:15%"></div> </div> <p class="text-xs text-gray-500 mb-4">15% Completo</p> <ul class="space-y-2 mb-6 text-sm text-gray-700"> <li>✓ Roteiro gerado por IA</li> <li>✓ Storyboard automático</li> <li>✓ Pós-produção avançada</li> <li>✓ Projeto final profissional</li> </ul> <button class="content-button content-button-primary w-full"> Começar Masterclass → </button> </div> </section> <section class="mb-xl"> <h2 class="text-2xl font-bold text-gray-900 mb-6">Módulos em Destaque</h2> <div class="grid grid-cols-1 md:grid-cols-2 gap-4"> <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4"> <div class="text-4xl">🎥</div> <div class="flex-1"> <h4 class="font-semibold text-gray-900">Captação de Vídeo</h4> <p class="text-sm text-gray-600">Técnicas de filmagem profissional</p> </div> <button class="content-button content-button-secondary">Ver</button> </div> <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4"> <div class="text-4xl">🎬</div> <div class="flex-1"> <h4 class="font-semibold text-gray-900">Edição Avançada</h4> <p class="text-sm text-gray-600">Montagem e finalização</p> </div> <button class="content-button content-button-secondary">Ver</button> </div> <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4"> <div class="text-4xl">🎨</div> <div class="flex-1"> <h4 class="font-semibold text-gray-900">Color Grading</h4> <p class="text-sm text-gray-600">Correção de cor profissional</p> </div> <button class="content-button content-button-secondary">Ver</button> </div> <div class="module-card bg-white p-4 rounded shadow-sm flex items-center gap-4"> <div class="text-4xl">🤖</div> <div class="flex-1"> <h4 class="font-semibold text-gray-900">IA Generativa</h4> <p class="text-sm text-gray-600">Ferramentas de IA para vídeo</p> </div> <button class="content-button content-button-secondary">Ver</button> </div> </div> </section> <section class="mb-xl"> <h2 class="text-2xl font-bold text-gray-900 mb-6">Exemplos de Botões</h2> <div class="flex gap-md flex-wrap"> <button class="content-button content-button-primary"> Botão Primário </button> <button class="content-button content-button-secondary"> Botão Secundário </button> <button class="content-button content-button-primary loading"> Carregando... </button> </div> </section> <section class="mb-xl"> <h2 class="text-2xl font-bold text-gray-900 mb-6">Badges</h2> <div class="flex gap-md flex-wrap"> <span class="badge badge-iniciante">Iniciante</span> <span class="badge badge-tecnico">Técnico</span> <span class="badge badge-masterclass">Masterclass</span> </div> </section> </main> <footer class="bg-white border-t border-gray-200 mt-16"> <div class="container mx-auto px-4 py-8"> <div class="text-center text-gray-600"> <p>&copy; 2025 VISION. Design System baseado em FEP.</p> <p class="text-sm mt-2">Desenvolvido com ❤️ para projetos educacionais</p> </div> </div> </footer> <script> // Intersection Observer para animações no scroll
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -323,15 +69,52 @@
       }, 3000);
     }
 
-    // Teste: mostre um toast ao clicar em qualquer botêo primário
+    // Teste: mostre um toast ao clicar em qualquer botão primário
     document.querySelectorAll('.content-button-primary').forEach(btn => {
       if (!btn.classList.contains('loading')) {
         btn.addEventListener('click', function() {
           showToast('Curso iniciado com sucesso!');
         });
       }
+    }); </script> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
     });
-  </script>
-
-</body>
-</html>
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
